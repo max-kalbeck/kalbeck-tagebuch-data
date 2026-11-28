@@ -82,8 +82,8 @@
          <div hand="#hand__kalbeck">
             <p><add hand="#hand__kalbeck_bs_lk" place="top-left">+<note type="editorische-anmerkung">Mit derartigen Bleistiftmarkierungen („+“, „x“ etc.) kennzeichnete Max Kalbeck
                      Tagebucheinträge, die er für seine biografische Arbeit zu Johannes Brahms als
-                     relevant erachtete.</note></add><lb/><seg rendition="#left">Dinstag.</seg><lb/>Bei <rs type="person" ref="#pmb12570">Rosé</rs> Billets für <rs type="person" ref="#pmb174597 #pmb160741">Kantor’s</rs> besorgt. Unterwegs Frau
-               Dr.<lb/> Hillischer. Mit ihr u. ihrem Schwager aus Hall in der<lb/>
+                     relevant erachtete.</note></add><lb/><seg rendition="#left">Dinstag.</seg><lb/>Bei <rs type="person" ref="#pmb12570">Rosé</rs> Billets für <rs type="person" ref="#pmb174597 #pmb160741">Kantor’s</rs> besorgt. Unterwegs Frau Dr.<lb/>
+               <rs type="person" ref="#pmb623630">Hillischer</rs>. Mit ihr u. ihrem Schwager aus <rs type="place" ref="#pmb46447">Hall</rs> in der<lb/>
                <rs type="event" ref="#pmb364957">Schubert-Ausstellung</rs>. In <rs type="person" ref="#pmb9814">Schwind</rs> geschwelgt. Nach Tisch Besuch<lb/> von <rs type="person" ref="#pmb100107">Molden</rs>. Seine naive Auffassung der „<rs type="work" ref="#pmb29971">Wildente</rs>“.<lb/> Prof. <rs type="person" ref="#pmb9617">Röntgen</rs> leistet uns ein Stündchen Gesellschaft. Er<lb/> ist,
                trotz dem <rs type="person" ref="#pmb8915">Messchaert</rs> erkrankt ist, auf einen
                Tag von<lb/> Amsterdam nach <rs type="place" ref="#pmb50">Wien</rs> gekommen, um das
@@ -100,9 +100,8 @@
                <rs type="person" ref="#pmb9617">Röntgen</rs> hat meine <rs type="work" ref="#pmb353046">Humoresken</rs> von s. Vater zu Weihnachten geschenkt<lb/>
                bekommen und sagt mir die angenehmsten Dinge darüber – er weiß<lb/> sie beinahe
                auswendig wie Musikstücke. Ich fühle mich in meinen<lb/> Vorsätzen bestärkt, mehr
-               dergl. zu schreiben. Nach dem Concert<lb/> sind wir mit Frau <rs type="person" ref="#pmb160741">Kantor</rs>, <rs type="person" ref="#pmb19070">Rosl</rs> u. <rs type="person" ref="#pmb9617">Röntgen</rs> bei <rs type="place" ref="#pmb29">Sacher</rs>. Musikal.<lb/> Gespräche.
-               Ueber die Appassionata, <rs type="person" ref="#pmb12729">Schubert</rs> u. <rs type="person" ref="#pmb10989">Brahms</rs>. Ein<lb/> würdiger Epilog zu einem
-               genußreichen musikalischen Abend!</p>
+               dergl. zu schreiben. Nach dem Concert<lb/> sind wir mit Frau <rs type="person" ref="#pmb160741">Kantor</rs>, <rs type="person" ref="#pmb19070">Rosl</rs> u. <rs type="person" ref="#pmb9617">Röntgen</rs> bei <rs type="place" ref="#pmb29">Sacher</rs>. Musikal.<lb/> Gespräche. Ueber die Appassionata, <rs type="person" ref="#pmb12729">Schubert</rs> u. <rs type="person" ref="#pmb10989">Brahms</rs>.
+               Ein<lb/> würdiger Epilog zu einem genußreichen musikalischen Abend!</p>
          </div>
       </body>
    </text>
