@@ -10,13 +10,15 @@
             <title type="iso-date" when-iso="1897-07-27" n="01"/>
             <title level="a">Dienstag, 27. Juli 1897</title>
             <author ref="#pmb11857">Kalbeck, Max</author>
-            <editor ref="https://orcid.org/0009-0002-3219-2839" xml:id="hrost">Rost, Henrike</editor>
+            <editor ref="https://orcid.org/0009-0002-3219-2839" xml:id="hrost">Rost,
+               Henrike</editor>
             <funder ref="https://d-nb.info/gnd/2054142-9">
                <name>Fonds zur Förderung der Wissenschaftlichen Forschung (FWF)</name>
             </funder>
          </titleStmt>
          <publicationStmt>
-            <publisher ref="https://d-nb.info/gnd/5299670-0">Universität für Musik und Darstellende Kunst Wien</publisher>
+            <publisher ref="https://d-nb.info/gnd/5299670-0">Universität für Musik und Darstellende
+               Kunst Wien</publisher>
             <pubPlace>Wien</pubPlace>
             <date when="2026">2026</date>
             <availability>
@@ -45,11 +47,12 @@
             </listWit>
          </sourceDesc>
       </fileDesc>
-    <profileDesc>
-      <handNotes>
-        <handNote xml:id="hand__kalbeck_bs_lk" medium="Bleistift" style="lateinische-kurrent">
-          Kalbecks Handschrift, Bleistift</handNote></handNotes>
-    </profileDesc>
+      <profileDesc>
+         <handNotes>
+            <handNote xml:id="hand__kalbeck_bs_lk" medium="Bleistift" style="lateinische-kurrent">
+               Kalbecks Handschrift, Bleistift</handNote>
+         </handNotes>
+      </profileDesc>
       <encodingDesc>
        <appInfo>
             <application ident="transkribus" version="1.26.0">
@@ -77,29 +80,26 @@
    <text>
       <body>
          <head>27 Juli</head>
-            <div hand="#hand__kalbeck">
-            <p><seg rendition="#right">Dinstag.</seg><lb/>Fielitz schreibt mir einen entzückten Brief über den II Act. Er<lb/>
-redet mir meine ausgesprochenen und stillschweigenden Befürchtungen aus<lb/>
-und sagt, daß ihm schon beim erstmaligen Lesen Alles gesungen und<lb/>
-geklungen habe. Sobald sein Dresdener Copist mit der Abschrift<lb/>
-des Manuscriptes fertig sein wird, soll ich den Clavierauszug des<lb/>
-I Actes erhalten. Ich bin sehr neugierig darauf. Die künstlerischen<lb/>
-Ansichten, die <rs type="person" ref="#pmb299510">Fielitz</rs> entwickelt, stimmen mit den meinigen überein.<lb/>
-Ich fange an mich mit dem Gedanken zu befreunden, meinen ersten<lb/>
-selbständigen Operntext einem noch unerprobten Componisten<lb/>
-übergeben zu haben. Ohne Zweifel ist <rs type="person" ref="#pmb299510">Fielitz</rs> mit allen Kräften<lb/>
-dabei, und seine Musik wird die Quintessenz seines Talentes sein.<lb/>
-„Es würde ein ganz besonderes Talent erfordern“, schreibt er, „eine<lb/>
-solche Dichtung durch die Musik zu verderben oder todzumachen.“<lb/>
-Vederemo. – Mit neuem Genusse lese ich den Band Goethe, der<lb/>
-seine literarischen und kunstgeschichtlichen Aufsätze enthält. Die<lb/>
-Kritik über <rs type="person" ref="#pmb10382">J. H. Voß</rs>’ Gedichte und der dem Andenken Wieland’s<lb/>
-gewidmete Aufsatz können nicht übertroffen werden. Zu meinem frohen<lb/>
-Erstaunen bemerke ich, daß <rs type="person" ref="#pmb19070">Rosl</rs> ihren Goethe sehr genau kennt.<lb/>
-Sehr spaßhaft ist es, wie die andere Rosl – Frau Zellner –<lb/>
-sich seit <rs type="person" ref="#pmb2202">Singer</rs>’s Abschied mit dem „Faust“ herumschleppt. Sie<lb/>
-steckt jetzt in der Classischen Walpurgisnacht, aus der sie, wie<lb/>
-ich besorge, niemals herauskommen wird.</p>
+         <div hand="#hand__kalbeck">
+            <p><seg rendition="#right">Dinstag.</seg><lb/>Fielitz schreibt mir einen entzückten
+               Brief über den II Act. Er<lb/> redet mir meine ausgesprochenen und stillschweigenden
+               Befürchtungen aus<lb/> und sagt, daß ihm schon beim erstmaligen Lesen Alles gesungen
+               und<lb/> geklungen habe. Sobald sein Dresdener Copist mit der Abschrift<lb/> des
+               Manuscriptes fertig sein wird, soll ich den Clavierauszug des<lb/> I Actes erhalten.
+               Ich bin sehr neugierig darauf. Die künstlerischen<lb/> Ansichten, die <rs type="person" ref="#pmb299510">Fielitz</rs> entwickelt, stimmen mit den meinigen
+               überein.<lb/> Ich fange an mich mit dem Gedanken zu befreunden, meinen ersten<lb/>
+               selbständigen Operntext einem noch unerprobten Componisten<lb/> übergeben zu haben.
+               Ohne Zweifel ist <rs type="person" ref="#pmb299510">Fielitz</rs> mit allen
+               Kräften<lb/> dabei, und seine Musik wird die Quintessenz seines Talentes sein.<lb/>
+               „Es würde ein ganz besonderes Talent erfordern“, schreibt er, „eine<lb/> solche
+               Dichtung durch die Musik zu verderben oder todzumachen.“<lb/> Vederemo. – Mit neuem
+               Genusse lese ich den Band Goethe, der<lb/> seine literarischen und
+               kunstgeschichtlichen Aufsätze enthält. Die<lb/> Kritik über <rs type="person" ref="#pmb10382">J. H. Voß</rs>’ Gedichte und der dem Andenken Wieland’s<lb/>
+               gewidmete Aufsatz können nicht übertroffen werden. Zu meinem frohen<lb/> Erstaunen
+               bemerke ich, daß <rs type="person" ref="#pmb19070">Rosl</rs> ihren Goethe sehr genau
+               kennt.<lb/> Sehr spaßhaft ist es, wie die andere Rosl – Frau <rs type="person" ref="#pmb364518">Zellner</rs> –<lb/> sich seit <rs type="person" ref="#pmb2202">Singer</rs>’s Abschied mit dem „Faust“ herumschleppt. Sie<lb/> steckt jetzt in
+               der Classischen Walpurgisnacht, aus der sie, wie<lb/> ich besorge, niemals
+               herauskommen wird.</p>
          </div>
       </body>
    </text>

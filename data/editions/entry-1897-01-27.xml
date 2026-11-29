@@ -10,13 +10,15 @@
             <title type="iso-date" when-iso="1897-01-27" n="01"/>
             <title level="a">Mittwoch, 27. Jänner 1897</title>
             <author ref="#pmb11857">Kalbeck, Max</author>
-            <editor ref="https://orcid.org/0009-0002-3219-2839" xml:id="hrost">Rost, Henrike</editor>
+            <editor ref="https://orcid.org/0009-0002-3219-2839" xml:id="hrost">Rost,
+               Henrike</editor>
             <funder ref="https://d-nb.info/gnd/2054142-9">
                <name>Fonds zur Förderung der Wissenschaftlichen Forschung (FWF)</name>
             </funder>
          </titleStmt>
          <publicationStmt>
-            <publisher ref="https://d-nb.info/gnd/5299670-0">Universität für Musik und Darstellende Kunst Wien</publisher>
+            <publisher ref="https://d-nb.info/gnd/5299670-0">Universität für Musik und Darstellende
+               Kunst Wien</publisher>
             <pubPlace>Wien</pubPlace>
             <date when="2026">2026</date>
             <availability>
@@ -45,11 +47,12 @@
             </listWit>
          </sourceDesc>
       </fileDesc>
-    <profileDesc>
-      <handNotes>
-        <handNote xml:id="hand__kalbeck_bs_lk" medium="Bleistift" style="lateinische-kurrent">
-          Kalbecks Handschrift, Bleistift</handNote></handNotes>
-    </profileDesc>
+      <profileDesc>
+         <handNotes>
+            <handNote xml:id="hand__kalbeck_bs_lk" medium="Bleistift" style="lateinische-kurrent">
+               Kalbecks Handschrift, Bleistift</handNote>
+         </handNotes>
+      </profileDesc>
       <encodingDesc>
        <appInfo>
             <application ident="transkribus" version="1.26.0">
@@ -74,33 +77,35 @@
    <facsimile>
       <graphic url="kalbeck_2__0017_b" xml:id="facs-01"/>
    </facsimile>
-    <text>
+   <text>
       <body>
          <head>27 Januar</head>
-            <div hand="#hand__kalbeck">
-            <p><add hand="#hand__kalbeck_bs_lk" place="top-right">+<note type="editorische-anmerkung">Mit derartigen Bleistiftmarkierungen („+“, „x“ etc.) kennzeichnete Max Kalbeck Tagebucheinträge, die er für seine biografische Arbeit zu Johannes Brahms als relevant erachtete.</note></add><lb/><seg rendition="#right">Mittwoch.</seg><lb/>Im Laden bei <rs type="person" ref="#pmb12570">Rosé</rs> treffe ich <rs type="person" ref="#pmb6947">Gisela v. Ehrenstein</rs>. Sie war<lb/>
-so unvorsichtig schlau, die schmeichelhafte Bemerkung, die ich neulich<lb/>
-über die Gräfin Kielmannsegg gemacht habe, dieser wiederzusagen. Die<lb/>
-Folge davon ist, daß sie den Auftrag erhielt, mich zu fragen, ob ich<lb/>
-eine Einladung zur Gräfin annehmen würde. Ich geriet in die peinlichste<lb/>
-Verlegenheit u. sagte, es würde mir eine Ehre u. ein Vergnügen sein,<lb/>
-wenn ich der Gräfin gelegentlich im Concert vorgestellt würde, einer<lb/>
-Einladung aber könne ich nicht folgen, weil ich überhaupt keine<lb/>
-Gesellschaften mehr besuchte. Es liegt auf der Hand, daß mich<lb/>
-die Gräfin für ihre Zwecke benutzen will; sie macht ein musikal.<lb/>
-Haus, in welchem sich die höchsten Herrschaften amüsiren, u. braucht<lb/>
-offenbar einen Arrangeur, Gelegenheitsdichter etc., wenn sie mich nicht<lb/>
-als Zugmittel für die Künstler verwenden will, die unentgeltlich<lb/>
-bei ihr mitwirken. Gisela aber hofft meiner Eitelkeit zu schmeicheln<lb/>
-u. mich ihrer Schwester Louise zu verbinden, deren Gatte Dr.<lb/>
-Königstein mir ohnehin fortwährend auf den Leib rückt, damit<lb/>
-ich mich seiner Frau „annehme“. Er läßt sich gar nicht abwehren,<lb/>
-da er trotz unzweideutiger Zurückweisungen immer wieder mit<lb/>
-Besuchen, Einladungen, Unterredungen anfängt. – Vor der Oper zu<lb/>
-<rs type="person" ref="#pmb27633 #pmb159870">d’Albert’s</rs> ins Hotel Bristol, um sie, auf <rs type="person" ref="#pmb10989">Brahms</rs>’ besonderen<lb/>
-Wunsch, für morgen zu mir einzuladen. Sie werden erst mit d. Abend<lb/>
-erwartet. Elende <rs type="event" ref="#pmb552000">Aufführung</rs> von „<rs type="work" ref="#pmb30937">Figaro’s Hochzeit</rs>“<note>Kalbeck verfasste zu dieser Aufführung eine Kritik im <ref target="https://anno.onb.ac.at/cgi-content/anno?aid=nwg&amp;datum=18970128&amp;seite=8&amp;zoom=33&amp;query=%22Mit%2B%C2%BBWas-%C2%BBso%2BHochzeit-%C2%AB%22&amp;ref=anno-search">„Neuen Wiener Tagblatt“ vom 28. Jänner 1897</ref></note>. Bei <rs type="person" ref="#pmb174597 #pmb160741">Kantor’s</rs> das<lb/>
-Referat geschrieben.</p>
+         <div hand="#hand__kalbeck">
+            <p><add hand="#hand__kalbeck_bs_lk" place="top-right">+<note type="editorische-anmerkung">Mit derartigen Bleistiftmarkierungen („+“, „x“
+                     etc.) kennzeichnete Max Kalbeck Tagebucheinträge, die er für seine biografische
+                     Arbeit zu Johannes Brahms als relevant erachtete.</note></add><lb/><seg rendition="#right">Mittwoch.</seg><lb/>Im Laden bei <rs type="person" ref="#pmb12570">Rosé</rs> treffe ich <rs type="person" ref="#pmb6947">Gisela v.
+                  Ehrenstein</rs>. Sie war<lb/> so unvorsichtig schlau, die schmeichelhafte
+               Bemerkung, die ich neulich<lb/> über die Gräfin Kielmannsegg gemacht habe, dieser
+               wiederzusagen. Die<lb/> Folge davon ist, daß sie den Auftrag erhielt, mich zu fragen,
+               ob ich<lb/> eine Einladung zur Gräfin annehmen würde. Ich geriet in die
+               peinlichste<lb/> Verlegenheit u. sagte, es würde mir eine Ehre u. ein Vergnügen
+               sein,<lb/> wenn ich der Gräfin gelegentlich im Concert vorgestellt würde, einer<lb/>
+               Einladung aber könne ich nicht folgen, weil ich überhaupt keine<lb/> Gesellschaften
+               mehr besuchte. Es liegt auf der Hand, daß mich<lb/> die Gräfin für ihre Zwecke
+               benutzen will; sie macht ein musikal.<lb/> Haus, in welchem sich die höchsten
+               Herrschaften amüsiren, u. braucht<lb/> offenbar einen Arrangeur, Gelegenheitsdichter
+               etc., wenn sie mich nicht<lb/> als Zugmittel für die Künstler verwenden will, die
+               unentgeltlich<lb/> bei ihr mitwirken. Gisela aber hofft meiner Eitelkeit zu
+               schmeicheln<lb/> u. mich ihrer Schwester Louise zu verbinden, deren Gatte Dr.<lb/>
+               Königstein mir ohnehin fortwährend auf den Leib rückt, damit<lb/> ich mich seiner
+               Frau „annehme“. Er läßt sich gar nicht abwehren,<lb/> da er trotz unzweideutiger
+               Zurückweisungen immer wieder mit<lb/> Besuchen, Einladungen, Unterredungen anfängt. –
+               Vor der Oper zu<lb/>
+               <rs type="person" ref="#pmb27633 #pmb159870">d’Albert’s</rs> ins Hotel Bristol, um
+               sie, auf <rs type="person" ref="#pmb10989">Brahms</rs>’ besonderen<lb/> Wunsch, für
+               morgen zu mir einzuladen. Sie werden erst mit d. Abend<lb/> erwartet. Elende <rs type="event" ref="#pmb552000">Aufführung</rs> von „<rs type="work" ref="#pmb30937">Figaro’s Hochzeit</rs>“. Bei <rs type="person" ref="#pmb174597 #pmb160741">Kantor’s</rs> das<lb/> Referat<note>Gemeint ist hier wahrscheinlich Kalbecks
+                  Referat zu „Figaro’s Hochzeit“. Zur zuvor erwähnten Aufführung erschien seine
+                  Kritik im <ref target="https://anno.onb.ac.at/cgi-content/anno?aid=nwg&amp;datum=18970128&amp;seite=8&amp;zoom=33&amp;query=%22Mit%2B%C2%BBWas-%C2%BBso%2BHochzeit-%C2%AB%22&amp;ref=anno-search">„Neuen Wiener Tagblatt“ vom 28. Jänner 1897.</ref></note> geschrieben.</p>
          </div>
       </body>
    </text>

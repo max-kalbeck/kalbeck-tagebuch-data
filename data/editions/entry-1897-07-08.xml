@@ -10,13 +10,15 @@
             <title type="iso-date" when-iso="1897-07-08" n="01"/>
             <title level="a">Donnerstag, 8. Juli 1897</title>
             <author ref="#pmb11857">Kalbeck, Max</author>
-            <editor ref="https://orcid.org/0009-0002-3219-2839" xml:id="hrost">Rost, Henrike</editor>
+            <editor ref="https://orcid.org/0009-0002-3219-2839" xml:id="hrost">Rost,
+               Henrike</editor>
             <funder ref="https://d-nb.info/gnd/2054142-9">
                <name>Fonds zur Förderung der Wissenschaftlichen Forschung (FWF)</name>
             </funder>
          </titleStmt>
          <publicationStmt>
-            <publisher ref="https://d-nb.info/gnd/5299670-0">Universität für Musik und Darstellende Kunst Wien</publisher>
+            <publisher ref="https://d-nb.info/gnd/5299670-0">Universität für Musik und Darstellende
+               Kunst Wien</publisher>
             <pubPlace>Wien</pubPlace>
             <date when="2026">2026</date>
             <availability>
@@ -45,11 +47,12 @@
             </listWit>
          </sourceDesc>
       </fileDesc>
-    <profileDesc>
-      <handNotes>
-        <handNote xml:id="hand__kalbeck_bs_lk" medium="Bleistift" style="lateinische-kurrent">
-          Kalbecks Handschrift, Bleistift</handNote></handNotes>
-    </profileDesc>
+      <profileDesc>
+         <handNotes>
+            <handNote xml:id="hand__kalbeck_bs_lk" medium="Bleistift" style="lateinische-kurrent">
+               Kalbecks Handschrift, Bleistift</handNote>
+         </handNotes>
+      </profileDesc>
       <encodingDesc>
        <appInfo>
             <application ident="transkribus" version="1.26.0">
@@ -76,24 +79,22 @@
    <text>
       <body>
          <head>8 Juli</head>
-            <div hand="#hand__kalbeck">
-            <p><seg rendition="#left">Donnerstag.</seg><lb/>Busse schreibt mir einen Brief, der mich in Bestürzung und<lb/>
-Trauer versetzt. Er sei ein verlorener Mensch, der meine Wohlthaten<lb/>
-nicht verdiene, mich belogen habe, das ihm gegebene Geld mit Weibern<lb/>
-und beim Weine vergeude etc. Nun sei er, da er einsehe, daß<lb/>
-er die moralische Kraft nicht mehr besitze, um ein Leben nach meinem<lb/>
-Sinne zu führen, auf seinen früheren Vorsatz zurückgekommen und<lb/>
-wolle in Marseille in die Fremdenlegion eintreten. – Ich bin wie<lb/>
-vor den Kopf geschlagen und weiß nicht, was ich thun soll.<lb/>
-Im Walde habe ich mir einen Arbeitstisch aufstellen lassen<lb/>
-u. weihe ihn damit ein, daß ich den II Act des „Stillen Dorfes“<lb/>
-dichte. <rs type="person" ref="#pmb299510">Fielitz</rs> hat mir ein zweites Mahnschreiben geschickt. Auch<lb/>
-der I Act der „Figlia di Iorio“ ist eingelangt. Es giebt also<lb/>
-wieder für Andere zu thun, u. meine schönen Novellenprojecte<lb/>
-bleiben liegen. – Meine alten Leiden melden sich wieder. Der Erfolg<lb/>
-der <rs type="place" ref="#pmb842">Karlsbad</rs>er Cur ist illusorisch gewesen. – <rs type="person" ref="#pmb36699">Julie</rs> hat <rs type="person" ref="#pmb2202">Singer</rs> u.<lb/>
-Frau Zellner auf dem <rs type="place" ref="#pmb255800">Villacher Bahnhof</rs> gesprochen. Frau <rs type="person" ref="#pmb160741">Kantor</rs><lb/>
-bittet telegraphisch um unseren Besuch. Verstimmt u. elend.</p>
+         <div hand="#hand__kalbeck">
+            <p><seg rendition="#left">Donnerstag.</seg><lb/>Busse schreibt mir einen Brief, der mich
+               in Bestürzung und<lb/> Trauer versetzt. Er sei ein verlorener Mensch, der meine
+               Wohlthaten<lb/> nicht verdiene, mich belogen habe, das ihm gegebene Geld mit
+               Weibern<lb/> und beim Weine vergeude etc. Nun sei er, da er einsehe, daß<lb/> er die
+               moralische Kraft nicht mehr besitze, um ein Leben nach meinem<lb/> Sinne zu führen,
+               auf seinen früheren Vorsatz zurückgekommen und<lb/> wolle in Marseille in die
+               Fremdenlegion eintreten. – Ich bin wie<lb/> vor den Kopf geschlagen und weiß nicht,
+               was ich thun soll.<lb/> Im Walde habe ich mir einen Arbeitstisch aufstellen
+               lassen<lb/> u. weihe ihn damit ein, daß ich den II Act des „Stillen Dorfes“<lb/>
+               dichte. <rs type="person" ref="#pmb299510">Fielitz</rs> hat mir ein zweites
+               Mahnschreiben geschickt. Auch<lb/> der I Act der „Figlia di Iorio“ ist eingelangt. Es
+               giebt also<lb/> wieder für Andere zu thun, u. meine schönen Novellenprojecte<lb/>
+               bleiben liegen. – Meine alten Leiden melden sich wieder. Der Erfolg<lb/> der <rs type="place" ref="#pmb842">Karlsbad</rs>er Cur ist illusorisch gewesen. – <rs type="person" ref="#pmb36699">Julie</rs> hat <rs type="person" ref="#pmb2202">Singer</rs> u.<lb/> Frau <rs type="person" ref="#pmb364518">Zellner</rs> auf dem
+                  <rs type="place" ref="#pmb255800">Villacher Bahnhof</rs> gesprochen. Frau <rs type="person" ref="#pmb160741">Kantor</rs><lb/> bittet telegraphisch um unseren
+               Besuch. Verstimmt u. elend.</p>
          </div>
       </body>
    </text>
