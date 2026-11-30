@@ -10,13 +10,15 @@
             <title type="iso-date" when-iso="1897-11-09" n="01"/>
             <title level="a">Dienstag, 9. November 1897</title>
             <author ref="#pmb11857">Kalbeck, Max</author>
-            <editor ref="https://orcid.org/0009-0002-3219-2839" xml:id="hrost">Rost, Henrike</editor>
+            <editor ref="https://orcid.org/0009-0002-3219-2839" xml:id="hrost">Rost,
+               Henrike</editor>
             <funder ref="https://d-nb.info/gnd/2054142-9">
                <name>Fonds zur Förderung der Wissenschaftlichen Forschung (FWF)</name>
             </funder>
          </titleStmt>
          <publicationStmt>
-            <publisher ref="https://d-nb.info/gnd/5299670-0">Universität für Musik und Darstellende Kunst Wien</publisher>
+            <publisher ref="https://d-nb.info/gnd/5299670-0">Universität für Musik und Darstellende
+               Kunst Wien</publisher>
             <pubPlace>Wien</pubPlace>
             <date when="2026">2026</date>
             <availability>
@@ -45,11 +47,12 @@
             </listWit>
          </sourceDesc>
       </fileDesc>
-    <profileDesc>
-      <handNotes>
-        <handNote xml:id="hand__kalbeck_bs_lk" medium="Bleistift" style="lateinische-kurrent">
-          Kalbecks Handschrift, Bleistift</handNote></handNotes>
-    </profileDesc>
+      <profileDesc>
+         <handNotes>
+            <handNote xml:id="hand__kalbeck_bs_lk" medium="Bleistift" style="lateinische-kurrent">
+               Kalbecks Handschrift, Bleistift</handNote>
+         </handNotes>
+      </profileDesc>
       <encodingDesc>
        <appInfo>
             <application ident="transkribus" version="1.26.0">
@@ -76,28 +79,23 @@
    <text>
       <body>
          <head>9 November</head>
-            <div hand="#hand__kalbeck">
-            <p><seg rendition="#left">Dinstag.</seg><lb/><rs type="person" ref="#pmb101231">Richard v. Perger</rs> ladet mich zur Generalprobe von <rs type="person" ref="#pmb4816">Dvorak</rs>’s<lb/>
-„Heil. Ludmila“ für Samstag Nachmittag ein. Aus <rs type="place" ref="#pmb143268">Pest</rs><lb/>
-kommt ein Dedicationsexemplar von <rs type="person" ref="#pmb363762">Koessler</rs>’s „Sylvester-<lb break="no"/>
-glocken“. Der Clavierauszug ist bei Fürstner in <rs type="place" ref="#pmb168">Berlin</rs> er-<lb break="no"/>
-schienen, in einer nächtigen schwarzgrünen Enveloppe, auf der<lb/>
-ein neuentdecktes Sternbild prangt; der Kopf des initialen<lb/>
-S trägt eine Glocke, die aussieht wie eine Tischklingel. Mir<lb/>
-gefällt das schöne Werk von neuem, und seine Klänge greifen<lb/>
-mir, während ich es am Clavier durchspiele, ans Herz. Schade,<lb/>
-daß der Text sich für eine so breite Behandlung kaum eignet,<lb/>
-und daß die Monotonie des Gedichtes keine Mannigfaltigkeit<lb/>
-der musikalischen Behandlung zuläßt. Ich möchte es wohl noch<lb/>
-einmal hören; damals im Gesellschaftsconcert, wo es niemandem<lb/>
-recht gefiel, hat es mich zu Thränen gerührt. Am Abend von<lb/>
-Tyberg zu <rs type="person" ref="#pmb12570">Rosé</rs>. <rs type="person" ref="#pmb15745">Ilona Eibenschütz</rs> interpellirt mich, [eingefügt: ob und] wann<lb/>
-ich über sie schreiben werde; sie sieht krank aus und ist sehr<lb/>
-niedergeschlagen. Ein riesiges Mädel springt mich beim Weggehen<lb/>
-an und declarirt sich als Frl. Schennek – St. Georgener<lb/>
-Angedenkens oder vielmehr Vergessens. Das Ehepaar <rs type="person" ref="#pmb11684">Heuberger</rs><lb/>
-entreißt mich all diesen Fährlichkeiten. Es ist nicht gut, daß der<lb/>
-Mensch allein in Concerte gehe.</p>
+         <div hand="#hand__kalbeck">
+            <p><seg rendition="#left">Dinstag.</seg><lb/><rs type="person" ref="#pmb101231">Richard
+                  v. Perger</rs> ladet mich zur Generalprobe von <rs type="person" ref="#pmb4816">Dvorak</rs>’s<lb/> „Heil. Ludmila“ für Samstag Nachmittag ein. Aus <rs type="place" ref="#pmb143268">Pest</rs><lb/> kommt ein Dedicationsexemplar von <rs type="person" ref="#pmb363762">Koessler</rs>’s „Sylvester-<lb break="no"/>
+               glocken“. Der Clavierauszug ist bei Fürstner in <rs type="place" ref="#pmb168">Berlin</rs> er-<lb break="no"/> schienen, in einer nächtigen schwarzgrünen
+               Enveloppe, auf der<lb/> ein neuentdecktes Sternbild prangt; der Kopf des
+               initialen<lb/> S trägt eine Glocke, die aussieht wie eine Tischklingel. Mir<lb/>
+               gefällt das schöne Werk von neuem, und seine Klänge greifen<lb/> mir, während ich es
+               am Clavier durchspiele, ans Herz. Schade,<lb/> daß der Text sich für eine so breite
+               Behandlung kaum eignet,<lb/> und daß die Monotonie des Gedichtes keine
+               Mannigfaltigkeit<lb/> der musikalischen Behandlung zuläßt. Ich möchte es wohl
+               noch<lb/> einmal hören; damals im Gesellschaftsconcert, wo es niemandem<lb/> recht
+               gefiel, hat es mich zu Thränen gerührt. Am Abend von<lb/> Tyberg zu <rs type="person" ref="#pmb12570">Rosé</rs>. <rs type="person" ref="#pmb15745">Ilona
+                  Eibenschütz</rs> interpellirt mich, [eingefügt: ob und] wann<lb/> ich über sie
+               schreiben werde; sie sieht krank aus und ist sehr<lb/> niedergeschlagen. Ein riesiges
+               Mädel springt mich beim Weggehen<lb/> an und declarirt sich als Frl. Schennek – St.
+               Georgener<lb/> Angedenkens oder vielmehr Vergessens. Das Ehepaar <rs type="person" ref="#pmb11684">Heuberger</rs><lb/> entreißt mich all diesen Fährlichkeiten. Es
+               ist nicht gut, daß der<lb/> Mensch allein in Concerte gehe.</p>
          </div>
       </body>
    </text>
