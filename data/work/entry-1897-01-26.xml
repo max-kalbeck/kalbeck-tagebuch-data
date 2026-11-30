@@ -68,8 +68,9 @@
                      >Mit derartigen Bleistiftmarkierungen („+“, „x“ etc.) kennzeichnete Max Kalbeck
                      Tagebucheinträge, die er für seine biografische Arbeit zu Johannes Brahms als
                      relevant erachtete.</note></add><lb/><seg rendition="#left"
-               >Dinstag.</seg><lb/>Bei <rs type="person" ref="#pmb12570">Rosé</rs> Billets für <rs
-                  type="person" ref="#pmb174597 #pmb160741">Kantor’s</rs> besorgt. Unterwegs Frau Dr.<lb/>
+               >Dinstag.</seg><lb/>Bei <rs type="institution" ref="#pmb42491">Rosé</rs> Billets für
+                  <rs type="person" ref="#pmb174597 #pmb160741">Kantor’s</rs> besorgt. Unterwegs
+               Frau Dr.<lb/>
                <rs type="person" ref="#pmb623630">Hillischer</rs>. Mit ihr u. ihrem <rs
                   type="person" cert="medium" ref="#pmb625367" subtype="implied">Schwager</rs><note
                   type="editorische-anmerkung">Josef Viktor Hillischer hatte 1894 die Verwaltung des
@@ -85,9 +86,9 @@
                   ref="#pmb9617">Röntgen</rs> leistet uns ein Stündchen Gesellschaft. Er<lb/> ist,
                trotz dem <rs type="person" ref="#pmb8915">Messchaert</rs> erkrankt ist, auf einen
                Tag von<lb/> Amsterdam nach <rs type="place" ref="#pmb50">Wien</rs> gekommen, um das
-                  F-Moll-<lb break="no"/> Quintett bei <rs type="person" ref="#pmb12570">Rosé</rs>
-               zu spielen. Morgen fährt er wieder weg.<lb/> Sein Entsetzen über die Fortschritte,
-               welche die Krankheit bei<lb/>
+                  F-Moll-<lb break="no"/> Quintett bei <rs type="institution" ref="#pmb51780"><rs
+                     type="person" ref="#pmb12570">Rosé</rs></rs> zu spielen. Morgen fährt er wieder
+               weg.<lb/> Sein Entsetzen über die Fortschritte, welche die Krankheit bei<lb/>
                <rs type="person" ref="#pmb10989">Brahms</rs> gemacht hat; er findet ihn viel
                schlechter als im<lb/> November. Der aus <rs type="place" ref="#pmb60146"
                   >Utrecht</rs> citirte <rs type="person" ref="#pmb6964">Arzt</rs> hat sich zu
