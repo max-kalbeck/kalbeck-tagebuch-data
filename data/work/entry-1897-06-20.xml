@@ -1,6 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
-	schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
    <teiHeader>
       <fileDesc>
          <titleStmt>
@@ -37,7 +38,8 @@
                            <ab>Beschreibung der Quelle</ab>
                         </objectDesc>
                         <handDesc>
-                           <handNote xml:id="hand__kalbeck" medium="schwarze Tinte" style="lateinische-kurrent">Kalbecks Handschrift</handNote>
+                           <handNote xml:id="hand__kalbeck" medium="schwarze Tinte"
+                              style="lateinische-kurrent">Kalbecks Handschrift</handNote>
                         </handDesc>
                      </physDesc>
                   </msDesc>
@@ -45,11 +47,12 @@
             </listWit>
          </sourceDesc>
       </fileDesc>
-    <profileDesc>
-      <handNotes>
-        <handNote xml:id="hand__kalbeck_bs_lk" medium="Bleistift" style="lateinische-kurrent">
-          Kalbecks Handschrift, Bleistift</handNote></handNotes>
-    </profileDesc>
+      <profileDesc>
+         <handNotes>
+            <handNote xml:id="hand__kalbeck_bs_lk" medium="Bleistift" style="lateinische-kurrent">
+               Kalbecks Handschrift, Bleistift</handNote>
+         </handNotes>
+      </profileDesc>
       <revisionDesc status="wip">
          <change who="#hrost" when="2026-05-31">Dokument angelegt</change>
       </revisionDesc>
@@ -60,12 +63,16 @@
    <text>
       <body>
          <head>20 Juni</head>
-            <div hand="#hand__kalbeck">
-            <p><seg rendition="#left">Sonntag.</seg><lb/>Meine „<rs type="work" ref="#pmb353046">Humoresken u. Ph.</rs>“ an Frau <rs type="person" ref="#pmb365394">v. Beckerath</rs>
-               nach<lb/> Rüdesheim geschickt. <rs type="person" ref="#pmb25512">Stettenheim</rs> bekommt von mir die<lb/> „Letzten
-               Spaziergänge“ <rs type="person" ref="#pmb25237">Spitzer</rs>’s, über welche er große Freude hat.<lb/> Einer der Wenigen, die
-               so etwas gehörig zu schätzen wissen.<lb/> <rs type="person" ref="#pmb25512">Stettenheim</rs>’s Parodie der „Glocke“ – gegen
-               „Die versunkene<lb/> Glocke“ <rs type="person" ref="#pmb11617">Hauptmann</rs>’s u. die Modernen.</p>
+         <div hand="#hand__kalbeck">
+            <p><seg rendition="#left">Sonntag.</seg><lb/>Meine „<rs type="work" ref="#pmb353046"
+                  >Humoresken u. Ph.</rs>“ an Frau <rs type="person" ref="#pmb365394">v.
+                  Beckerath</rs> nach<lb/> Rüdesheim geschickt. <rs type="person" ref="#pmb25512"
+                  >Stettenheim</rs> bekommt von mir die<lb/> „Letzten Spaziergänge“ <rs
+                  type="person" ref="#pmb25237">Spitzer</rs>’s, über welche er große Freude
+               hat.<lb/> Einer der Wenigen, die so etwas gehörig zu schätzen wissen.<lb/>
+               <rs type="person" ref="#pmb25512">Stettenheim</rs>’s Parodie der „Glocke“ – gegen
+                  „<rs type="work" ref="#pmb31735">Die versunkene<lb/> Glocke</rs>“ <rs
+                  type="person" ref="#pmb11617">Hauptmann</rs>’s u. die Modernen.</p>
          </div>
       </body>
    </text>
