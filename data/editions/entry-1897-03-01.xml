@@ -10,13 +10,15 @@
             <title type="iso-date" when-iso="1897-03-01" n="01"/>
             <title level="a">Montag, 1. März 1897</title>
             <author ref="#pmb11857">Kalbeck, Max</author>
-            <editor ref="https://orcid.org/0009-0002-3219-2839" xml:id="hrost">Rost, Henrike</editor>
+            <editor ref="https://orcid.org/0009-0002-3219-2839" xml:id="hrost">Rost,
+               Henrike</editor>
             <funder ref="https://d-nb.info/gnd/2054142-9">
                <name>Fonds zur Förderung der Wissenschaftlichen Forschung (FWF)</name>
             </funder>
          </titleStmt>
          <publicationStmt>
-            <publisher ref="https://d-nb.info/gnd/5299670-0">Universität für Musik und Darstellende Kunst Wien</publisher>
+            <publisher ref="https://d-nb.info/gnd/5299670-0">Universität für Musik und Darstellende
+               Kunst Wien</publisher>
             <pubPlace>Wien</pubPlace>
             <date when="2026">2026</date>
             <availability>
@@ -45,11 +47,12 @@
             </listWit>
          </sourceDesc>
       </fileDesc>
-    <profileDesc>
-      <handNotes>
-        <handNote xml:id="hand__kalbeck_bs_lk" medium="Bleistift" style="lateinische-kurrent">
-          Kalbecks Handschrift, Bleistift</handNote></handNotes>
-    </profileDesc>
+      <profileDesc>
+         <handNotes>
+            <handNote xml:id="hand__kalbeck_bs_lk" medium="Bleistift" style="lateinische-kurrent">
+               Kalbecks Handschrift, Bleistift</handNote>
+         </handNotes>
+      </profileDesc>
       <encodingDesc>
        <appInfo>
             <application ident="transkribus" version="1.26.0">
@@ -77,28 +80,29 @@
    <text>
       <body>
          <head>1 März</head>
-            <div hand="#hand__kalbeck">
-            <p><seg rendition="#right">Montag.</seg><lb/>Heftiger Widerwille gegen das fällige Musikfeuilleton. Meine Unlust<lb/>
-durch einen vehementen Schnupfen noch gesteigert. Die „Versunkene Glocke“,<lb/>
-die ich immer wieder lese, trägt nicht dazu bei, meinen Kopf von seiner<lb/>
-Eingenommenheit zu befreien. Besuch auf dem Bureau. Mit <rs type="person" ref="#pmb114748">Ziegler</rs>,<lb/>
-<rs type="person" ref="#pmb12460">Pötzl</rs> u. <rs type="person" ref="#pmb176813">Franceschini</rs> zus. im Lesezimmer verwegene Gespräche geführt.<lb/>
-<rs type="person" ref="#pmb114748">Ziegler</rs> zum Todtlachen spaßhaft mit seiner nichtswürdigen Kindes-<lb break="no"/>
-unschuld. Er behauptet, so naiv zu sein wie seine Schriften, es<lb/>
-aber sofort zu merken, wenn er es sei – eine Einfalt, die sich<lb/>
-selbst durchschaut! <rs type="person" ref="#pmb4785">Zasche</rs>’s Karikaturen in dem Ballbüchlein<lb/>
-der „Concordia“. Ich bin darin als wandelndes Orchester mit der von<lb/>
-<rs type="person" ref="#pmb2150">Bauer</rs> beigestellten Unterschrift: „Der Bravour-Arier“. Das<lb/>
-Gefühl, feierlich von <rs type="person" ref="#pmb2150">Bauer</rs> beneidet u. gehaßt zu werden, erhält<lb/>
-neue Nahrung. Ich war früher zu herzlich gegen ihn – mein alter Fehler. Das<lb/>
-nagende Bewußtsein seiner Inferiorität verzehrt die Freundschaft.<lb/>
-Den Leuten von der „<rs type="institution" ref="#pmb29351">N. fr. Presse</rs>“ macht er den Hof, weil er<lb/>
-sich im Stillen einbildet, dort einmal unterzukriechen, als ob sie<lb/>
-dort einen unliterarischen Spaßmacher gebrauchen könnten. Am<lb/>
-Nachmittag <rs type="person" ref="#pmb342788">Helene Vesque</rs> bei mir, die über den Abend bleibt.<lb/>
-Vorlesung aus <rs type="person" ref="#pmb7905">Holtei</rs>’s lieben Schlesischen Gedichten „Suste nischt<lb/>
-ack heem!“ Mächtiges Heimweh nach <rs type="place" ref="#pmb677">Breslau</rs> u. Schlesien.<lb/>
-<rs type="person" ref="#pmb7905">Holtei</rs>’s Persönlichkeit ist mir lebendig gegenwärtig.</p>
+         <div hand="#hand__kalbeck">
+            <p><seg rendition="#right">Montag.</seg><lb/>Heftiger Widerwille gegen das fällige
+               Musikfeuilleton. Meine Unlust<lb/> durch einen vehementen Schnupfen noch gesteigert.
+               Die „<rs type="work" ref="#pmb31735">Versunkene Glocke</rs>“,<lb/> die ich immer
+               wieder lese, trägt nicht dazu bei, meinen Kopf von seiner<lb/> Eingenommenheit zu
+               befreien. Besuch auf dem Bureau. Mit <rs type="person" ref="#pmb114748">Ziegler</rs>,<lb/>
+               <rs type="person" ref="#pmb12460">Pötzl</rs> u. <rs type="person" ref="#pmb176813">Franceschini</rs> zus. im Lesezimmer verwegene Gespräche geführt.<lb/>
+               <rs type="person" ref="#pmb114748">Ziegler</rs> zum Todtlachen spaßhaft mit seiner
+               nichtswürdigen Kindes-<lb break="no"/> unschuld. Er behauptet, so naiv zu sein wie
+               seine Schriften, es<lb/> aber sofort zu merken, wenn er es sei – eine Einfalt, die
+               sich<lb/> selbst durchschaut! <rs type="person" ref="#pmb4785">Zasche</rs>’s
+               Karikaturen in dem Ballbüchlein<lb/> der „Concordia“. Ich bin darin als wandelndes
+               Orchester mit der von<lb/>
+               <rs type="person" ref="#pmb2150">Bauer</rs> beigestellten Unterschrift: „Der
+               Bravour-Arier“. Das<lb/> Gefühl, feierlich von <rs type="person" ref="#pmb2150">Bauer</rs> beneidet u. gehaßt zu werden, erhält<lb/> neue Nahrung. Ich war früher
+               zu herzlich gegen ihn – mein alter Fehler. Das<lb/> nagende Bewußtsein seiner
+               Inferiorität verzehrt die Freundschaft.<lb/> Den Leuten von der „<rs type="institution" ref="#pmb29351">N. fr. Presse</rs>“ macht er den Hof, weil
+               er<lb/> sich im Stillen einbildet, dort einmal unterzukriechen, als ob sie<lb/> dort
+               einen unliterarischen Spaßmacher gebrauchen könnten. Am<lb/> Nachmittag <rs type="person" ref="#pmb342788">Helene Vesque</rs> bei mir, die über den Abend
+               bleibt.<lb/> Vorlesung aus <rs type="person" ref="#pmb7905">Holtei</rs>’s lieben
+               Schlesischen Gedichten „Suste nischt<lb/> ack heem!“ Mächtiges Heimweh nach <rs type="place" ref="#pmb677">Breslau</rs> u. Schlesien.<lb/>
+               <rs type="person" ref="#pmb7905">Holtei</rs>’s Persönlichkeit ist mir lebendig
+               gegenwärtig.</p>
          </div>
       </body>
    </text>

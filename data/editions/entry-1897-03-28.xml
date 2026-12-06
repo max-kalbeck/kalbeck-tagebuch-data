@@ -10,13 +10,15 @@
             <title type="iso-date" when-iso="1897-03-28" n="01"/>
             <title level="a">Sonntag, 28. März 1897</title>
             <author ref="#pmb11857">Kalbeck, Max</author>
-            <editor ref="https://orcid.org/0009-0002-3219-2839" xml:id="hrost">Rost, Henrike</editor>
+            <editor ref="https://orcid.org/0009-0002-3219-2839" xml:id="hrost">Rost,
+               Henrike</editor>
             <funder ref="https://d-nb.info/gnd/2054142-9">
                <name>Fonds zur Förderung der Wissenschaftlichen Forschung (FWF)</name>
             </funder>
          </titleStmt>
          <publicationStmt>
-            <publisher ref="https://d-nb.info/gnd/5299670-0">Universität für Musik und Darstellende Kunst Wien</publisher>
+            <publisher ref="https://d-nb.info/gnd/5299670-0">Universität für Musik und Darstellende
+               Kunst Wien</publisher>
             <pubPlace>Wien</pubPlace>
             <date when="2026">2026</date>
             <availability>
@@ -45,11 +47,12 @@
             </listWit>
          </sourceDesc>
       </fileDesc>
-    <profileDesc>
-      <handNotes>
-        <handNote xml:id="hand__kalbeck_bs_lk" medium="Bleistift" style="lateinische-kurrent">
-          Kalbecks Handschrift, Bleistift</handNote></handNotes>
-    </profileDesc>
+      <profileDesc>
+         <handNotes>
+            <handNote xml:id="hand__kalbeck_bs_lk" medium="Bleistift" style="lateinische-kurrent">
+               Kalbecks Handschrift, Bleistift</handNote>
+         </handNotes>
+      </profileDesc>
       <encodingDesc>
        <appInfo>
             <application ident="transkribus" version="1.26.0">
@@ -76,33 +79,34 @@
    <text>
       <body>
          <head>28 März</head>
-            <div hand="#hand__kalbeck">
-            <p><add hand="#hand__kalbeck_bs_lk" place="top-left">x<note type="editorische-anmerkung">Mit derartigen Bleistiftmarkierungen („+“, „x“ etc.) kennzeichnete Max Kalbeck Tagebucheinträge, die er für seine biografische Arbeit zu Johannes Brahms als relevant erachtete.</note></add><lb/><seg rendition="#left">Sonntag.</seg><lb/>Mit <rs type="person" ref="#pmb8088">Paul</rs> ins Männergesangsvereinsconcert. Dort stellt sich mir meine<lb/>
-Nachbarschaft, ein liebenswürdiges altes Ehepaar, Hr. u. Frau Ob. Baurat X.,<lb/>
-als Verehrer meiner Zeitungsaufsätze vor. Besonders d. Artikel<note>Erschienen im <ref target="https://anno.onb.ac.at/cgi-content/anno?aid=nwg&amp;datum=18970311&amp;seite=1&amp;zoom=33&amp;query=%22%C2%BBdie%2Byerlnntene%2BGlocke%C2%AB%2C%2Beln%2Bdenttches%2BMdrchendrama%2Bls%2Bfitnf%22&amp;ref=anno-search">„Neuen Wiener Tagblatt“ vom 11. März 1897</ref>.</note> über<lb/>
-„<rs type="work" ref="#pmb31735">Die vers. Glocke</rs>“ hat es ihnen angethan. Nach dem Concert sprechen wir<lb/>
-bei <rs type="person" ref="#pmb10989">Brahms</rs> vor. Es scheint zu Ende zu gehen. Frau <rs type="person" ref="#pmb106633">Truxa</rs> klagt<lb/>
-über die Zudringlichkeit u. Tactlosigkeit d. Leute, die sich mit ihr zanken,<lb/>
-weil sie nicht zu dem Patienten hineingelassen werden. Miller u. <rs type="person" ref="#pmb342797">Faber</rs><lb/>
-sind die Einzigen, die Zutritt haben. <rs type="person" ref="#pmb10989">Br.</rs> ist vollkommen apathisch.<lb/>
-Nur vor Frau Tr. zeigt er sein ganzes Elend, das er, ein eigensinniges<lb/>
-Kind, sogar vor dem Arzte zu verbergen sucht. Mit ihm u. den beiden<lb/>
-Freunden spricht er überlaut, während er sonst nur flüstert, weil ihn jedes<lb/>
-Wort, das er spricht od. hört, anstrengt. Nach jedem Besuche liegt er<lb/>
-da wie todt u. läßt sich mit Wein laben. Frau Tr. fürchtet, die<lb/>
-schwierige Position, in der sie sich befindet, nicht aufrecht halten zu<lb/>
-können. Ich rede ihr gut zu. Mit dem Gedanken, <rs type="person" ref="#pmb10989">Brahms</rs> am<lb/>
-Sonntag z. letzten Male gesehen u. gesprochen zu haben, habe ich mich<lb/>
-schon vertraut gemacht. Ich will ihn nicht mehr sehen, weder im Leben<lb/>
-noch im Tode. <rs type="person" ref="#pmb8088">Paul</rs> äußert seine Teilnahme den ganzen Weg über,<lb/>
-indem er mich immer wieder über d. „Onkel Brahms“ ausfrägt. Wir<lb/>
-machen einen weiten Bogen durch die demolirten Gelände a. d. Wien<lb/>
-u. d. Stadtpark. Die schöne Vedute von d. Elisabetbrücke aus so ver-<lb break="no"/>
-wüstet u. entstellt zu sehen, hat <rs type="person" ref="#pmb10989">Br.</rs> seine letzten Wochen verbittert.<lb/>
-An dem prächtigen Bilde hatten wir oft zusammen unsere Freude, ich immer<lb/>
-auch für mich, so oft ich zu ihm ging. – <rs type="person" ref="#pmb342788">Helene Vesque</rs> schreibt einen<lb/>
-langen Brief u. legt eine eben für mich bei ihr eingetroffene Sendung der<lb/>
-Frau <rs type="person" ref="#pmb365433">v. Holstein</rs> bei. Abends bei <rs type="person" ref="#pmb24622 #pmb24613">Schwarz</rs>.</p>
+         <div hand="#hand__kalbeck">
+            <p><add hand="#hand__kalbeck_bs_lk" place="top-left">x<note type="editorische-anmerkung">Mit derartigen Bleistiftmarkierungen („+“, „x“ etc.) kennzeichnete Max Kalbeck
+                     Tagebucheinträge, die er für seine biografische Arbeit zu Johannes Brahms als
+                     relevant erachtete.</note></add><lb/><seg rendition="#left">Sonntag.</seg><lb/>Mit <rs type="person" ref="#pmb8088">Paul</rs> ins
+               Männergesangsvereinsconcert. Dort stellt sich mir meine<lb/> Nachbarschaft, ein
+               liebenswürdiges altes Ehepaar, Hr. u. Frau Ob. Baurat X.,<lb/> als Verehrer meiner
+               Zeitungsaufsätze vor. Besonders d. Artikel<note>Erschienen im <ref target="https://anno.onb.ac.at/cgi-content/anno?aid=nwg&amp;datum=18970311&amp;seite=1&amp;zoom=33&amp;query=%22%C2%BBdie%2Byerlnntene%2BGlocke%C2%AB%2C%2Beln%2Bdenttches%2BMdrchendrama%2Bls%2Bfitnf%22&amp;ref=anno-search">„Neuen Wiener Tagblatt“ vom 11. März 1897</ref>.</note> über<lb/> „<rs type="work" ref="#pmb31735">Die vers. Glocke</rs>“ hat es ihnen angethan. Nach dem
+               Concert sprechen wir<lb/> bei <rs type="person" ref="#pmb10989">Brahms</rs> vor. Es
+               scheint zu Ende zu gehen. Frau <rs type="person" ref="#pmb106633">Truxa</rs>
+               klagt<lb/> über die Zudringlichkeit u. Tactlosigkeit d. Leute, die sich mit ihr
+               zanken,<lb/> weil sie nicht zu dem Patienten hineingelassen werden. Miller u. <rs type="person" ref="#pmb342797">Faber</rs><lb/> sind die Einzigen, die Zutritt
+               haben. <rs type="person" ref="#pmb10989">Br.</rs> ist vollkommen apathisch.<lb/> Nur
+               vor Frau Tr. zeigt er sein ganzes Elend, das er, ein eigensinniges<lb/> Kind, sogar
+               vor dem Arzte zu verbergen sucht. Mit ihm u. den beiden<lb/> Freunden spricht er
+               überlaut, während er sonst nur flüstert, weil ihn jedes<lb/> Wort, das er spricht od.
+               hört, anstrengt. Nach jedem Besuche liegt er<lb/> da wie todt u. läßt sich mit Wein
+               laben. Frau Tr. fürchtet, die<lb/> schwierige Position, in der sie sich befindet,
+               nicht aufrecht halten zu<lb/> können. Ich rede ihr gut zu. Mit dem Gedanken, <rs type="person" ref="#pmb10989">Brahms</rs> am<lb/> Sonntag z. letzten Male gesehen
+               u. gesprochen zu haben, habe ich mich<lb/> schon vertraut gemacht. Ich will ihn nicht
+               mehr sehen, weder im Leben<lb/> noch im Tode. <rs type="person" ref="#pmb8088">Paul</rs> äußert seine Teilnahme den ganzen Weg über,<lb/> indem er mich immer
+               wieder über d. „Onkel Brahms“ ausfrägt. Wir<lb/> machen einen weiten Bogen durch die
+               demolirten Gelände a. d. Wien<lb/> u. d. Stadtpark. Die schöne Vedute von d.
+               Elisabetbrücke aus so ver-<lb break="no"/> wüstet u. entstellt zu sehen, hat <rs type="person" ref="#pmb10989">Br.</rs> seine letzten Wochen verbittert.<lb/> An
+               dem prächtigen Bilde hatten wir oft zusammen unsere Freude, ich immer<lb/> auch für
+               mich, so oft ich zu ihm ging. – <rs type="person" ref="#pmb342788">Helene Vesque</rs>
+               schreibt einen<lb/> langen Brief u. legt eine eben für mich bei ihr eingetroffene
+               Sendung der<lb/> Frau <rs type="person" ref="#pmb365433">v. Holstein</rs> bei. Abends
+               bei <rs type="person" ref="#pmb24622 #pmb24613">Schwarz</rs>.</p>
          </div>
       </body>
    </text>

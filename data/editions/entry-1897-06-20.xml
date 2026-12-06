@@ -47,11 +47,12 @@
             </listWit>
          </sourceDesc>
       </fileDesc>
-    <profileDesc>
-      <handNotes>
-        <handNote xml:id="hand__kalbeck_bs_lk" medium="Bleistift" style="lateinische-kurrent">
-          Kalbecks Handschrift, Bleistift</handNote></handNotes>
-    </profileDesc>
+      <profileDesc>
+         <handNotes>
+            <handNote xml:id="hand__kalbeck_bs_lk" medium="Bleistift" style="lateinische-kurrent">
+               Kalbecks Handschrift, Bleistift</handNote>
+         </handNotes>
+      </profileDesc>
       <encodingDesc>
        <appInfo>
             <application ident="transkribus" version="1.26.0">
@@ -78,12 +79,12 @@
    <text>
       <body>
          <head>20 Juni</head>
-            <div hand="#hand__kalbeck">
-            <p><seg rendition="#left">Sonntag.</seg><lb/>Meine „<rs type="work" ref="#pmb353046">Humoresken u. Ph.</rs>“ an Frau <rs type="person" ref="#pmb365394">v. Beckerath</rs>
-               nach<lb/> Rüdesheim geschickt. <rs type="person" ref="#pmb25512">Stettenheim</rs> bekommt von mir die<lb/> „Letzten
-               Spaziergänge“ <rs type="person" ref="#pmb25237">Spitzer</rs>’s, über welche er große Freude hat.<lb/> Einer der Wenigen, die
-               so etwas gehörig zu schätzen wissen.<lb/> <rs type="person" ref="#pmb25512">Stettenheim</rs>’s Parodie der „Glocke“ – gegen
-               „Die versunkene<lb/> Glocke“ <rs type="person" ref="#pmb11617">Hauptmann</rs>’s u. die Modernen.</p>
+         <div hand="#hand__kalbeck">
+            <p><seg rendition="#left">Sonntag.</seg><lb/>Meine „<rs type="work" ref="#pmb353046">Humoresken u. Ph.</rs>“ an Frau <rs type="person" ref="#pmb365394">v.
+                  Beckerath</rs> nach<lb/> Rüdesheim geschickt. <rs type="person" ref="#pmb25512">Stettenheim</rs> bekommt von mir die<lb/> „Letzten Spaziergänge“ <rs type="person" ref="#pmb25237">Spitzer</rs>’s, über welche er große Freude
+               hat.<lb/> Einer der Wenigen, die so etwas gehörig zu schätzen wissen.<lb/>
+               <rs type="person" ref="#pmb25512">Stettenheim</rs>’s Parodie der „Glocke“ – gegen
+                  „<rs type="work" ref="#pmb31735">Die versunkene<lb/> Glocke</rs>“ <rs type="person" ref="#pmb11617">Hauptmann</rs>’s u. die Modernen.</p>
          </div>
       </body>
    </text>
