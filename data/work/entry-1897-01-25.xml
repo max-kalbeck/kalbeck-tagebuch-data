@@ -68,15 +68,17 @@
                   Concert-Feuilleton<note>Erschienen im <ref
                      target="https://anno.onb.ac.at/cgi-content/anno?aid=nwg&amp;datum=18970126&amp;seite=1&amp;zoom=33&amp;query=%22Materie%22&amp;ref=anno-search"
                      >„Neuen Wiener Tagblatt“ am 26. Jänner 1897</ref>.</note> gearbeitet u.
-               es,<lb/> da das Feuer auf die Nägel brannte, kurz vor Anfang des<lb/> Concertes
-               beendet. Im <rs type="event" ref="#pmb408130">Concert <rs type="work" ref="#pmb9652"
-                     >Sauer</rs></rs> Frau <rs type="person" ref="#pmb360480">Door</rs> u. <rs
-                  type="person" ref="#pmb364645">Jenny</rs><lb/> neben uns. Wir können es beide
-               nicht begreifen, <subst>
+               es,<lb/> da das Feuer auf die Nägel brannte, kurz vor Anfang des<lb/>
+               <rs type="event" ref="#pmb408130" subtype="implied">Concertes</rs> beendet. Im <rs
+                  type="event" ref="#pmb408130">Concert <rs type="person" ref="#pmb9652"
+                  >Sauer</rs></rs> Frau <rs type="person" ref="#pmb360480">Door</rs> u. <rs
+                  type="person" ref="#pmb364645">Jenny</rs><lb/> neben <rs type="person"
+                  ref="#pmb11857 #pmb36699" subtype="implied">uns</rs>. Wir können es beide nicht
+               begreifen, <subst>
                   <del rendition="#overwritten">daß</del>
                   <add place="inline">wie</add>
                </subst>
-               <del>man</del>es<lb/> Leute giebt, die sich nach verlorenem Spiel (im Tarok) noch
+               <del>man</del> es<lb/> Leute giebt, die sich nach verlorenem Spiel (im Tarok) noch
                   mit-<lb break="no"/> einander über dasselbe streiten. (Sehr gut!) Mit <rs
                   type="person" ref="#pmb11684">Heuberger</rs><lb/> nach Hause.</p>
          </div>

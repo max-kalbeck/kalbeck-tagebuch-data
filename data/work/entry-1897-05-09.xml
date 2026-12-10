@@ -1,6 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
-	schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
    <teiHeader>
       <fileDesc>
          <titleStmt>
@@ -8,13 +9,15 @@
             <title type="iso-date" when-iso="1897-05-09" n="01"/>
             <title level="a">Sonntag, 9. Mai 1897</title>
             <author ref="#pmb11857">Kalbeck, Max</author>
-            <editor ref="https://orcid.org/0009-0002-3219-2839" xml:id="hrost">Rost, Henrike</editor>
+            <editor ref="https://orcid.org/0009-0002-3219-2839" xml:id="hrost">Rost,
+               Henrike</editor>
             <funder ref="https://d-nb.info/gnd/2054142-9">
                <name>Fonds zur Förderung der Wissenschaftlichen Forschung (FWF)</name>
             </funder>
          </titleStmt>
          <publicationStmt>
-            <publisher ref="https://d-nb.info/gnd/5299670-0">Universität für Musik und Darstellende Kunst Wien</publisher>
+            <publisher ref="https://d-nb.info/gnd/5299670-0">Universität für Musik und Darstellende
+               Kunst Wien</publisher>
             <pubPlace>Wien</pubPlace>
             <date when="2026">2026</date>
             <availability>
@@ -35,7 +38,8 @@
                            <ab>Beschreibung der Quelle</ab>
                         </objectDesc>
                         <handDesc>
-                           <handNote xml:id="hand__kalbeck" medium="schwarze Tinte" style="lateinische-kurrent">Kalbecks Handschrift</handNote>
+                           <handNote xml:id="hand__kalbeck" medium="schwarze Tinte"
+                              style="lateinische-kurrent">Kalbecks Handschrift</handNote>
                         </handDesc>
                      </physDesc>
                   </msDesc>
@@ -43,11 +47,12 @@
             </listWit>
          </sourceDesc>
       </fileDesc>
-    <profileDesc>
-      <handNotes>
-        <handNote xml:id="hand__kalbeck_bs_lk" medium="Bleistift" style="lateinische-kurrent">
-          Kalbecks Handschrift, Bleistift</handNote></handNotes>
-    </profileDesc>
+      <profileDesc>
+         <handNotes>
+            <handNote xml:id="hand__kalbeck_bs_lk" medium="Bleistift" style="lateinische-kurrent">
+               Kalbecks Handschrift, Bleistift</handNote>
+         </handNotes>
+      </profileDesc>
       <revisionDesc status="wip">
          <change who="#hrost" when="2026-05-31">Dokument angelegt</change>
       </revisionDesc>
@@ -58,39 +63,50 @@
    <text>
       <body>
          <head>9 Mai</head>
-            <div hand="#hand__kalbeck">
-            <p><seg rendition="#left">Sonntag.</seg><lb/>En famille in <rs type="place" ref="#pmb169">Pötzleinsdorf</rs> bei <rs type="person" ref="#pmb3744 #pmb12205">Mautner’s</rs> zu Tische. <rs type="person" ref="#pmb2202">Singer</rs>,<lb/>
-Dr. Winter, Frau Charlemont, Frau Sax, Director <rs type="person" ref="#pmb11036">Burckhard</rs>.<lb/>
-Mit <rs type="person" ref="#pmb2202">Singer</rs> zu Fuß ins <rs type="place" ref="#pmb533">Cottage</rs>. <rs type="person" ref="#pmb11036">Burckhard</rs> bereitet – in meiner<lb/>
-Abwesenheit, während ich mit Dr. Winter im Park spaziere – seinen<lb/>
-Rückzug vor. Am Abend in „Don Juan“. Meine Bearbeitung ist kaum<lb/>
-noch zu erkennen. Die Sedlmair (Donna Anna), [eingefügt: <rs type="person" ref="#pmb4551">Dippel</rs> (Ottavio)] und <rs type="person" ref="#pmb96340">Grengg</rs> (Comthur)<lb/>
-singen den alten Text, u. auch <rs type="person" ref="#pmb102664">Ritter</rs> kann nicht umhin, stellenweise<lb/>
-zu dem geliebten Opernblödsinn zurückzukehren. Correct u. in jeder<lb/>
-Hinsicht vortrefflich <rs type="person" ref="#pmb96904">Hesch</rs> als Leporello. Vor der Oper einen<lb/>
-Sprung zu <rs type="person" ref="#pmb174597 #pmb160741">Kantor’s</rs> hinauf. Frau <rs type="person" ref="#pmb160741">Sida</rs> endlich wieder auf den Beinen.<lb/>
-Die jungen Damen schon voraus. Wir sollen nach dem Theater zu<lb/>
-ihnen kommen, schicken einen Boten nach Hause und gehen zuletzt doch nicht<lb/>
-hin, sondern speisen im Beisel nebenan zu Nacht. Ärgerliche Misverständnisse<lb/>
-u. Empfindeleien – meinerseits.<lb/>
-[7. Mai]<lb/>
-Freitag. legen. Mit Befremden sehe ich unter frischen Kränzen (einer von <rs type="person" ref="#pmb3031">Alice<lb/>
-Barbi</rs>) eine breitspurige Schleife mit der Aufschrift: „? u. <rs type="person" ref="#pmb355876">Marie Fellinger</rs><lb/>
-dem theuren Freunde“. O vanitas! vanitatum vanitas! Unsere Flieder-<lb break="no"/>
-u. Rosensträuße sind namenlos – wie unser Schmerz. Schräg über von dem<lb/>
-Grabe wird an einem Marmordenkmal für _ Suppé gearbeitet. Er, der<lb/>
-windige <rs type="person" ref="#pmb114476">Herbeck</rs> und der Clavierbauer Stoecker liegen auch in dem Rondel<lb/>
-mit <rs type="person" ref="#pmb10866">Beethoven</rs>, <rs type="person" ref="#pmb12729">Schubert</rs>, <rs type="person" ref="#pmb12303">Mozart</rs> u. <rs type="person" ref="#pmb10989">Brahms</rs> zusammen! Wie lächerlich<lb/>
-ist der Pomp, der auf dem Grabe eines <rs type="person" ref="#pmb115772">Prix</rs> entfaltet wird!<lb/>
-[8. Mai]<lb/>
-Samstag. Den ganzen Tag über drängen sich Besucher. Miller bringt mir<lb/>
-neue Abzüge und Vergrößerungen der Photographie. Ich schicke ein großes Bild<lb/>
-an <rs type="person" ref="#pmb18873">Joachim</rs>, ein kleines an <rs type="person" ref="#pmb194632">Stanford</rs>, ein dito an Prof. <rs type="person" ref="#pmb355905">Engelmann</rs> nach<lb/>
-<rs type="place" ref="#pmb60146">Utrecht</rs>. <rs type="person" ref="#pmb342797">Faber</rs> bleibt über eine Stunde bei mir u. weiht mich in die Geheimnisse<lb/>
-der Familie Brahms ein. 1865, ein halbes Jahr vor d. Tode d. Mutter haben sich<lb/>
-die Eltern scheiden lassen, angeblich, weil Frau Br. zu Gunsten ihrer Tochter Gelder<lb/>
-unterschlagen hatte. <rs type="person" ref="#pmb10989">Br.</rs> mußte d. Vater Recht geben, so verzweifelt er über den<lb/>
-unheilbaren Bruch war. Für beide Eltern, auch für Schwester u. Schwager (Uhrmacher in</p>
+         <div hand="#hand__kalbeck">
+            <p><seg rendition="#left">Sonntag.</seg><lb/>En famille in <rs type="place"
+                  ref="#pmb169">Pötzleinsdorf</rs> bei <rs type="person" ref="#pmb3744 #pmb12205"
+                  >Mautner’s</rs> zu Tische. <rs type="person" ref="#pmb2202">Singer</rs>,<lb/> Dr.
+               Winter, Frau Charlemont, Frau Sax, Director <rs type="person" ref="#pmb11036"
+                  >Burckhard</rs>.<lb/> Mit <rs type="person" ref="#pmb2202">Singer</rs> zu Fuß ins
+                  <rs type="place" ref="#pmb533">Cottage</rs>. <rs type="person" ref="#pmb11036"
+                  >Burckhard</rs> bereitet – in meiner<lb/> Abwesenheit, während ich mit Dr. Winter
+               im Park spaziere – seinen<lb/> Rückzug vor. Am Abend in „Don Juan“. Meine Bearbeitung
+               ist kaum<lb/> noch zu erkennen. Die Sedlmair (Donna Anna), [eingefügt: <rs
+                  type="person" ref="#pmb4551">Dippel</rs> (Ottavio)] und <rs type="person"
+                  ref="#pmb96340">Grengg</rs> (Comthur)<lb/> singen den alten Text, u. auch <rs
+                  type="person" ref="#pmb102664">Ritter</rs> kann nicht umhin, stellenweise<lb/> zu
+               dem geliebten Opernblödsinn zurückzukehren. Correct u. in jeder<lb/> Hinsicht
+               vortrefflich <rs type="person" ref="#pmb96904">Hesch</rs> als Leporello. Vor der Oper
+               einen<lb/> Sprung zu <rs type="person" ref="#pmb174597 #pmb160741">Kantor’s</rs>
+               hinauf. Frau <rs type="person" ref="#pmb160741">Sida</rs> endlich wieder auf den
+               Beinen.<lb/> Die jungen Damen schon voraus. Wir sollen nach dem Theater zu<lb/> ihnen
+               kommen, schicken einen Boten nach Hause und gehen zuletzt doch nicht<lb/> hin,
+               sondern speisen im Beisel nebenan zu Nacht. Ärgerliche Misverständnisse<lb/> u.
+               Empfindeleien – meinerseits.<lb/> [7. Mai]<lb/> Freitag. legen. Mit Befremden sehe
+               ich unter frischen Kränzen (einer von <rs type="person" ref="#pmb3031">Alice<lb/>
+                  Barbi</rs>) eine breitspurige Schleife mit der Aufschrift: „? u. <rs type="person"
+                  ref="#pmb355876">Marie Fellinger</rs><lb/> dem theuren Freunde“. O vanitas!
+               vanitatum vanitas! Unsere Flieder-<lb break="no"/> u. Rosensträuße sind namenlos –
+               wie unser Schmerz. Schräg über von dem<lb/> Grabe wird an einem Marmordenkmal für _
+               Suppé gearbeitet. Er, der<lb/> windige <rs type="person" ref="#pmb114476"
+                  >Herbeck</rs> und der Clavierbauer Stoecker liegen auch in dem Rondel<lb/> mit <rs
+                  type="person" ref="#pmb10866">Beethoven</rs>, <rs type="person" ref="#pmb12729"
+                  >Schubert</rs>, <rs type="person" ref="#pmb12303">Mozart</rs> u. <rs type="person"
+                  ref="#pmb10989">Brahms</rs> zusammen! Wie lächerlich<lb/> ist der Pomp, der auf
+               dem Grabe eines <rs type="person" ref="#pmb115772">Prix</rs> entfaltet wird!<lb/> [8.
+               Mai]<lb/> Samstag. Den ganzen Tag über drängen sich Besucher. Miller bringt mir<lb/>
+               neue Abzüge und Vergrößerungen der Photographie. Ich schicke ein großes Bild<lb/> an
+                  <rs type="person" ref="#pmb18873">Joachim</rs>, ein kleines an <rs type="person"
+                  ref="#pmb194632">Stanford</rs>, ein dito an Prof. <rs type="person"
+                  ref="#pmb355905">Engelmann</rs> nach<lb/>
+               <rs type="place" ref="#pmb60146">Utrecht</rs>. <rs type="person" ref="#pmb342797"
+                  >Faber</rs> bleibt über eine Stunde bei mir u. weiht mich in die Geheimnisse<lb/>
+               der Familie Brahms ein. 1865, ein halbes Jahr vor d. Tode d. Mutter haben sich<lb/>
+               die Eltern scheiden lassen, angeblich, weil Frau Br. zu Gunsten ihrer Tochter
+               Gelder<lb/> unterschlagen hatte. <rs type="person" ref="#pmb10989">Br.</rs> mußte d.
+               Vater Recht geben, so verzweifelt er über den<lb/> unheilbaren Bruch war. Für beide
+               Eltern, auch für Schwester u. Schwager (Uhrmacher in</p>
          </div>
       </body>
    </text>
