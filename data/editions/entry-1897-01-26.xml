@@ -67,7 +67,8 @@
          </appInfo>
       <styleDefDecl scheme="css" default="false"/>
       <tagsDecl>
-        </tagsDecl>
+        <rendition xml:id="gemination-m">content: "m̄";</rendition>
+      </tagsDecl>
     </encodingDesc>
   <revisionDesc status="wip">
          <change who="#hrost" when="2026-05-31">Dokument angelegt</change>
@@ -87,26 +88,24 @@
                Frau Dr.<lb/>
                <rs type="person" ref="#pmb623630">Hillischer</rs>. Mit ihr u. ihrem <rs type="person" cert="medium" ref="#pmb625367" subtype="implied">Schwager</rs><note type="editorische-anmerkung">Josef Viktor Hillischer hatte 1894 die Verwaltung des
                   Kurbetriebs in Bad Hall von seinem Vater <rs type="person" ref="#pmb623601">Josef
-                     Hermann Hillischer</rs> übernommen. Die Annahme, dass es sich beim ihm um den
-                  erwähnten Schwager handelt, ist zwar wahrscheinlich, <rs type="person" ref="#pmb96942">Hermann Theodor Hillischer</rs> hatte jedoch mehrere
-                  Brüder.</note> aus <rs type="place" ref="#pmb46447">Hall</rs> in der<lb/>
-               <rs type="event" ref="#pmb364957">Schubert-Ausstellung</rs>. In <rs type="person" ref="#pmb9814">Schwind</rs> geschwelgt. Nach Tisch Besuch<lb/> von <rs type="person" ref="#pmb100107">Molden</rs>. Seine naive Auffassung der „<rs type="work" ref="#pmb29971">Wildente</rs>“.<lb/> Prof. <rs type="person" ref="#pmb9617">Röntgen</rs> leistet uns ein Stündchen Gesellschaft. Er<lb/> ist,
+                     Hermann Hillischer</rs> übernommen. Es ist zwar wahrscheinlich, dass es sich
+                  beim ihm um den erwähnten Schwager handelt, <rs type="person" ref="#pmb96942">Hermann Theodor Hillischer</rs> hatte jedoch mehrere Brüder.</note> aus <rs type="place" ref="#pmb46447">Hall</rs> in der<lb/>
+               <rs type="event" ref="#pmb364957">Schubert-Ausstellung</rs>. In <rs type="person" ref="#pmb9814">Schwind</rs> geschwelgt. Nach Tisch<lb/> Besuch von <rs type="person" ref="#pmb100107">Molden</rs>. Seine naive Auffassung der „<rs type="work" ref="#pmb29971">Wildente</rs>“.<lb/> Prof. <rs type="person" ref="#pmb9617">Röntgen</rs> leistet uns ein Stündchen Gesellschaft. Er<lb/> ist,
                trotz dem <rs type="person" ref="#pmb8915">Messchaert</rs> erkrankt ist, auf einen
-               Tag von<lb/> Amsterdam nach <rs type="place" ref="#pmb50">Wien</rs> gekommen, um das
-                  F-Moll-<lb break="no"/> Quintett bei <rs type="institution" ref="#pmb51780"><rs type="person" ref="#pmb12570">Rosé</rs></rs> zu spielen. Morgen fährt er wieder
-               weg.<lb/> Sein Entsetzen über die Fortschritte, welche die Krankheit bei<lb/>
+               Tag von<lb/>
+               <rs type="place" ref="#pmb40709">Amsterdam</rs> nach <rs type="place" ref="#pmb50">Wien</rs> gekommen, um das <rs type="work" ref="#pmb78205">F-Moll-<lb break="no"/> Quintett</rs> bei <rs type="institution" ref="#pmb51780"><rs type="person" ref="#pmb12570">Rosé</rs></rs> zu spielen. Morgen fährt er wieder weg.<lb/>
+               Sein Entsetzen über die Fortschritte, welche die Krankheit bei<lb/>
                <rs type="person" ref="#pmb10989">Brahms</rs> gemacht hat; er findet ihn viel
-               schlechter als im<lb/> November. Der aus <rs type="place" ref="#pmb60146">Utrecht</rs> citirte <rs type="person" ref="#pmb6964">Arzt</rs> hat sich zu
-                  Engel-<lb break="no"/> mann höchst ungünstig geäußert. Auch <rs type="person" ref="#pmb9617">Röntgen</rs> erkennt<lb/> in der außerordentl. Milde des Kranken
-               ein übles Zeichen.<lb/> Wir müssen uns darauf gefaßt machen, ihn bald zu ver-<lb break="no"/> lieren. Heute ist er nicht, wie er anfangs gewollt, zur Probe<lb/>
-               gekommen, sondern hat sich, genau wie neulich, vor Tische ausge-<lb break="no"/>
-               ruht, war dann aber bei <rs type="person" ref="#pmb355863 #pmb355876">Fellinger</rs>
-               auch wieder bald müde.<lb/>
-               <rs type="person" ref="#pmb9617">Röntgen</rs> hat meine <rs type="work" ref="#pmb353046">Humoresken</rs> von s. Vater zu Weihnachten geschenkt<lb/>
-               bekommen und sagt mir die angenehmsten Dinge darüber – er weiß<lb/> sie beinahe
-               auswendig wie Musikstücke. Ich fühle mich in meinen<lb/> Vorsätzen bestärkt, mehr
-               dergl. zu schreiben. Nach dem Concert<lb/> sind wir mit Frau <rs type="person" ref="#pmb160741">Kantor</rs>, <rs type="person" ref="#pmb19070">Rosl</rs> u. <rs type="person" ref="#pmb9617">Röntgen</rs> bei <rs type="place" ref="#pmb29">Sacher</rs>. Musikal.<lb/> Gespräche. Ueber die Appassionata, <rs type="person" ref="#pmb12729">Schubert</rs> u. <rs type="person" ref="#pmb10989">Brahms</rs>.
-               Ein<lb/> würdiger Epilog zu einem genußreichen musikalischen Abend!</p>
+               schlechter als im<lb/> November. Der aus <rs type="place" ref="#pmb60146">Utrecht</rs> citirte <rs type="person" ref="#pmb6964">Arzt</rs> hat sich zu <rs type="person" ref="#pmb355905">Engel-<lb break="no"/> mann</rs> höchst ungünstig
+               geäußert. Auch <rs type="person" ref="#pmb9617">Röntgen</rs> erkennt<lb/> in der
+               außerordentl. Milde des Kranken ein übles Zeichen.<lb/> Wir müssen uns darauf gefaßt
+               machen, ihn bald zu ver-<lb break="no"/> lieren. Heute ist er nicht, wie er anfangs
+               gewollt, zur Probe<lb/> gekommen, sondern hat sich, genau wie neulich, vor Tische
+                  ausge-<lb break="no"/> ruht, war dann aber bei <rs type="person" ref="#pmb355863 #pmb355876">Fellinger</rs> auch wieder bald müde.<lb/>
+               <rs type="person" ref="#pmb9617">Röntgen</rs> hat meine <rs type="work" ref="#pmb353046">Humoresken</rs> von s. Vater zu Weihnachten geschenkt<lb/> beko<c rendition="#gemination-m">mm</c>en und sagt mir die angenehmsten Dinge darüber –
+               er weiß<lb/> sie beinahe auswendig wie Musikstücke. Ich fühle mich in meinen<lb/>
+               Vorsätzen bestärkt, mehr dergl. zu schreiben. Nach dem <rs type="event" ref="#pmb409268">Concert</rs><lb/> sind wir mit Frau <rs type="person" ref="#pmb160741">Kantor</rs>, <rs type="person" ref="#pmb19070">Rosl</rs> u. <rs type="person" ref="#pmb9617">Röntgen</rs> bei <rs type="place" ref="#pmb29">Sacher</rs>. Musikal.<lb/> Gespräche. Ueber die <rs type="work" ref="#pmb201921">Appassionata</rs>, <rs type="person" ref="#pmb12729">Schubert</rs> u. <rs type="person" ref="#pmb10989">Brahms</rs>. Ein<lb/> würdiger Epilog zu einem
+               genußreichen musikalischen Abend!</p>
          </div>
       </body>
    </text>
