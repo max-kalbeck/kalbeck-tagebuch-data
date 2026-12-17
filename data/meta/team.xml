@@ -28,14 +28,14 @@
    </teiHeader>
    <text>
       <body>
-         <div type="section">
+         <div type="level1">
             <head>Projektleitung</head>
 	    <list type="unordered">
                         <item corresp="https://orcid.org/0009-0002-3219-2839">Dr. Henrike Rost</item>
 			<item>Kontakt: <ref  target="mailto:henrike.rost@oeaw.ac.at">henrike.rost@oeaw.ac.at</ref></item>
             </list>
 	</div>
-	<div type="section">
+	<div type="level1">
            <head>Technische Expertise</head>
            	<list type="unordered">
                 <item corresp="https://orcid.org/0000-0002-9575-9372">Mag. Dr. Peter Andorfer</item>
