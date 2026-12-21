@@ -11,6 +11,7 @@
             <author ref="https://orcid.org/0009-0002-3219-2839">Rost, Henrike</author>
             <funder ref="https://d-nb.info/gnd/2054142-9">
                <name>Fonds zur Förderung der Wissenschaftlichen Forschung (FWF)</name>
+               <idno type="GND">https://doi.org/10.55776/PAT1123425</idno>
             </funder>
          </titleStmt>
          <publicationStmt>
@@ -28,12 +29,12 @@
    </teiHeader>
    <text>
       <body>
-            <div type="level1">
-                <head>Publikationen</head>
-                <!-- Beispiel -->
-                <p rendition="ot"><hi rendition="sc">Rost</hi>, Henrike: Drei Frauen und ein Pilz: Rudolf Hans Bartschs Schwammerl. Wie ein Roman das Schubert-Bild prägte. In: Vasiliki Papadopoulou &amp; Stefan Schmidl (Hrsg.), <hi
-                        rendition="i">Das Dreimäderlhaus und der populäre Schubert. Zur Entstehung und Verbreitung eines melodramatischen Komponistenbildes</hi>. Wien: Hollitzer 2026, S. 11–31.</p>
-            </div>
+         <div type="level1">
+            <head>Publikationen</head>
+            <!-- Beispiel -->
+            <p rendition="ot"><hi rendition="sc">Rost</hi>, Henrike: Drei Frauen und ein Pilz: Rudolf Hans Bartschs Schwammerl. Wie ein Roman das Schubert-Bild prägte. In: Vasiliki Papadopoulou &amp; Stefan Schmidl (Hrsg.), <hi rendition="i">Das Dreimäderlhaus und der populäre Schubert. Zur
+                  Entstehung und Verbreitung eines melodramatischen Komponistenbildes</hi>. Wien: Hollitzer 2026, S. 11–31.</p>
+         </div>
       </body>
    </text>
 </TEI>

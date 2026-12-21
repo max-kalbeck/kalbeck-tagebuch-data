@@ -11,6 +11,7 @@
             <author ref="https://orcid.org/0009-0002-3219-2839">Rost, Henrike</author>
             <funder ref="https://d-nb.info/gnd/2054142-9">
                <name>Fonds zur Förderung der Wissenschaftlichen Forschung (FWF)</name>
+               <idno type="GND">https://doi.org/10.55776/PAT1123425</idno>
             </funder>
          </titleStmt>
          <publicationStmt>
@@ -30,19 +31,19 @@
       <body>
          <div type="level1">
             <head>Projektleitung</head>
-	    <list type="unordered">
-                        <item corresp="https://orcid.org/0009-0002-3219-2839">Dr. Henrike Rost</item>
-			<item>Kontakt: <ref  target="mailto:henrike.rost@oeaw.ac.at">henrike.rost@oeaw.ac.at</ref></item>
+            <list type="unordered">
+               <item corresp="https://orcid.org/0009-0002-3219-2839">Dr. Henrike Rost</item>
+               <item>Kontakt: <ref target="mailto:henrike.rost@oeaw.ac.at">henrike.rost@oeaw.ac.at</ref></item>
             </list>
-	</div>
-	<div type="level1">
-           <head>Technische Expertise</head>
-           	<list type="unordered">
-                <item corresp="https://orcid.org/0000-0002-9575-9372">Mag. Dr. Peter Andorfer</item>
-                <item corresp="https://orcid.org/0000-0002-8815-6741">Lic. Mag. Dr. Fernando Sanz-Lázaro</item>
-               </list>
-        </div>
-	<!-- <div>
+         </div>
+         <div type="level1">
+            <head>Technische Expertise</head>
+            <list type="unordered">
+               <item corresp="https://orcid.org/0000-0002-9575-9372">Mag. Dr. Peter Andorfer</item>
+               <item corresp="https://orcid.org/0000-0002-8815-6741">Lic. Mag. Dr. Fernando Sanz-Lázaro</item>
+            </list>
+         </div>
+         <!-- <div>
 	<head>Mitarbeit</head>
 	</div> -->
       </body>

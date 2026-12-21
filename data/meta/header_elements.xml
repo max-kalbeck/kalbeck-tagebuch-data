@@ -4,13 +4,17 @@
     <fileDesc>
       <titleStmt>
         <title>Comon header elements</title>
-          <respStmt>
-            <resp>Data modelling</resp>
-            <persName ref="https://orcid.org/0000-0002-8815-6741">Fernando Sanz-Lázaro</persName>
-          </respStmt>
+        <respStmt>
+          <resp>Data modelling</resp>
+          <persName ref="https://orcid.org/0000-0002-8815-6741">Fernando Sanz-Lázaro</persName>
+        </respStmt>
+        <funder ref="https://d-nb.info/gnd/2054142-9">
+          <name>Fonds zur Förderung der Wissenschaftlichen Forschung (FWF)</name>
+          <idno type="GND">https://doi.org/10.55776/PAT1123425</idno>
+        </funder>
       </titleStmt>
       <publicationStmt>
-       <publisher>Austrian Centre for Digital Humanities</publisher>
+        <publisher>Austrian Centre for Digital Humanities</publisher>
       </publicationStmt>
       <sourceDesc>
         <p>Born digital</p>
@@ -18,22 +22,21 @@
     </fileDesc>
     <profileDesc>
       <handNotes>
-        <handNote xml:id="hand__kalbeck_bs_lk" medium="Bleistift" style="lateinische-kurrent">
-          Kalbecks Handschrift, Bleistift</handNote>
+        <handNote xml:id="hand__kalbeck_bs_lk" medium="Bleistift" style="lateinische-kurrent"> Kalbecks Handschrift, Bleistift</handNote>
       </handNotes>
     </profileDesc>
     <encodingDesc>
-       <appInfo>
-            <application ident="transkribus" version="1.26.0">
-               <label>Transkribus</label>
-               <desc xml:lang="de">Sammlung 2020963</desc>
-               <desc xml:lang="en">collection 2020963</desc>
-            </application>
-            <application ident="custom" version="0.0">
-               <label>Kalbeck-Tagebuch-Data scripts</label>
-               <ptr target="https://github.com/max-kalbeck/kalbeck-tagebuch-data" />
-            </application>
-         </appInfo>
+      <appInfo>
+        <application ident="transkribus" version="1.26.0">
+          <label>Transkribus</label>
+          <desc xml:lang="de">Sammlung 2020963</desc>
+          <desc xml:lang="en">collection 2020963</desc>
+        </application>
+        <application ident="custom" version="0.0">
+          <label>Kalbeck-Tagebuch-Data scripts</label>
+          <ptr target="https://github.com/max-kalbeck/kalbeck-tagebuch-data"/>
+        </application>
+      </appInfo>
       <styleDefDecl scheme="css" default="false"/>
       <tagsDecl>
         <rendition xml:id="center" scheme="css">text-align:center</rendition>
@@ -44,10 +47,10 @@
         <rendition xml:id="top-margin" scheme="css">absolute; top: 0;</rendition>
         <rendition xml:id="bottom-margin" scheme="css">absolute; bottom: 0;</rendition>
         <rendition xml:id="underline">text-decoration: underline;</rendition>
-	<rendition xml:id="overwritten">text-decoration: line-through;</rendition>
-	<rendition xml:id="italics">font-style: italic;</rendition>
-	<rendition xml:id="smallcaps">font-variant: small-caps;</rendition>
-	<rendition xml:id="bold">font-weight: bold;</rendition>
+        <rendition xml:id="overwritten">text-decoration: line-through;</rendition>
+        <rendition xml:id="italics">font-style: italic;</rendition>
+        <rendition xml:id="smallcaps">font-variant: small-caps;</rendition>
+        <rendition xml:id="bold">font-weight: bold;</rendition>
         <rendition xml:id="gemination-m">content: "m̄";</rendition>
         <rendition xml:id="gemination-n">content: "n̄";</rendition>
       </tagsDecl>

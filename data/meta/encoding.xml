@@ -33,46 +33,34 @@
                 </availability>
             </publicationStmt>
             <sourceDesc>
-                <p>Derived from the endoding guidelines of Arthur Schnitzler: Briefwechsel mit
-                    Autorinnen und Autoren, available at <ref target="https://example.com"
-                        >https://hdl.handle.net/21.11115/0000-000E-7536-2</ref>.</p>
+                <p>Derived from the endoding guidelines of Arthur Schnitzler: Briefwechsel mit Autorinnen und Autoren, available at <ref target="https://example.com">https://hdl.handle.net/21.11115/0000-000E-7536-2</ref>.</p>
             </sourceDesc>
         </fileDesc>
     </teiHeader>
     <text>
         <body>
             <div>
-                <p>Hier sind die wichtigsten in den TEI-Dateien verwendeten Elemente und Attribute
-                    ausgewiesen, einschließlich etwaiger Normalisierungen und idiosynkratischer
-                    Verwendungen sowie Adaptierungen. Adressiert ist die Aufstellung dabei nicht nur
-                    an Forscherinnen und Forscher, die mit den Daten weiterarbeiten möchten, sondern
-                    zugleich an uns selbst in der Funktion eines Stylesheets.</p>
+                <p>Hier sind die wichtigsten in den TEI-Dateien verwendeten Elemente und Attribute ausgewiesen, einschließlich etwaiger Normalisierungen und idiosynkratischer Verwendungen sowie Adaptierungen. Adressiert ist die Aufstellung dabei nicht nur an Forscherinnen und Forscher, die mit den
+                    Daten weiterarbeiten möchten, sondern zugleich an uns selbst in der Funktion eines Stylesheets.</p>
                 <p/>
             </div>
             <div type="level1">
                 <head xml:id="Allgemein">Allgemein</head>
                 <p>Die offiziellen Richtlinien der TEI P5 finden sich hier:</p>
                 <p>
-                    <ref target="https://tei-c.org/guidelines/P5/"
-                        >https://tei-c.org/guidelines/P5/</ref>
+                    <ref target="https://tei-c.org/guidelines/P5/">https://tei-c.org/guidelines/P5/</ref>
                 </p>
                 <p>Alle Tagebucheinträge unserer Edition finden sich als XML-Dateien hier:</p>
                 <p>
-                    <ref target="https://github.com/max-kalbeck/kalbeck-tagebuch-data"
-                        >https://github.com/max-kalbeck/kalbeck-tagebuch-data</ref>
+                    <ref target="https://github.com/max-kalbeck/kalbeck-tagebuch-data">https://github.com/max-kalbeck/kalbeck-tagebuch-data</ref>
                 </p>
-                <p>Validiert wird gegen das offizielle TEI-Schema (<code>tei_all.rng</code>), eine
-                    projektspezifische Schema- oder Schematron-Datei ist vorgesehen.</p>
-                <p>Die Bildrechte sind nicht in unserem Besitz, weswegen die Faksimiles nicht
-                    heruntergeladen werden können.</p>
-                <p>Die folgenden Beschreibungen der Verwendungsweisen von Elementen und Attributen
-                    gelten jeweils für das gesamte XML-Dokument. Im Anschluss daran folgt eine
-                    Darstellung des Aufbaus eines solchen Dokuments mit den fixen Bestandteilen.</p>
+                <p>Validiert wird gegen das offizielle TEI-Schema (<code>tei_all.rng</code>), eine projektspezifische Schema- oder Schematron-Datei ist vorgesehen.</p>
+                <p>Die Bildrechte sind nicht in unserem Besitz, weswegen die Faksimiles nicht heruntergeladen werden können.</p>
+                <p>Die folgenden Beschreibungen der Verwendungsweisen von Elementen und Attributen gelten jeweils für das gesamte XML-Dokument. Im Anschluss daran folgt eine Darstellung des Aufbaus eines solchen Dokuments mit den fixen Bestandteilen.</p>
                 <div type="level2">
                     <head xml:id="Stilistisches">Stilistisches</head>
                     <list>
-                        <item>Abkürzungen sind weitgehend zu vermeiden. Ausnahmen in
-                            bibliografischen Angaben: <list>
+                        <item>Abkürzungen sind weitgehend zu vermeiden. Ausnahmen in bibliografischen Angaben: <list>
                                 <item>Nr. für Nummer</item>
                                 <item>Bd. für Band</item>
                                 <item>Aufl. für Auflage</item>
@@ -81,30 +69,19 @@
                                 <item>S. für Seite</item>
                             </list>
                         </item>
-                        <item>Daten sind immer vollständig, aber ohne Nullen auszuschreiben,
-                            einschließlich der Jahresangabe und mit fixem Leerzeichen
-                                (<code>&amp;#160;</code>) zu trennen: »3. 1. 1926« </item>
-                        <item>Österreichisches und bundesdeutsches Deutsch stehen gleichwertig
-                            nebeneinander. </item>
-                        <item>Nach Möglichkeit ist das generische Maskulinum zu umschiffen, beide
-                            Formen sind auszuschreiben. Ansonsten ist das Gendersternchen »*« zu
-                            verwenden.</item>
+                        <item>Daten sind immer vollständig, aber ohne Nullen auszuschreiben, einschließlich der Jahresangabe und mit fixem Leerzeichen (<code>&amp;#160;</code>) zu trennen: »3. 1. 1926« </item>
+                        <item>Österreichisches und bundesdeutsches Deutsch stehen gleichwertig nebeneinander. </item>
+                        <item>Nach Möglichkeit ist das generische Maskulinum zu umschiffen, beide Formen sind auszuschreiben. Ansonsten ist das Gendersternchen »*« zu verwenden.</item>
                     </list>
                 </div>
                 <div type="level2">
                     <head xml:id="Whitespace">Umgang mit Whitespace</head>
-                    <p>XML ist, wenn es zu Abständen und Leerzeichen kommt, problematisch. Doppelte
-                        Leerzeichen benötigen eine Sonderbehandlung wie der Fall, wenn zwischen zwei
-                        Elementen ein Leerzeichen stehen soll. Wir kodieren so, dass wir das
-                        Leerzeichen zwischen zwei Elementen ebenfalls als Element setzen. Dadurch
-                        wissen wir, dass Zwischenräume zwischen Elementen, die wie &gt;&lt; oder
-                        &gt;&#160;&lt; oder &gt;&#160;&#160;&#160;&#160;&lt; aussehen, ignoriert
-                        werden können.</p>
+                    <p>XML ist, wenn es zu Abständen und Leerzeichen kommt, problematisch. Doppelte Leerzeichen benötigen eine Sonderbehandlung wie der Fall, wenn zwischen zwei Elementen ein Leerzeichen stehen soll. Wir kodieren so, dass wir das Leerzeichen zwischen zwei Elementen ebenfalls als
+                        Element setzen. Dadurch wissen wir, dass Zwischenräume zwischen Elementen, die wie &gt;&lt; oder &gt;&#160;&lt; oder &gt;&#160;&#160;&#160;&#160;&lt; aussehen, ignoriert werden können.</p>
                     <div type="example">
                         <p>Beispiel: </p>
                         <p>
-                            <code>&lt;rs type="work" ref="#29923" subtype="implied"&gt;Leo
-                                Golowski&lt;/rs&gt;</code>
+                            <code>&lt;rs type="work" ref="#29923" subtype="implied"&gt;Leo Golowski&lt;/rs&gt;</code>
                         </p>
                         <p>
                             <code>&lt;space unit="chars" quantity="1"/&gt;</code>
@@ -118,15 +95,9 @@
                     <head xml:id="HerausgeberInnentext">Herausgeberinnen- und Herausgebertext</head>
                     <div type="level3">
                         <head xml:id="anchor_note">note</head>
-                        <p>Das Element <code>note</code> wird direkt an der Bezugsstelle im
-                            Fließtext eingefügt, eine Verklammerung über
-                                <code>@xml:id</code>/<code>@corresp</code> entfällt.</p>
-                        <p>Das Element <code>note</code> enthält einen Kommentar der Herausgeberin.
-                            Zwei Fälle kommen vor: <code>note[@type="editorische-anmerkung"]</code>
-                            für eine inhaltliche Erläuterung zum Text (siehe unten), und
-                                <code>note</code> ohne <code>@type</code> für Verweise auf
-                            Zusammenhänge außerhalb des Eintrags, etwa auf einen zeitgleichen
-                            Stammbucheintrag.</p>
+                        <p>Das Element <code>note</code> wird direkt an der Bezugsstelle im Fließtext eingefügt, eine Verklammerung über <code>@xml:id</code>/<code>@corresp</code> entfällt.</p>
+                        <p>Das Element <code>note</code> enthält einen Kommentar der Herausgeberin. Zwei Fälle kommen vor: <code>note[@type="editorische-anmerkung"]</code> für eine inhaltliche Erläuterung zum Text (siehe unten), und <code>note</code> ohne <code>@type</code> für Verweise auf
+                            Zusammenhänge außerhalb des Eintrags, etwa auf einen zeitgleichen Stammbucheintrag.</p>
                     </div>
                     <!-- <div type="level3">
                         <head xml:id="bibl">bibl</head>
@@ -159,32 +130,20 @@
                 <div type="level2">
                     <head xml:id="edierter_text">Edierter Text</head>
                     <div type="level3">
-                        <head xml:id="edierter_text_ref_corresp_key_scribe">@ref, @corresp, @key,
-                            @scribe</head>
-                        <p>Diese Attribute stellen Bezugnahmen auf Entitäten dar, die im Webservice
-                            PMB <ref target="https://pmb.acdh.oeaw.ac.at/"
-                                >https://pmb.acdh.oeaw.ac.at/</ref> verzeichnet sind. Vorangestellt
-                            ist jeder Nummer: »#pmb«, wobei auch mehrere, durch Leerzeichen
-                            getrennte Werte erlaubt sind. </p>
-                        <p>Die Nummern sind am Ende des Dokuments im Element <code>back</code>
-                            aufgelöst. Sie können auch, neben der allgemeinen Suche über die
-                            Datenbank, durch Zugriff auf die API automatisiert in verschiedenen
-                            Formaten (siehe »<code>GET</code>«) abgefragt werden. </p>
+                        <head xml:id="edierter_text_ref_corresp_key_scribe">@ref, @corresp, @key, @scribe</head>
+                        <p>Diese Attribute stellen Bezugnahmen auf Entitäten dar, die im Webservice PMB <ref target="https://pmb.acdh.oeaw.ac.at/">https://pmb.acdh.oeaw.ac.at/</ref> verzeichnet sind. Vorangestellt ist jeder Nummer: »#pmb«, wobei auch mehrere, durch Leerzeichen getrennte Werte
+                            erlaubt sind. </p>
+                        <p>Die Nummern sind am Ende des Dokuments im Element <code>back</code> aufgelöst. Sie können auch, neben der allgemeinen Suche über die Datenbank, durch Zugriff auf die API automatisiert in verschiedenen Formaten (siehe »<code>GET</code>«) abgefragt werden. </p>
 
-                        <p>Verweist, verwendet auf <code>rs</code> (siehe unten), auf Entitäten, die
-                            im Webservice PMB <ref target="https://pmb.acdh.oeaw.ac.at/"
-                                >https://pmb.acdh.oeaw.ac.at/</ref> verzeichnet sind. Vorangestellt
-                            ist jeder Nummer: »#pmb«, wobei auch mehrere, durch Leerzeichen
+                        <p>Verweist, verwendet auf <code>rs</code> (siehe unten), auf Entitäten, die im Webservice PMB <ref target="https://pmb.acdh.oeaw.ac.at/">https://pmb.acdh.oeaw.ac.at/</ref> verzeichnet sind. Vorangestellt ist jeder Nummer: »#pmb«, wobei auch mehrere, durch Leerzeichen
                             getrennte Werte erlaubt sind.</p>
                         <div type="example">
                             <p>Beispiel: </p>
                             <p>
-                                <code>&lt;rs type="person" ref="#pmb2238 #pmb12692"
-                                    subtype="implied"&gt;Kindern&lt;/rs&gt;</code>
+                                <code>&lt;rs type="person" ref="#pmb2238 #pmb12692" subtype="implied"&gt;Kindern&lt;/rs&gt;</code>
                             </p>
                             <p>
-                                <ref target="https://pmb.acdh.oeaw.ac.at/entity/12692/"
-                                    >https://pmb.acdh.oeaw.ac.at/entity/12692/</ref>
+                                <ref target="https://pmb.acdh.oeaw.ac.at/entity/12692/">https://pmb.acdh.oeaw.ac.at/entity/12692/</ref>
                             </p>
                         </div>
                     </div>
@@ -202,10 +161,7 @@
                     </div> -->
                     <div type="level3">
                         <head xml:id="add">add</head>
-                        <p>Hinzufügungen in den Text werden von <code>all</code>-Elementen
-                            eingeschlossen. Das Attribut <code>@place</code> gibt eine genauere
-                            geografische Verortung an: »above«, »below«, »inline«, »margin«,
-                            »mixed«. </p>
+                        <p>Hinzufügungen in den Text werden von <code>all</code>-Elementen eingeschlossen. Das Attribut <code>@place</code> gibt eine genauere geografische Verortung an: »above«, »below«, »inline«, »margin«, »mixed«. </p>
                     </div>
                     <!-- <div type="level3">
                         <head xml:id="damage">damage</head>
@@ -256,18 +212,13 @@
                         <!-- <p>Streichungen. Das Attribut <code>@rend</code> gibt eine genauere
                             Klassifizierung: »strikethrough«, »overwritten«, »erased«. </p>
                         <p>Vgl. auch <code>subst</code>.</p> -->
-                        <p>Streichungen. Unsicher lesbare gestrichene Passagen werden mit einem
-                            verschachtelten <code>unclear</code> versehen:
-                                <code>&lt;del&gt;&lt;unclear&gt;doch
-                                er&lt;/unclear&gt;&lt;/del&gt;</code>.</p>
+                        <p>Streichungen. Unsicher lesbare gestrichene Passagen werden mit einem verschachtelten <code>unclear</code> versehen: <code>&lt;del&gt;&lt;unclear&gt;doch er&lt;/unclear&gt;&lt;/del&gt;</code>.</p>
                     </div>
                     <div type="level3">
                         <head xml:id="note_footnote">note[@type='editorische-anmerkung']</head>
                         <!-- <p>Für Fußnoten, die schon in der edierten Vorlage vorhanden sind. Der Text
                             der Fußnote kommt in ein oder mehrere <code>p</code>-Elemente. </p> -->
-                        <p>Kalbecks Tagebuch enthält selbst keine Fußnoten. Dieser Notentyp wird
-                            stattdessen für inhaltliche Erläuterungen der Herausgeberin verwendet,
-                            direkt an der Bezugsstelle im Fließtext eingefügt.</p>
+                        <p>Kalbecks Tagebuch enthält selbst keine Fußnoten. Dieser Notentyp wird stattdessen für inhaltliche Erläuterungen der Herausgeberin verwendet, direkt an der Bezugsstelle im Fließtext eingefügt.</p>
                     </div>
                     <!-- <div type="level3">
                         <head xml:id="gap">gap</head>
@@ -310,23 +261,13 @@
                     </div> -->
                     <div type="level3">
                         <head xml:id="hi_rend">hi[@rend]</head>
-                        <p>Dient zur Auszeichnung von Schriftänderungen. Folgende Attributwerte sind
-                            erlaubt: <code>"latin"</code>, <code>"underline"</code>,
-                                <code>"superscript</code>, <code>subscript</code>, »small-caps«,
-                            »spaced-out«, »capitals«. Einzig die Unterstreichung (
-                                <code>"underline</code>) erfordert ein zusätzliches Attribut
-                                <code>@n</code> mit der Anzahl der Linien, mit denen unterstrichen
-                            wurde (defaul=1). Kurrentschrift wird nicht markiert, da sie der
-                            Standard ist.</p>
+                        <p>Dient zur Auszeichnung von Schriftänderungen. Folgende Attributwerte sind erlaubt: <code>"latin"</code>, <code>"underline"</code>, <code>"superscript</code>, <code>subscript</code>, »small-caps«, »spaced-out«, »capitals«. Einzig die Unterstreichung (
+                                <code>"underline</code>) erfordert ein zusätzliches Attribut <code>@n</code> mit der Anzahl der Linien, mit denen unterstrichen wurde (defaul=1). Kurrentschrift wird nicht markiert, da sie der Standard ist.</p>
                     </div>
                     <div type="level3">
                         <head xml:id="lg">lg</head>
-                        <p>Das Element <code>lg</code> dient dazu, Gedichte mit dem originalen
-                            Zeilenfall auszuzeichnen. <code>&lt;lg type="poem"/&gt;</code> kann
-                            entweder gleich aus den einzelnen Versen (»lines«) <code>l</code>
-                            bestehen, oder, wenn es aus Strophen besteht, so kommt es innerhalb von
-                                <code>lg</code> noch zu einer weiteren Differenzierung mit
-                                <code>lg</code>.</p>
+                        <p>Das Element <code>lg</code> dient dazu, Gedichte mit dem originalen Zeilenfall auszuzeichnen. <code>&lt;lg type="poem"/&gt;</code> kann entweder gleich aus den einzelnen Versen (»lines«) <code>l</code> bestehen, oder, wenn es aus Strophen besteht, so kommt es innerhalb von
+                                <code>lg</code> noch zu einer weiteren Differenzierung mit <code>lg</code>.</p>
                         <div type="example">
                             <p><code>&lt;lg type="poem"&gt;</code>
                             </p>
@@ -376,30 +317,18 @@
                     </div> -->
                     <div type="level3">
                         <head xml:id="rs">rs</head>
-                        <p>Als einzige Unterklassifizierung (<code>@subtype</code>) ist »implied«
-                            vorgesehen. Diese ist immer dann vorzufinden, wenn nur der inhaltliche
-                            Zusammenhang klärt, wer oder was gemeint ist, beispielweise »Mama« oder
-                            »der neue Schnitzler« (– das alludierte Werk ist nur durch den Kontext
-                            bestimmbar). </p>
-                        <p>Verweist auf Entitäten von den Typen »person«, »work«, »place«, »event«
-                            und »institution«. Diese können geschachtelt sein und im Attribut
-                                <code>@ref</code> mehrere Werte enthalten (siehe oben).</p>
-                        <p>Die Elementklammer bezieht sich üblicherweise auf die Entität, nicht auf
-                            die Wortgrenze. Das heißt: »bei den
-                                <code>&lt;rs&gt;</code>Kantor's<code>&lt;/rs&gt;</code>« (der
-                            Apostroph-s bezeichnet hier die ganze Familie, gehört also zur Entität),
-                            aber »<code>&lt;rs&gt;</code>Kantor<code>&lt;/rs&gt;</code>s Wohnung«
-                            (weil das Genetiv-s nicht zum Entitätsnamen gehört). </p>
+                        <p>Als einzige Unterklassifizierung (<code>@subtype</code>) ist »implied« vorgesehen. Diese ist immer dann vorzufinden, wenn nur der inhaltliche Zusammenhang klärt, wer oder was gemeint ist, beispielweise »Mama« oder »der neue Schnitzler« (– das alludierte Werk ist nur durch
+                            den Kontext bestimmbar). </p>
+                        <p>Verweist auf Entitäten von den Typen »person«, »work«, »place«, »event« und »institution«. Diese können geschachtelt sein und im Attribut <code>@ref</code> mehrere Werte enthalten (siehe oben).</p>
+                        <p>Die Elementklammer bezieht sich üblicherweise auf die Entität, nicht auf die Wortgrenze. Das heißt: »bei den <code>&lt;rs&gt;</code>Kantor's<code>&lt;/rs&gt;</code>« (der Apostroph-s bezeichnet hier die ganze Familie, gehört also zur Entität), aber
+                                »<code>&lt;rs&gt;</code>Kantor<code>&lt;/rs&gt;</code>s Wohnung« (weil das Genetiv-s nicht zum Entitätsnamen gehört). </p>
                         <div type="level4">
                             <head xml:id="rs_type_person">rs[@type="person"]</head>
-                            <p>Akademische Titel oder Adelstitel werden nicht als Namensbestandteil
-                                aufgefasst und nicht in das Element aufgenommen. </p>
+                            <p>Akademische Titel oder Adelstitel werden nicht als Namensbestandteil aufgefasst und nicht in das Element aufgenommen. </p>
                         </div>
                         <div type="level4">
                             <head xml:id="rs_type_place">rs[@type="place"]</head>
-                            <p>Bei längeren Angaben wird nur der genaueste geografische Punkt
-                                ausgezeichnet. Wenn eine geografische Angabe über einen
-                                Zeilenwechsel reicht, werden die Zeilen getrennt ausgezeichnet. </p>
+                            <p>Bei längeren Angaben wird nur der genaueste geografische Punkt ausgezeichnet. Wenn eine geografische Angabe über einen Zeilenwechsel reicht, werden die Zeilen getrennt ausgezeichnet. </p>
                             <div type="example">
                                 <p>Beispiel:</p>
                                 <p><code>&lt;rs type="place"&gt;Döbling&lt;/rs&gt;</code></p>
@@ -408,35 +337,20 @@
                     </div>
                     <div type="level3">
                         <head xml:id="seg">seg</head>
-                        <p>Die genaue Lokalisierung von Text auf der Fläche wird in dieser Edition
-                            nur eingeschränkt berücksichtigt und beschränkt sich zumeist auf die
-                            Attributwerte von <code>@rend</code> in Absätzen (»left«, »right«,
-                            »center«, »inline«, siehe oben). Eine Ausnahme stellt der Tag
-                                <code>seg</code> dar, mit dem es möglich ist, Text links- und
-                            rechtsbündig in die selbe Zeile zu stellen. Der Aufbau sieht so aus:
-                                <code>&lt;p&gt;&lt;seg rend="left"&gt;Linksbündiger Text&lt;/seg&gt;
-                                &lt;seg rend="right"&gt;Rechtsbündiger Text&lt;/seg&gt;&lt;/p&gt;
-                            </code>. (Innerhalb von <code>opener</code> wird <code>seg</code> auch
-                            für die Auszeichnung von Briefköpfen und Textinhalten verwendet, siehe
-                            dort.)</p>
+                        <p>Die genaue Lokalisierung von Text auf der Fläche wird in dieser Edition nur eingeschränkt berücksichtigt und beschränkt sich zumeist auf die Attributwerte von <code>@rend</code> in Absätzen (»left«, »right«, »center«, »inline«, siehe oben). Eine Ausnahme stellt der Tag
+                                <code>seg</code> dar, mit dem es möglich ist, Text links- und rechtsbündig in die selbe Zeile zu stellen. Der Aufbau sieht so aus: <code>&lt;p&gt;&lt;seg rend="left"&gt;Linksbündiger Text&lt;/seg&gt; &lt;seg rend="right"&gt;Rechtsbündiger Text&lt;/seg&gt;&lt;/p&gt;
+                            </code>. (Innerhalb von <code>opener</code> wird <code>seg</code> auch für die Auszeichnung von Briefköpfen und Textinhalten verwendet, siehe dort.)</p>
                         <p><code>seg</code> wird in dieser Edition nicht verwendet.</p>
                     </div>
                     <div type="level3">
                         <head xml:id="space">space</head>
-                        <p>Nur behutsam sollten Leerzeilen eingefügt werden – etwa zum Absetzen von
-                            unterschiedlichen Textteilen voneinander. Dafür wird das Element
-                                <code>&lt;space dim="vertical" unit="line" quantity="1"/&gt;</code>
-                            eingesetzt. </p>
+                        <p>Nur behutsam sollten Leerzeilen eingefügt werden – etwa zum Absetzen von unterschiedlichen Textteilen voneinander. Dafür wird das Element <code>&lt;space dim="vertical" unit="line" quantity="1"/&gt;</code> eingesetzt. </p>
                         <p><code>space</code> wird in dieser Edition nicht verwendet.</p>
                     </div>
                     <div type="level3">
                         <head xml:id="subst">subst</head>
-                        <p>Ein Überschreibungsvorgang wird durch <code>subst</code> markiert.
-                            Theoretisch werden nur die letzten beiden Textschichten behandelt,
-                            praktisch kommt bislang auch keine weitere Schicht vor. (Der Fall, in
-                            dem es vorkäme, wäre, wenn die handschriftlichen Korrekturen der
-                            Typistin ausgewiesen würden. Werden sie aber nicht.) Das Element besteht
-                            immer aus zwei Kind-Elementen: </p>
+                        <p>Ein Überschreibungsvorgang wird durch <code>subst</code> markiert. Theoretisch werden nur die letzten beiden Textschichten behandelt, praktisch kommt bislang auch keine weitere Schicht vor. (Der Fall, in dem es vorkäme, wäre, wenn die handschriftlichen Korrekturen der
+                            Typistin ausgewiesen würden. Werden sie aber nicht.) Das Element besteht immer aus zwei Kind-Elementen: </p>
                         <list>
                             <item><code>del</code>
                             </item>
@@ -444,25 +358,17 @@
                             </item>
                         </list>
                         <p>Zu diesen siehe dort. </p>
-                        <p><code>subst</code> wird in dieser Edition nicht verwendet. Streichung und
-                            Hinzufügung stehen unverschachtelt nebeneinander (<code>del</code> und
-                                <code>add</code>, siehe dort).</p>
+                        <p><code>subst</code> wird in dieser Edition nicht verwendet. Streichung und Hinzufügung stehen unverschachtelt nebeneinander (<code>del</code> und <code>add</code>, siehe dort).</p>
                     </div>
                     <div type="level3">
                         <head xml:id="table_row_cell">table, row, cell</head>
                         <p>Für Tabellen. </p>
-                        <p><code>table</code>/<code>row</code>/<code>cell</code> werden im Fließtext
-                            der Einträge nicht verwendet.</p>
+                        <p><code>table</code>/<code>row</code>/<code>cell</code> werden im Fließtext der Einträge nicht verwendet.</p>
                     </div>
                     <div type="level3">
                         <head xml:id="time">time</head>
-                        <p>Analog zu <code>date</code>, nur gibt es kein Attribut. Hat gegenwärtig
-                            keine Bedeutung, außer es suchbar zu machen. Häufig vorkommende
-                            Sonderzeichen wie »½«, »¼«, »⅔«, werden mit fixem kurzen Abstand
-                            gesetzt: »<code>½ 4</code>«.</p>
-                        <p><code>time</code> wird in dieser Edition nicht verwendet. Uhrzeiten
-                            kommen als unausgezeichneter Fließtext vor, häufig mit dem Sonderzeichen
-                            »½« (z. B. »½ 11 Uhr«).</p>
+                        <p>Analog zu <code>date</code>, nur gibt es kein Attribut. Hat gegenwärtig keine Bedeutung, außer es suchbar zu machen. Häufig vorkommende Sonderzeichen wie »½«, »¼«, »⅔«, werden mit fixem kurzen Abstand gesetzt: »<code>½ 4</code>«.</p>
+                        <p><code>time</code> wird in dieser Edition nicht verwendet. Uhrzeiten kommen als unausgezeichneter Fließtext vor, häufig mit dem Sonderzeichen »½« (z. B. »½ 11 Uhr«).</p>
                     </div>
                 </div>
             </div>
@@ -473,10 +379,7 @@
                     eine laufende Zählernummer, doch können Briefe wegfallen. Eine einmal vergebene
                     Nummer wird nicht neuerlich vergeben. </p> -->
                 <head xml:id="tei_xml-id">TEI/@xml:id</head>
-                <p><code>@xml:id</code> wird auf dem Element <code>TEI</code> in dieser Edition
-                    nicht verwendet. Die eindeutige Identifizierung erfolgt allein über den
-                    Dateinamen (<code>entry-JJJJ-MM-TT.xml</code>, nach dem im Eintrag behandelten
-                    Datum).</p>
+                <p><code>@xml:id</code> wird auf dem Element <code>TEI</code> in dieser Edition nicht verwendet. Die eindeutige Identifizierung erfolgt allein über den Dateinamen (<code>entry-JJJJ-MM-TT.xml</code>, nach dem im Eintrag behandelten Datum).</p>
             </div>
             <div type="level1">
                 <!-- <head xml:id="teiheader">teiHeader</head>
@@ -484,10 +387,7 @@
                     Informationen: <code>titleStmt</code>, <code>sourceDesc</code>,
                         <code>correspDesc</code> und <code>revisionDesc</code>.</p> -->
                 <head xml:id="teiheader">teiHeader</head>
-                <p>Der <code>teiHeader</code> enthält drei relevante Bereiche:
-                        <code>titleStmt</code>, <code>sourceDesc</code> und
-                        <code>revisionDesc</code>. Ein <code>correspDesc</code> kommt in dieser
-                    Edition nicht vor.</p>
+                <p>Der <code>teiHeader</code> enthält drei relevante Bereiche: <code>titleStmt</code>, <code>sourceDesc</code> und <code>revisionDesc</code>. Ein <code>correspDesc</code> kommt in dieser Edition nicht vor.</p>
                 <div type="level2">
                     <head xml:id="titleStmt">fileDesc/titleStmt</head>
                     <div type="level3">
@@ -500,12 +400,8 @@
                             Korrespondenzstücks. Etwaige Wechsel der Schreibkräfte sind dann mit
                                 <code>&lt;handShift/&gt;</code> ausgewiesen. </p> -->
                         <head xml:id="title_level-a">title[@level="a"]</head>
-                        <p>Enthält den ausgeschriebenen Titel des Eintrags in der Form »Wochentag,
-                            Tag. Monat Jahr«, z. B. »Freitag, 1. Jänner 1897«. Daneben steht ein
-                            zweites, leeres <code>title[@type="iso-date"]</code>-Element, dessen
-                            Attribut <code>@when-iso</code> das Datum im ISO-Format (»JJJJ-MM-TT«)
-                            führt und dessen Attribut <code>@n</code> Einträge am selben Tag
-                            durchzählt.</p>
+                        <p>Enthält den ausgeschriebenen Titel des Eintrags in der Form »Wochentag, Tag. Monat Jahr«, z. B. »Freitag, 1. Jänner 1897«. Daneben steht ein zweites, leeres <code>title[@type="iso-date"]</code>-Element, dessen Attribut <code>@when-iso</code> das Datum im ISO-Format
+                            (»JJJJ-MM-TT«) führt und dessen Attribut <code>@n</code> Einträge am selben Tag durchzählt.</p>
                     </div>
                     <div type="level3">
                         <!-- <head xml:id="author">author</head>
@@ -516,9 +412,7 @@
                             Information ist auch aus <code>correspDesc</code> (siehe unten) zu
                             beziehen. </p> -->
                         <head xml:id="author">author</head>
-                        <p>Enthält immer denselben Eintrag, Max Kalbeck
-                                (<code>ref="#pmb11857"</code>), da das Tagebuch durchgehend von ihm
-                            selbst geführt wurde.</p>
+                        <p>Enthält immer denselben Eintrag, Max Kalbeck (<code>ref="#pmb11857"</code>), da das Tagebuch durchgehend von ihm selbst geführt wurde.</p>
                     </div>
                 </div>
                 <div type="level2">
@@ -529,10 +423,7 @@
                         edierte Zeuge. Sollte kein <code>listWit</code> vorhanden sein, so bildet
                         die Vorlage der erste Eintrag in <code>listBibl</code>. </p> -->
                     <head xml:id="sourcedesc">sourceDesc</head>
-                    <p>Enthält ausschließlich einen Archivzeugen
-                            (<code>listWit/witness[@n="1"]</code>). <code>listBibl</code> wird in
-                        dieser Edition nicht verwendet, da für jeden Eintrag genau eine Quelle (das
-                        Tagebuch selbst) vorliegt.</p>
+                    <p>Enthält ausschließlich einen Archivzeugen (<code>listWit/witness[@n="1"]</code>). <code>listBibl</code> wird in dieser Edition nicht verwendet, da für jeden Eintrag genau eine Quelle (das Tagebuch selbst) vorliegt.</p>
                     <div type="level3">
                         <!-- <head xml:id="witness">listWit/witness[@n="1"]</head>
                         <p>Der erste Archivzeuge. Weitere Archivzeugen (etwa Durchschläge) sind mit
@@ -545,10 +436,7 @@
                                 <code>physDesc</code> die physische Beschreibung des Objekts (siehe
                             unten). </p> -->
                         <head xml:id="witness">listWit/witness[@n="1"]</head>
-                        <p>Der einzige Archivzeuge, immer mit <code>@n="1"</code>. Das Kind
-                                <code>msDesc/msIdentifier</code> gibt den Archivstandort an (in
-                            dieser Edition durchgehend Privatbesitz in Wien). <code>physDesc</code>
-                            enthält die physische Beschreibung des Objekts (siehe unten).
+                        <p>Der einzige Archivzeuge, immer mit <code>@n="1"</code>. Das Kind <code>msDesc/msIdentifier</code> gibt den Archivstandort an (in dieser Edition durchgehend Privatbesitz in Wien). <code>physDesc</code> enthält die physische Beschreibung des Objekts (siehe unten).
                                 <code>objectType</code> wird in dieser Edition nicht verwendet.</p>
                     </div>
                     <!-- <div type="level4">
@@ -639,8 +527,7 @@
                         übermittelt wurde</item>
                 </list> -->
                 <head xml:id="physDesc">physDesc</head>
-                <p>Kind von <code>listWit/witness[@n="1"]/msDesc</code>. Enthält
-                        <code>objectDesc</code> und <code>handDesc</code>.</p>
+                <p>Kind von <code>listWit/witness[@n="1"]/msDesc</code>. Enthält <code>objectDesc</code> und <code>handDesc</code>.</p>
                 <div type="level3">
                     <!-- <head xml:id="objectDesc">objectDesc</head>
                     <p>Das Attribut <code>@form</code> wird gesetzt, wenn es sich um eine Derivation
@@ -713,8 +600,7 @@
                         </div>
                     </div> -->
                     <head xml:id="objectDesc">objectDesc</head>
-                    <p>Enthält ein einziges <code>ab</code>-Element mit einer kurzen Beschreibung
-                        der Quelle.</p>
+                    <p>Enthält ein einziges <code>ab</code>-Element mit einer kurzen Beschreibung der Quelle.</p>
                 </div>
                 <div type="level3">
                     <!-- <head xml:id="handDesc">handDesc</head>
@@ -735,10 +621,7 @@
                             </div>
                         </div> -->
                     <head xml:id="handDesc">handDesc</head>
-                    <p>Beschreibung der Handschrift(en). Im Regelfall genau ein
-                            <code>handNote</code>; mehrere kommen nur in einem einzelnen
-                        Ausnahmefall vor (einem Album-/Stammbucheintrag mit mehreren
-                        Unterzeichnenden).</p>
+                    <p>Beschreibung der Handschrift(en). Im Regelfall genau ein <code>handNote</code>; mehrere kommen nur in einem einzelnen Ausnahmefall vor (einem Album-/Stammbucheintrag mit mehreren Unterzeichnenden).</p>
                     <div type="level4">
                         <!-- <head xml:id="handnote">handNote</head>
                             <p>Beschreibt die unterschiedlichen Handschriften, die vorkommen. Das
@@ -777,8 +660,7 @@
                                 </div>
                             </div> -->
                         <head xml:id="handnote">handNote</head>
-                        <p>Enthält einen kurzen Textinhalt, der die Handschrift benennt (z. B.
-                            »Kalbecks Handschrift«).</p>
+                        <p>Enthält einen kurzen Textinhalt, der die Handschrift benennt (z. B. »Kalbecks Handschrift«).</p>
                         <div type="level5">
                             <!-- <head xml:id="corresp">@corresp</head>
                                 <p>Gibt an, welche Handschriften innerhalb des Dokuments vorkommen. </p>
@@ -808,9 +690,7 @@
                                     <p><code>&lt;/handDesc&gt;</code></p>
                                 </div> -->
                             <head xml:id="corresp">@xml:id</head>
-                            <p><code>handNote</code> trägt ein <code>@xml:id</code> (z. B.
-                                »hand__kalbeck«), auf das der äußerste <code>div</code> des Eintrags
-                                mit seinem Attribut <code>@hand</code> verweist.</p>
+                            <p><code>handNote</code> trägt ein <code>@xml:id</code> (z. B. »hand__kalbeck«), auf das der äußerste <code>div</code> des Eintrags mit seinem Attribut <code>@hand</code> verweist.</p>
                         </div>
                         <div type="level5">
                             <!-- <head xml:id="medium">@medium</head>
@@ -843,8 +723,7 @@
                                 <p>… bedeutet, dass der Brief mit schwarzer Tinte geschrieben ist,
                                     mit Ausnahme der Adresse. </p> -->
                             <head xml:id="medium">@medium</head>
-                            <p>Freitext, kein festes Vokabular. Belegt sind bislang »schwarze Tinte«
-                                und »Bleistift«.</p>
+                            <p>Freitext, kein festes Vokabular. Belegt sind bislang »schwarze Tinte« und »Bleistift«.</p>
                         </div>
                         <div type="level5">
                             <!-- <head xml:id="style">@style</head>
@@ -862,10 +741,7 @@
                                     <item>nicht-anzuwenden</item>
                                 </list> -->
                             <head xml:id="style">@style</head>
-                            <p>Kalbeck schreibt in einer meist gut lesbaren Kurrentschrift
-                                »lateinische-kurrent«, Eigennamen notiert er in der Regel in
-                                lateinischer Schrift »latintype«. In der Edition werden nur
-                                Abweichungen von dieser Regel erfasst.</p>
+                            <p>Kalbeck schreibt in einer meist gut lesbaren Kurrentschrift »lateinische-kurrent«, Eigennamen notiert er in der Regel in lateinischer Schrift »latintype«. In der Edition werden nur Abweichungen von dieser Regel erfasst.</p>
                         </div>
                     </div>
                     <div type="level3">
@@ -1022,9 +898,7 @@
                         </div>
                     </div> -->
                         <head xml:id="additions">additions</head>
-                        <p><code>additions</code> (und damit auch <code>incident</code>,
-                                <code>incident/desc</code>) werden in dieser Edition nicht
-                            verwendet.</p>
+                        <p><code>additions</code> (und damit auch <code>incident</code>, <code>incident/desc</code>) werden in dieser Edition nicht verwendet.</p>
                     </div>
                 </div>
                 <!-- <div type="level2">
@@ -1183,10 +1057,7 @@
                         Attribut <code>@status="approved"</code> gesetzt ist, ist die Bearbeitung
                         abgeschlossen.  -->
                     <head xml:id="revisiondesc">revisionDesc</head>
-                    <p>Attribut <code>@status</code> ist »wip«, solange der Eintrag in Bearbeitung
-                        ist. Jede Änderung wird als <code>change[@who][@when]</code> protokolliert,
-                        z. B. <code>&lt;change who="#hrost" when="1897-01-01"&gt;Dokument
-                            angelegt&lt;/change&gt;</code>.</p>
+                    <p>Attribut <code>@status</code> ist »wip«, solange der Eintrag in Bearbeitung ist. Jede Änderung wird als <code>change[@who][@when]</code> protokolliert, z. B. <code>&lt;change who="#hrost" when="1897-01-01"&gt;Dokument angelegt&lt;/change&gt;</code>.</p>
                 </div>
             </div>
             <div type="level1">
@@ -1199,13 +1070,8 @@
                     wurde. Umgekehrt sind hier oft auch Faksimiles von Abschriften verzeichnet, wenn
                     diese beim originalen Brief unmittelbar hinzugefügt im Archiv liegen.</p> -->
                 <head xml:id="facsimile">facsimile</head>
-                <p>Jeder Eintrag hat mindestens ein <code>facsimile/graphic[@url]</code>, das die
-                    zugehörige Tagebuchseite referenziert. Wenn die durch den Vordruck vorgegebene
-                    Seiten nicht ausreichte, schrieb Kalbeck auf der nächsten Seite weiter oder
-                    benutzte Leerraum zur Beendigung eines Eintrags auf vorherigen Seiten. Aus
-                    diesem Grund sind einige Einträge über zwei oder mehrere Seiten in beide
-                    Richtungen verteilt. In der Konsequenz werden diesen Tagen mehrere
-                        <code>facsimile/graphic[@url]</code> zugeordnet. </p>
+                <p>Jeder Eintrag hat mindestens ein <code>facsimile/graphic[@url]</code>, das die zugehörige Tagebuchseite referenziert. Wenn die durch den Vordruck vorgegebene Seiten nicht ausreichte, schrieb Kalbeck auf der nächsten Seite weiter oder benutzte Leerraum zur Beendigung eines Eintrags
+                    auf vorherigen Seiten. Aus diesem Grund sind einige Einträge über zwei oder mehrere Seiten in beide Richtungen verteilt. In der Konsequenz werden diesen Tagen mehrere <code>facsimile/graphic[@url]</code> zugeordnet. </p>
             </div>
             <!--  <div type="level1">
                 <head xml:id="text">text</head>
@@ -1218,12 +1084,8 @@
             </div> -->
             <div type="level1">
                 <head xml:id="body">body</head>
-                <p>Im Folgenden werden häufig verwendete Elemente aufgezählt. Zuerst werden jene
-                    Elemente behandelt, die eine bestimmte Reihenfolge haben, danach folgt,
-                    alphabetisch geordnet, eine allgemeine Liste. Ein paar wenige Elemente davon,
-                    etwa Verweise auf Personen oder Seitenwechsel, können auch im Bereich von
-                        <code>physDesc</code> zum Einsatz kommen, obgleich sie hier behandelt
-                    werden. </p>
+                <p>Im Folgenden werden häufig verwendete Elemente aufgezählt. Zuerst werden jene Elemente behandelt, die eine bestimmte Reihenfolge haben, danach folgt, alphabetisch geordnet, eine allgemeine Liste. Ein paar wenige Elemente davon, etwa Verweise auf Personen oder Seitenwechsel, können
+                    auch im Bereich von <code>physDesc</code> zum Einsatz kommen, obgleich sie hier behandelt werden. </p>
                 <div type="level2">
                     <!-- <head xml:id="aufbau">Aufbau</head>
                     <p>Innerhalb von <code>body</code> sind <code>div</code>-Elemente von diesen
@@ -1239,10 +1101,7 @@
                     <p><code>writingSession</code>-Elemente kann es mehrere geben, diese sind dann
                         durch den Zähler <code>@n</code> zu unterscheiden.</p> -->
                     <head xml:id="aufbau">Aufbau</head>
-                    <p>Innerhalb von <code>body</code> findet sich im Regelfall ein einzelnes
-                            <code>div[@hand]</code> mit <code>head</code> und <code>p</code>. Nur im
-                        Sonderfall eines mehrhändigen Eintrags (Stammbuch-/Album-artiger Eintrag)
-                        kommen mehrere <code>div</code>-Elemente vor.</p>
+                    <p>Innerhalb von <code>body</code> findet sich im Regelfall ein einzelnes <code>div[@hand]</code> mit <code>head</code> und <code>p</code>. Nur im Sonderfall eines mehrhändigen Eintrags (Stammbuch-/Album-artiger Eintrag) kommen mehrere <code>div</code>-Elemente vor.</p>
                     <div type="level3">
                         <!-- <head xml:id="div_address">div[@type="address"]</head>
                         <p>Enthält Absende- und Empfangsadresse, jeweils in einem Element
@@ -1313,9 +1172,7 @@
                             </item>
                         </list> -->
                         <head xml:id="div_writingsession">div[@hand]</head>
-                        <p>Jedes <code>div</code> enthält im Regelfall nur <code>head</code> und
-                                <code>p</code>. <code>closer</code> kommt genau einmal vor, in einem
-                            Tagebucheintrag mit mehreren Unterzeichnenden.</p>
+                        <p>Jedes <code>div</code> enthält im Regelfall nur <code>head</code> und <code>p</code>. <code>closer</code> kommt genau einmal vor, in einem Tagebucheintrag mit mehreren Unterzeichnenden.</p>
                         <!-- <div type="level4">
                             <head xml:id="opener">opener</head>
                             <p>Enthält dem eigentlichen Text vorausgehende Information. Das kann
@@ -1374,20 +1231,14 @@
                             </div>
                         </div> -->
                             <head xml:id="closer">closer</head>
-                            <p>Kommt genau einmal vor, im Tagebucheintrag vom 31. Dezember 1896, mit
-                                einer Reihe von <code>signed</code>-Elementen (je einer
-                                Unterschrift), getrennt durch <code>lb</code>.</p>
+                            <p>Kommt genau einmal vor, im Tagebucheintrag vom 31. Dezember 1896, mit einer Reihe von <code>signed</code>-Elementen (je einer Unterschrift), getrennt durch <code>lb</code>.</p>
                             <div type="level5">
                                 <head xml:id="lb">lb</head>
-                                <p><code>lb</code> ist leer und markiert einen Zeilenumbruch; es
-                                    kommt im gesamten <code>body</code>-Text zum Einsatz, nicht nur
-                                    innerhalb von <code>closer</code>.</p>
+                                <p><code>lb</code> ist leer und markiert einen Zeilenumbruch; es kommt im gesamten <code>body</code>-Text zum Einsatz, nicht nur innerhalb von <code>closer</code>.</p>
                             </div>
                             <div type="level5">
                                 <head xml:id="signed">signed</head>
-                                <p>Umfasst je eine Unterschrift. Kommt nur in diesem einen
-                                    Tagebucheintrag vor, mit mehreren <code>signed</code>-Elementen
-                                    hintereinander.</p>
+                                <p>Umfasst je eine Unterschrift. Kommt nur in diesem einen Tagebucheintrag vor, mit mehreren <code>signed</code>-Elementen hintereinander.</p>
                             </div>
                         </div>
                         <!--<div type="level4">
