@@ -32,7 +32,7 @@
          <div type="level1">
             <!-- <head>Publikationen</head> Kann verwendet werden, wenn mehrere Abschnitte vorhanden sind. -->
             <!-- Beispiel -->
-            <p rendition="ot"><hi rendition="sc">Rost</hi>, Henrike: Drei Frauen und ein Pilz: Rudolf Hans Bartschs Schwammerl. Wie ein Roman das Schubert-Bild prägte. In: Vasiliki Papadopoulou &amp; Stefan Schmidl (Hrsg.), <hi rendition="i">Das Dreimäderlhaus und der populäre Schubert. Zur
+            <p rendition="ot"><!-- reverse indent--><hi rendition="sc">Rost</hi><!-- small caps -->, Henrike: Drei Frauen und ein Pilz: Rudolf Hans Bartschs Schwammerl. Wie ein Roman das Schubert-Bild prägte. In: Vasiliki Papadopoulou &amp; Stefan Schmidl (Hrsg.), <hi rendition="i"><!-- italics -->Das Dreimäderlhaus und der populäre Schubert. Zur
                   Entstehung und Verbreitung eines melodramatischen Komponistenbildes</hi>. Wien: Hollitzer 2026, S. 11–31.</p>
          </div>
       </body>
