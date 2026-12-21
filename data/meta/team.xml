@@ -15,7 +15,8 @@
             </funder>
          </titleStmt>
          <publicationStmt>
-            <publisher ref="https://d-nb.info/gnd/1123037736">Austrian Centre for Digital Humanities</publisher>
+            <publisher ref="https://d-nb.info/gnd/1123037736">Austrian Centre for Digital
+               Humanities</publisher>
             <pubPlace>Wien</pubPlace>
             <date when="2026">2026</date>
             <availability>
@@ -33,19 +34,26 @@
             <head>Projektleitung</head>
             <list type="unordered">
                <item corresp="https://orcid.org/0009-0002-3219-2839">Dr. Henrike Rost</item>
-               <item>Kontakt: <ref target="mailto:henrike.rost@oeaw.ac.at">henrike.rost@oeaw.ac.at</ref></item>
+               <item>Kontakt: <ref target="mailto:henrike.rost@oeaw.ac.at"
+                     >henrike.rost@oeaw.ac.at</ref>, <ref target="mailto:rost@mdw.ac.at"
+                     >rost@mdw.ac.at</ref></item>
             </list>
          </div>
          <div type="section">
             <head>Technische Expertise</head>
             <list type="unordered">
                <item corresp="https://orcid.org/0000-0002-9575-9372">Mag. Dr. Peter Andorfer</item>
-               <item corresp="https://orcid.org/0000-0002-8815-6741">Lic. Mag. Dr. Fernando Sanz-Lázaro</item>
+               <item corresp="https://orcid.org/0000-0002-8815-6741">Lic. Mag. Dr. Fernando
+                  Sanz-Lázaro</item>
             </list>
          </div>
-         <!-- <div>
-	<head>Mitarbeit</head>
-	</div> -->
+         <div type="section">
+            <head>Projektmitarbeit</head>
+            <list type="unordered">
+               <item>Maximilian Spuling</item>
+               <item>Kontakt: <ref target="mailto:spuling@mdw.ac.at">spuling@mdw.ac.at</ref></item>
+            </list>
+         </div>
       </body>
    </text>
 </TEI>
