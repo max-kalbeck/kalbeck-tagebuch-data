@@ -6,9 +6,9 @@
    <teiHeader>
       <fileDesc>
          <titleStmt>
-            <title level="s"> Digitale Edition des Tagebuchs von Max Kalbeck (1896–1897) </title>
-            <title level="a">Max Kalbeck: Praktiken des Netzwerkens in Wien um 1900</title>
-            <author ref="https://orcid.org/0009-0002-3219-2839">Rost, Henrike</author>
+            <title level="s">Digitale Edition des Tagebuchs von Max Kalbeck (1896–1897)</title>
+            <title level="a">Team</title>
+            <author ref="https://orcid.org/0000-0002-8815-6741">Sanz-Lázaro, Fernando</a>
             <funder ref="https://d-nb.info/gnd/2054142-9">
                <name>Fonds zur Förderung der Wissenschaftlichen Forschung (FWF)</name>
                <idno type="GND">https://doi.org/10.55776/PAT1123425</idno>
@@ -29,14 +29,14 @@
    </teiHeader>
    <text>
       <body>
-         <div type="level1">
+         <div type="section">
             <head>Projektleitung</head>
             <list type="unordered">
                <item corresp="https://orcid.org/0009-0002-3219-2839">Dr. Henrike Rost</item>
                <item>Kontakt: <ref target="mailto:henrike.rost@oeaw.ac.at">henrike.rost@oeaw.ac.at</ref></item>
             </list>
          </div>
-         <div type="level1">
+         <div type="section">
             <head>Technische Expertise</head>
             <list type="unordered">
                <item corresp="https://orcid.org/0000-0002-9575-9372">Mag. Dr. Peter Andorfer</item>

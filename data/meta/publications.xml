@@ -6,8 +6,8 @@
    <teiHeader>
       <fileDesc>
          <titleStmt>
-            <title level="s"> Digitale Edition des Tagebuchs von Max Kalbeck (1896–1897) </title>
-            <title level="a">Max Kalbeck: Praktiken des Netzwerkens in Wien um 1900</title>
+            <title level="s">Digitale Edition des Tagebuchs von Max Kalbeck (1896–1897)</title>
+            <title level="a">Publikationen</title>
             <author ref="https://orcid.org/0009-0002-3219-2839">Rost, Henrike</author>
             <funder ref="https://d-nb.info/gnd/2054142-9">
                <name>Fonds zur Förderung der Wissenschaftlichen Forschung (FWF)</name>
@@ -29,8 +29,8 @@
    </teiHeader>
    <text>
       <body>
-         <div type="level1">
-            <head>Publikationen</head>
+         <div type="section">
+            <!-- <head>Publikationen</head> kann verwendet werden, wenn mehrere Abschnitte vorhanden sind -->
             <!-- Beispiel -->
             <p rendition="ot"><hi rendition="sc">Rost</hi>, Henrike: Drei Frauen und ein Pilz: Rudolf Hans Bartschs Schwammerl. Wie ein Roman das Schubert-Bild prägte. In: Vasiliki Papadopoulou &amp; Stefan Schmidl (Hrsg.), <hi rendition="i">Das Dreimäderlhaus und der populäre Schubert. Zur
                   Entstehung und Verbreitung eines melodramatischen Komponistenbildes</hi>. Wien: Hollitzer 2026, S. 11–31.</p>
