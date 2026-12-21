@@ -51,17 +51,17 @@
           Kalbecks Handschrift, Bleistift</handNote></handNotes>
     </profileDesc>
       <encodingDesc>
-       <appInfo>
-            <application ident="transkribus" version="1.26.0">
-               <label>Transkribus</label>
-               <desc xml:lang="de">Sammlung 2020963</desc>
-               <desc xml:lang="en">collection 2020963</desc>
-            </application>
-            <application ident="custom" version="0.0">
-               <label>Kalbeck-Tagebuch-Data scripts</label>
-               <ptr target="https://github.com/max-kalbeck/kalbeck-tagebuch-data"/>
-            </application>
-         </appInfo>
+      <appInfo>
+        <application ident="transkribus" version="1.26.0">
+          <label>Transkribus</label>
+          <desc xml:lang="de">Sammlung 2020963</desc>
+          <desc xml:lang="en">collection 2020963</desc>
+        </application>
+        <application ident="custom" version="0.0">
+          <label>Kalbeck-Tagebuch-Data scripts</label>
+          <ptr target="https://github.com/max-kalbeck/kalbeck-tagebuch-data"/>
+        </application>
+      </appInfo>
       <styleDefDecl scheme="css" default="false"/>
       <tagsDecl>
         <rendition xml:id="gemination-m">content: "m̄";</rendition>
@@ -101,7 +101,7 @@ Leitartikelscene aufführte. <rs type="person" ref="#pmb12460">Pötzl</rs> war w
 Feuilletons, weil er nun noch, um den Raum zu füllen, ein zweites<lb/>
 hinzu schreiben mußte. Unsere Anwesenheit im Bureau wurde zu einem<lb/>
 Interview benutzt, u. Konried stenographirte etliche Brahms-Anekdoten,<lb/>
-die dann [Ausstreichung: mit dem Nekrolog] in den localen Teil gesetzt wurden.<lb/>
+die dann <del>mit dem Nekrolog</del> in den localen Teil gesetzt wurden.<lb/>
 [Einfügung zum 4. April]<lb/>
 *) Die Verwesung trat so rasch ein, daß der Sarg schon am Sonntag<lb/>
 Morgen geschlossen werden mußte, wie wir später erfuhren.</p>

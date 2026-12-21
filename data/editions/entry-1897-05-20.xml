@@ -54,17 +54,17 @@
          </handNotes>
       </profileDesc>
       <encodingDesc>
-       <appInfo>
-            <application ident="transkribus" version="1.26.0">
-               <label>Transkribus</label>
-               <desc xml:lang="de">Sammlung 2020963</desc>
-               <desc xml:lang="en">collection 2020963</desc>
-            </application>
-            <application ident="custom" version="0.0">
-               <label>Kalbeck-Tagebuch-Data scripts</label>
-               <ptr target="https://github.com/max-kalbeck/kalbeck-tagebuch-data"/>
-            </application>
-         </appInfo>
+      <appInfo>
+        <application ident="transkribus" version="1.26.0">
+          <label>Transkribus</label>
+          <desc xml:lang="de">Sammlung 2020963</desc>
+          <desc xml:lang="en">collection 2020963</desc>
+        </application>
+        <application ident="custom" version="0.0">
+          <label>Kalbeck-Tagebuch-Data scripts</label>
+          <ptr target="https://github.com/max-kalbeck/kalbeck-tagebuch-data"/>
+        </application>
+      </appInfo>
       <styleDefDecl scheme="css" default="false"/>
       <tagsDecl>
         <rendition xml:id="right" scheme="css">text-align: right;</rendition>
@@ -92,7 +92,7 @@
                Rittmeister <rs type="person" ref="#pmb364345">Merhal</rs> dazu, der die<lb/> Gegend
                wieder unsicher macht. – Am Nachmittag [ausgestrichen: habe] war ich bei<lb/>
                <rs type="person" ref="#pmb342783 #pmb342786">Miller’s</rs> u. <rs type="person" ref="#pmb342797 #pmb342798">Faber’s</rs>, bei Frau <rs type="person" ref="#pmb342798">Faber</rs> über einen Stunde. Sie teilte<lb/> mir höchst
-               interessante Brahmsiana mit, über seine Familie u.<lb/> ihren eigenen Hamburger
+               interessante Brahmsiana mit, über seine Familie u.<lb/> ihren eigenen <rs type="place" ref="#pmb506">Hamburg</rs>er
                Aufenthalt. Wenn sie nicht Rücksichten auf<lb/> Mann u. Kinder zu nehmen hätte, würde
                sie mir mehrere an sie gerichtete<lb/> Briefe zeigen. Wenigstens ließ sie mich das
                Dedicationsblatt des <rs type="person" ref="#pmb342798">B. F.</rs><lb/> gewidmeten Wiegenliedes sehen u. erzälte mir dessen

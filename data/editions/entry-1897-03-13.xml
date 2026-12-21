@@ -51,17 +51,17 @@
           Kalbecks Handschrift, Bleistift</handNote></handNotes>
     </profileDesc>
       <encodingDesc>
-       <appInfo>
-            <application ident="transkribus" version="1.26.0">
-               <label>Transkribus</label>
-               <desc xml:lang="de">Sammlung 2020963</desc>
-               <desc xml:lang="en">collection 2020963</desc>
-            </application>
-            <application ident="custom" version="0.0">
-               <label>Kalbeck-Tagebuch-Data scripts</label>
-               <ptr target="https://github.com/max-kalbeck/kalbeck-tagebuch-data"/>
-            </application>
-         </appInfo>
+      <appInfo>
+        <application ident="transkribus" version="1.26.0">
+          <label>Transkribus</label>
+          <desc xml:lang="de">Sammlung 2020963</desc>
+          <desc xml:lang="en">collection 2020963</desc>
+        </application>
+        <application ident="custom" version="0.0">
+          <label>Kalbeck-Tagebuch-Data scripts</label>
+          <ptr target="https://github.com/max-kalbeck/kalbeck-tagebuch-data"/>
+        </application>
+      </appInfo>
       <styleDefDecl scheme="css" default="false"/>
       <tagsDecl>
         <rendition xml:id="right" scheme="css">text-align: right;</rendition>
@@ -92,7 +92,7 @@ troffen haben würde. <rs type="person" ref="#pmb158708">Reinecke</rs> spielt mi
 neue Fülle von contrapunktischen Feinheiten, Canons, Melodieum-<lb break="no"/>
 kehrungen und Imitationen überraschen. Eine Bemerkung des Componisten<lb/>
 bringt mich auf den, wie mir scheint, treffenden Gedanken, daß<lb/>
-die wahrhaft productiven Geister höchster Ordnung [Ausstreichung: wiederum] in<lb/>
+die wahrhaft productiven Geister höchster Ordnung <del>wiederum</del> in<lb/>
 anderen weiter produciren, indem sie ihnen, ohne es zu wissen u. zu wollen,<lb/>
 den Stoff zu neuen, von den ihrigen scheinbar ganz unabhängigen Ideen<lb/>
 geben. Jede Bach’sche Melodie hat einen latenten thematischen Gehalt.<lb/>

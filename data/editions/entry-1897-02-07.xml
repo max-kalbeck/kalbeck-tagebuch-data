@@ -51,20 +51,21 @@
           Kalbecks Handschrift, Bleistift</handNote></handNotes>
     </profileDesc>
       <encodingDesc>
-       <appInfo>
-            <application ident="transkribus" version="1.26.0">
-               <label>Transkribus</label>
-               <desc xml:lang="de">Sammlung 2020963</desc>
-               <desc xml:lang="en">collection 2020963</desc>
-            </application>
-            <application ident="custom" version="0.0">
-               <label>Kalbeck-Tagebuch-Data scripts</label>
-               <ptr target="https://github.com/max-kalbeck/kalbeck-tagebuch-data"/>
-            </application>
-         </appInfo>
+      <appInfo>
+        <application ident="transkribus" version="1.26.0">
+          <label>Transkribus</label>
+          <desc xml:lang="de">Sammlung 2020963</desc>
+          <desc xml:lang="en">collection 2020963</desc>
+        </application>
+        <application ident="custom" version="0.0">
+          <label>Kalbeck-Tagebuch-Data scripts</label>
+          <ptr target="https://github.com/max-kalbeck/kalbeck-tagebuch-data"/>
+        </application>
+      </appInfo>
       <styleDefDecl scheme="css" default="false"/>
       <tagsDecl>
-        </tagsDecl>
+        <rendition xml:id="right" scheme="css">text-align: right;</rendition>
+      </tagsDecl>
     </encodingDesc>
   <revisionDesc status="wip">
          <change who="#hrost" when="2026-05-31">Dokument angelegt</change>
@@ -93,8 +94,12 @@ wie wird das später werden? Zum Glück merkt er nichts davon u.<lb/>
 ist trotz seiner frühzeitigen körperl. Entwicklung ein dummes Kind.<lb/>
 Am Abend im <rs type="place" ref="#pmb14">Burgtheater</rs> der von Frau <rs type="person" ref="#pmb21379">Meyer-Cohn</rs> übersetzte<lb/>
 <rs type="event" ref="#pmb458817">Einacter</rs><note>Kalbeck verfasste zu dieser Aufführung eine Kritik im <ref target="https://anno.onb.ac.at/cgi-content/anno?aid=nwg&amp;datum=18970208&amp;seite=4&amp;zoom=33&amp;query=%22Luftspiele%2Bvon%2BLckon%2BPin%2Bcea%2Bu%22&amp;ref=anno-search">„Neuen Wiener Tagblatt“ vom 8. Februar 1897</ref>. Hierbei irrte er sich offenbar in der Schreibweise des Autorennamens („Pinceau“ statt korrekterweise „Tinseau“) und nannte Meyer-Cohns Pseudonym „Helene Majdansky“ als Übersetzerin.</note>.<lb/>
-[gehört zum 9. Februar]			Dinstag (2. Fortsetzung)<lb/>
-war in der „<rs type="work" ref="#pmb36374">N. Presse</rs>“ nichts von dem Ehrendoctor zu lesen? Weil sie dort<lb/>
+
+<floatingText type="next-entry" corresp="entry-1897-02-09.xml">
+<body>
+<ab>
+   <seg rendition="#right">Dinstag (2. Fortsetz.)</seg><lb/>
+war in der „N. Presse“ nichts von dem Ehrendoctor zu lesen? Weil sie dort<lb/>
 vorsichtiger verfahren u. sich besser erkundigen.“ Ich erwiderte spöttisch: Nein,<lb/>
 sondern weil sie dort nur die Nachrichten bringen, die sie haben. „Da<lb/>
 könnte ich grob werden. Hab’ ich mir aber auch längst abgewöhnt.<lb/>
@@ -102,13 +107,17 @@ könnte ich grob werden. Hab’ ich mir aber auch längst abgewöhnt.<lb/>
 Hochachtung. Die, mit denen ich mich gezankt habe, konnten sich was drauf<lb/>
 einbilden. Ich war nur grob zu denen, die ich gern hatte. Jetzt bin ich<lb/>
 artig.“ Um ihn nicht noch mehr zu reizen, schwieg ich u. unterdrückte die<lb/>
-Lust, ihn daran zu erinnern, wie er den [eingefügt: Dank für den] Bresl. Ehrendoctor per Correspon-<lb break="no"/>denzkarte hatte erledigen wollen, u. daß ich es war, der ihn damals dazu<lb/>
+Lust, ihn daran zu erinnern, wie er den <add place="above">Dank für den</add> Bresl. Ehrendoctor per Correspon-<lb break="no"/>denzkarte hatte erledigen wollen, u. daß ich es war, der ihn damals dazu<lb/>
 bewegte, an die Universität u. an den Bresl. Orchesterverein briefliche<lb/>
 Dankschreiben zu richten. Thatsächlich hat er sich aus dem Diplom gar nichts<lb/>
-gemacht. Einen prächtigen, wahrhaft monumentalen Brief hat <rs type="person" ref="#pmb10989">Br.</rs> an die<lb/>
+gemacht. Einen prächtigen, wahrhaft monumentalen Brief hat Br. an die<lb/>
 Herren in Köln gerichtet, als sie ihm den Posten des dort. Musikdirectors im<lb/>
 Gürzenich (ich glaube, nach Hiller’s Tode) anboten. Damals brachte er mir das<lb/>
-Concept, das ich besser stilisiren sollte. Ich aber fand nichts daran zu ändern.</p>
+Concept, das ich besser stilisiren sollte. Ich aber fand nichts daran zu ändern.<lb/>
+</ab>
+</body>
+</floatingText>
+</p>
          </div>
       </body>
    </text>

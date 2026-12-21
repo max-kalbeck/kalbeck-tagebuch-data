@@ -51,17 +51,17 @@
           Kalbecks Handschrift, Bleistift</handNote></handNotes>
     </profileDesc>
       <encodingDesc>
-       <appInfo>
-            <application ident="transkribus" version="1.26.0">
-               <label>Transkribus</label>
-               <desc xml:lang="de">Sammlung 2020963</desc>
-               <desc xml:lang="en">collection 2020963</desc>
-            </application>
-            <application ident="custom" version="0.0">
-               <label>Kalbeck-Tagebuch-Data scripts</label>
-               <ptr target="https://github.com/max-kalbeck/kalbeck-tagebuch-data"/>
-            </application>
-         </appInfo>
+      <appInfo>
+        <application ident="transkribus" version="1.26.0">
+          <label>Transkribus</label>
+          <desc xml:lang="de">Sammlung 2020963</desc>
+          <desc xml:lang="en">collection 2020963</desc>
+        </application>
+        <application ident="custom" version="0.0">
+          <label>Kalbeck-Tagebuch-Data scripts</label>
+          <ptr target="https://github.com/max-kalbeck/kalbeck-tagebuch-data"/>
+        </application>
+      </appInfo>
       <styleDefDecl scheme="css" default="false"/>
       <tagsDecl>
         </tagsDecl>
@@ -85,7 +85,7 @@
 gerichtete Abwehr. Was würde er erst sagen, wenn er den niederträchtigen<lb/>
 Nekrolog <rs type="person" ref="#pmb12816">Speidel</rs>’s, der am Begräbnistage im „Fremdenbl.“ erschien, zu<lb/>
 lesen bekommen hätte! Ich war so empört über Sp., daß ich eine<lb/>
-Visitenkarte v. <rs type="person" ref="#pmb10989">Brahms</rs> nahm, p.p.c. unter den Namen setzte, [ausgestrichen: u.]<lb/>
+Visitenkarte v. <rs type="person" ref="#pmb10989">Brahms</rs> nahm, p.p.c. unter den Namen setzte, <del>u.</del><lb/>
 auf die Rückseite schrieb:<lb/>
 „Weil ich für deine Walhalla nicht reif<lb/>
 Wie <rs type="person" ref="#pmb2157">Ebermann</rs>, <rs type="person" ref="#pmb114476">Herbeck</rs>, Eder u. Greif,<lb/>

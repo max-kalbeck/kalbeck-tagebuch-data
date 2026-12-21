@@ -51,17 +51,17 @@
           Kalbecks Handschrift, Bleistift</handNote></handNotes>
     </profileDesc>
       <encodingDesc>
-       <appInfo>
-            <application ident="transkribus" version="1.26.0">
-               <label>Transkribus</label>
-               <desc xml:lang="de">Sammlung 2020963</desc>
-               <desc xml:lang="en">collection 2020963</desc>
-            </application>
-            <application ident="custom" version="0.0">
-               <label>Kalbeck-Tagebuch-Data scripts</label>
-               <ptr target="https://github.com/max-kalbeck/kalbeck-tagebuch-data"/>
-            </application>
-         </appInfo>
+      <appInfo>
+        <application ident="transkribus" version="1.26.0">
+          <label>Transkribus</label>
+          <desc xml:lang="de">Sammlung 2020963</desc>
+          <desc xml:lang="en">collection 2020963</desc>
+        </application>
+        <application ident="custom" version="0.0">
+          <label>Kalbeck-Tagebuch-Data scripts</label>
+          <ptr target="https://github.com/max-kalbeck/kalbeck-tagebuch-data"/>
+        </application>
+      </appInfo>
       <styleDefDecl scheme="css" default="false"/>
       <tagsDecl>
         <rendition xml:id="right" scheme="css">text-align: right;</rendition>
@@ -100,7 +100,7 @@ Stillen Erworbene so herauszubringen, als ob ich es fortwährend<lb/>
 geübt hätte. Tischgespräch, wie es gekommen wäre, wenn ich anstatt [eingefügt: im Herbst] 1874<lb/>
 in die Redaction der Schles. Ztg. am 1. Jan. 1875 ins Münchener<lb/>
 Opernorchester abgeschwenkt wäre. Es ist doch besser so. Fräulein [Ausstreichung: Frau?]<lb/>
-[eingefügt: <rs type="person" ref="#pmb115338">Hirsch</rs> a. Hamburg,] die unter dem Namen Meinhardt lesbare Novellen schreibt,<lb/>
+[eingefügt: <rs type="person" ref="#pmb115338">Hirsch</rs> a. <rs type="place" ref="#pmb506">Hamburg</rs>,] die unter dem Namen Meinhardt lesbare Novellen schreibt,<lb/>
 macht sich mit mir bekannt, dgl. ihre Schwester, eine Malerin – „Du<lb/>
 holde Kunst, ich danke dir dafür“. Ich war den Damen bisher aus d.<lb/>
 Wege gegangen. – Ahrens, der wilde Tarokherr v. Goyen,<lb/>

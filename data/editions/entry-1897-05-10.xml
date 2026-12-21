@@ -51,17 +51,17 @@
           Kalbecks Handschrift, Bleistift</handNote></handNotes>
     </profileDesc>
       <encodingDesc>
-       <appInfo>
-            <application ident="transkribus" version="1.26.0">
-               <label>Transkribus</label>
-               <desc xml:lang="de">Sammlung 2020963</desc>
-               <desc xml:lang="en">collection 2020963</desc>
-            </application>
-            <application ident="custom" version="0.0">
-               <label>Kalbeck-Tagebuch-Data scripts</label>
-               <ptr target="https://github.com/max-kalbeck/kalbeck-tagebuch-data"/>
-            </application>
-         </appInfo>
+      <appInfo>
+        <application ident="transkribus" version="1.26.0">
+          <label>Transkribus</label>
+          <desc xml:lang="de">Sammlung 2020963</desc>
+          <desc xml:lang="en">collection 2020963</desc>
+        </application>
+        <application ident="custom" version="0.0">
+          <label>Kalbeck-Tagebuch-Data scripts</label>
+          <ptr target="https://github.com/max-kalbeck/kalbeck-tagebuch-data"/>
+        </application>
+      </appInfo>
       <styleDefDecl scheme="css" default="false"/>
       <tagsDecl>
         <rendition xml:id="right" scheme="css">text-align: right;</rendition>
@@ -100,7 +100,7 @@ Auf dem Bureau Karten für morgen bestellt. Zu Hause Versöhnung.<lb/>
 Meine Empfindlichkeit. Beschluß, Dr. <rs type="person" ref="#pmb14540" cert="medium">Breuer</rs> zu Rate zu ziehen. Abends<lb/>
 bei <rs type="person" ref="#pmb6484">Brüll</rs>.<lb/>
 [1. Fortsetzung vom 8. Mai]<lb/>
-Hamburg) hat er gesorgt. Nur von einem Bruder, der ebenfalls Musiker war u. [Ausstreichung]<lb/>
+<rs type="place" ref="#pmb506">Hamburg</rs>) hat er gesorgt. Nur von einem Bruder, der ebenfalls Musiker war u. [Ausstreichung]<lb/>
 gleichzeitig mit ihm einen Gesangverein in Hambg. etablirt hatte, wollte er nichts wissen,<lb/>
 weil er schlechter Streiche wegen nach Amerika auswandern mußte, u. es war ihm unangenehm, daß<lb/>
 er von den Unterstützungen, die er d. Vater zuwendete, nach seiner Rückkehr profitirte. –<lb/>
