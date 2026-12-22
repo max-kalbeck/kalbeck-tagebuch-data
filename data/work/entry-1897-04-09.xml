@@ -59,8 +59,10 @@
       <body>
          <head>9 April</head>
             <div hand="#hand__kalbeck">
+            <dateline>
+               <date type="weekday" rendition="#left">Freitag</date>
+            </dateline>
             <p>
-               <seg rendition="#left">Freitag.</seg><lb/>
                <seg rendition="#left">(Mittw. u. Donnerstag)</seg><lb/>
                [7. und 8. April]<lb/>
 <rs type="person" ref="#pmb3557">Widmann</rs> schickt mir eine, gegen einen Verkleinerer v. <rs type="person" ref="#pmb10989">Brahms</rs><lb/>

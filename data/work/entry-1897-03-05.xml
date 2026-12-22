@@ -59,7 +59,10 @@
       <body>
          <head>5 März</head>
             <div hand="#hand__kalbeck">
-            <p><seg rendition="#right">Freitag.</seg><lb/>Ueber der „Glocke“ gebrütet. Neue Verschiebung bis auf die<lb/>
+            <dateline>
+               <date type="weekday" rendition="#right">Freitag</date>
+            </dateline>
+            <p>Ueber der „Glocke“ gebrütet. Neue Verschiebung bis auf die<lb/>
 nächste Woche. Aus einer Dresdener Zeitung, die mir zugeschickt<lb/>
 wird, erfahre ich, daß in der letzten Sitzung der Dresdener<lb/>
 Literar. Gesellschaft am 23. Febr. der Hofschauspieler <rs type="person" ref="#pmb154491">Adolf<lb/>

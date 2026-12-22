@@ -59,7 +59,10 @@
       <body>
          <head>24 April</head>
             <div hand="#hand__kalbeck">
-            <p><seg rendition="#right">Samstag</seg><lb/>chapin. Viele Gratulanten. Ein Prof. Gluck stellt sich als alter Magdalenäer<lb/>
+            <dateline>
+               <date type="weekday" rendition="#right">Samstag</date>
+            </dateline>
+            <p>chapin. Viele Gratulanten. Ein Prof. Gluck stellt sich als alter Magdalenäer<lb/>
 vor; er sieht immer noch die Mädchen in der Tanzstunde bei der Baptiste mein<lb/>
 „Buch der Lieder“ lesen. Ich fange bereits an eine mythische Persönlichkeit zu<lb/>
 werden. Der Maler-Dichter Katsch u. Frau. Er hat ein hübsches Pastellbild von<lb/>

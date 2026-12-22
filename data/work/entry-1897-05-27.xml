@@ -59,7 +59,10 @@
       <body>
          <head>27 Mai</head>
             <div hand="#hand__kalbeck">
-            <p><seg rendition="#left">Donnerstag.</seg><lb/><rs type="person" ref="#pmb363928">Rocholl</rs> und seine Festrede. [eingefügt: Prof. <rs type="person" ref="#pmb194150">Heermann</rs> besucht mich.] Noch einmal im Beethovenhause.<lb/>
+            <dateline>
+               <date type="weekday" rendition="#left">Donnerstag</date>
+            </dateline>
+            <p><rs type="person" ref="#pmb363928">Rocholl</rs> und seine Festrede. [eingefügt: Prof. <rs type="person" ref="#pmb194150">Heermann</rs> besucht mich.] Noch einmal im Beethovenhause.<lb/>
 Mit Dömpke, den ich dort treffe, zur Schlußmatinée in die<lb/>
 Tonhalle. Der junge Maler <rs type="person" ref="#pmb365389">Beckerath</rs> giebt mir einen Gruß<lb/>
 mit an seine zur Cur in <rs type="place" ref="#pmb842">Karlsbad</rs> weilende <rs type="person" ref="#pmb365394" subtype="implied">Mutter</rs>, die eine<lb/>

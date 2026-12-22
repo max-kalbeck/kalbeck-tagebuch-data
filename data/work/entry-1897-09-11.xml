@@ -59,7 +59,10 @@
       <body>
          <head>11 September</head>
             <div hand="#hand__kalbeck">
-            <p><seg rendition="#right">Samstag.</seg><lb/>[Forsetzung vom 10. September]<lb/>
+            <dateline>
+               <date type="weekday" rendition="#right">Samstag</date>
+            </dateline>
+            <p>[Forsetzung vom 10. September]<lb/>
 möchte. Ich vertröste ihn auf den Roman der Martier. Andere haben<lb/>
 dieselben Bedenken gegen die Zahmheit der himmlischen Satire geäußert wie<lb/>
 ich. <rs type="person" ref="#pmb11691">H.</rs> meint, es sei ihm weniger um die Satire als um eine humoristische<lb/>

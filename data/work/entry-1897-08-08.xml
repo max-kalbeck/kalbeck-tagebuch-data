@@ -59,7 +59,10 @@
       <body>
          <head>8 August</head>
             <div hand="#hand__kalbeck">
-            <p><seg rendition="#right">Sonntag.</seg><lb/>Schöner gemeinschaftlicher Spaziergang an den Ossiacher See.<lb/>
+            <dateline>
+               <date type="weekday" rendition="#right">Sonntag</date>
+            </dateline>
+            <p>Schöner gemeinschaftlicher Spaziergang an den Ossiacher See.<lb/>
 Wir kommen über den ehemal. Seeboden nach dem anderen<lb/>
 Ufer und gehen bis Sattendorf. (In der Station Annenheim<lb/>
 gebadet) Ueberfahrt zum Waldbauern; von da abwechslungs-<lb break="no"/>

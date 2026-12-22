@@ -64,7 +64,10 @@
       <body>
          <head>22 Oktober</head>
          <div hand="#hand__kalbeck">
-            <p><seg rendition="#left">Freitag.</seg><lb/>Mit der Uebertragung von „König Artus“
+            <dateline>
+               <date type="weekday" rendition="#left">Freitag</date>
+            </dateline>
+            <p>Mit der Uebertragung von „König Artus“
                begonnen. Die Arbeit<lb/> ist doch weit schwerer und umfangreicher als ich mir
                vorstellte. Ich<lb/> habe mich wieder einmal von einem harmlos aussehenden
                   Textmanu-<lb break="no"/> script täuschen lassen und hätte auf den Clavierauszug

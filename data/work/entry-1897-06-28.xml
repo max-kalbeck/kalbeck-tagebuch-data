@@ -59,7 +59,10 @@
       <body>
          <head>28 Juni</head>
             <div hand="#hand__kalbeck">
-            <p><seg rendition="#left">Montag.</seg><lb/>Das Regenwetter ändert meinen St. Gilgener Plan. An-<lb break="no"/>
+            <dateline>
+               <date type="weekday" rendition="#left">Montag</date>
+            </dateline>
+            <p>Das Regenwetter ändert meinen St. Gilgener Plan. An-<lb break="no"/>
 statt mit dem Nachen fahre ich zur reglementsmäßigen<lb/>
 Stunde mit dem Dampfer nach Promberg und muß dort<lb/>
 zwei Stunden auf den von <rs type="place" ref="#pmb30">Salzburg</rs> kommenden Zug warten.<lb/>

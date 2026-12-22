@@ -64,7 +64,10 @@
       <body>
          <head>20 Juni</head>
          <div hand="#hand__kalbeck">
-            <p><seg rendition="#left">Sonntag.</seg><lb/>Meine „<rs type="work" ref="#pmb353046"
+            <dateline>
+               <date type="weekday" rendition="#left">Sonntag</date>
+            </dateline>
+            <p>Meine „<rs type="work" ref="#pmb353046"
                   >Humoresken u. Ph.</rs>“ an Frau <rs type="person" ref="#pmb365394">v.
                   Beckerath</rs> nach<lb/> Rüdesheim geschickt. <rs type="person" ref="#pmb25512"
                   >Stettenheim</rs> bekommt von mir die<lb/> „Letzten Spaziergänge“ <rs

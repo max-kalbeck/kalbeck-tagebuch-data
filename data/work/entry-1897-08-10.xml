@@ -59,7 +59,10 @@
       <body>
          <head>10 August</head>
             <div hand="#hand__kalbeck">
-            <p><seg rendition="#right">Dinstag.</seg><lb/>In der verwahrlosten Badeanstalt, die dem Winde freien<lb/>
+            <dateline>
+               <date type="weekday" rendition="#right">Dinstag</date>
+            </dateline>
+            <p>In der verwahrlosten Badeanstalt, die dem Winde freien<lb/>
 Durchzug durch die Cabinen gestattet, hole ich mir eine Erkältung.<lb/>
 Deshalb muß ich das Schwimmen vorläufig einstellen. Antwort<lb/>
 an <rs type="person" ref="#pmb25470">Stern</rs>: ich wolle meinetwegen auch mit dem Papste anbinden<lb/>

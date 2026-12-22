@@ -59,7 +59,10 @@
       <body>
          <head>18 März</head>
             <div hand="#hand__kalbeck">
-            <p><seg rendition="#left">Donnerstag.</seg><lb/>Beim schönsten Frühlingswetter ins <rs type="place" ref="#pmb533">Cottage</rs> hinaus. Die Baupläne<lb/>
+            <dateline>
+               <date type="weekday" rendition="#left">Donnerstag</date>
+            </dateline>
+            <p>Beim schönsten Frühlingswetter ins <rs type="place" ref="#pmb533">Cottage</rs> hinaus. Die Baupläne<lb/>
 werden copirt, der Kostenanschlag, der sich auf 24374 fl. 98 x be-<lb break="no"/>
 läuft, von Steume durchgegangen. Spaziergang über die Türkenschanze<lb/>
 hinaus, durch Sievering nach <rs type="place" ref="#pmb69">Döbling</rs> u. von da mit der Tramway<lb/>

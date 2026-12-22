@@ -59,7 +59,10 @@
       <body>
          <head>25 August</head>
             <div hand="#hand__kalbeck">
-            <p><seg rendition="#left">Mittwoch.</seg><lb/>[Fortsetzung vom 24. August]<lb/>
+            <dateline>
+               <date type="weekday" rendition="#left">Mittwoch</date>
+            </dateline>
+            <p>[Fortsetzung vom 24. August]<lb/>
 muß sie haben, weil es die Form so verlangt. Da schütten Sie<lb/>
 dem Krippensetzer nicht noch Hafer in den Sack, sondern leihen<lb/>
 Sie ihm die Flügel Ihrer Kunst! …<lb/>

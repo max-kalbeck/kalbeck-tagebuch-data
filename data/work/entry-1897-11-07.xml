@@ -64,7 +64,10 @@
       <body>
          <head>7 November</head>
          <div hand="#hand__kalbeck">
-            <p><seg rendition="#left">Sonntag.</seg><lb/><rs type="person" ref="#pmb6484">Brüll</rs>
+            <dateline>
+               <date type="weekday" rendition="#left">Sonntag</date>
+            </dateline>
+            <p><rs type="person" ref="#pmb6484">Brüll</rs>
                zum Geburtstage gratulirt u. ihn mit den Frauen zur<lb/> akademischen Billroth-Feier
                abgeholt. Die ganze Facultät und vieles<lb/> Publicum ist in der kleinen Aula
                versammelt. Wir – <rs type="person" ref="#pmb11684">Heuberger</rs>, der<lb/> mich

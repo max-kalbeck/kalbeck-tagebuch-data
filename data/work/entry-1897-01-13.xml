@@ -66,7 +66,10 @@
          <head>13 Januar</head>
          <div hand="#hand__kalbeck">
             <pb corresp="#facs-01"/>
-            <p><seg rendition="#right">Mittwoch.</seg><lb/>Der Kauf ist perfect geworden, u. wir
+            <dateline>
+               <date type="weekday" rendition="#right">Mittwoch</date>
+            </dateline>
+            <p>Der Kauf ist perfect geworden, u. wir
                sind seit heute Grundbe-<lb break="no"/> sitzer, sehr kleine Kleingrundbesitzer: 360
                □ Kl.<note type="editorische-anmerkung">Quadratklafter</note> in der Wüste.<lb/>
                Meine Idee von einem ähnl., zum Scherz <del>erstandenen</del> erworbenen<lb/>

@@ -59,7 +59,10 @@
       <body>
          <head>1 August</head>
             <div hand="#hand__kalbeck">
-            <p><seg rendition="#left">Sonntag.</seg><lb/>Ruhiger Morgen nach einer unruhigen Nacht. Abschiedsspazier-<lb break="no"/>
+            <dateline>
+               <date type="weekday" rendition="#left">Sonntag</date>
+            </dateline>
+            <p>Ruhiger Morgen nach einer unruhigen Nacht. Abschiedsspazier-<lb break="no"/>
 gang den Wald hinauf zu geliebten Stellen: Anfang u. Ende<lb/>
 laufen im Kreise zusammen. In der Schiffshütte beginne ich ein Gedicht<lb/>
 in Stanzen, das die Stimmung der Millstätter Tage erfassen u.<lb/>

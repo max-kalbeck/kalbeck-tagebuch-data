@@ -59,11 +59,13 @@
       <body>
          <head>15 September</head>
             <div hand="#hand__kalbeck">
+            <dateline>
+               <date type="weekday" rendition="#right">(Sonntag</date>
+               <date type="weekday" rendition="#right">Montag</date>
+               <date type="weekday" rendition="#right">Dinstag)</date>
+               <date type="weekday" rendition="#right">Mittwoch</date>
+            </dateline>
             <p>
-               <seg rendition="#right">(Sonntag</seg><lb/>
-               <seg rendition="#right">Montag</seg><lb/>
-               <seg rendition="#right">Dinstag)</seg><lb/>
-               <seg rendition="#right">Mittwoch.</seg><lb/>
                [2. Forsetzung vom 12. September]<lb/>
 dem Bleistift zu fixiren, was ihn reize. Ohne Zweifel ist sein Zeichnen<lb/>
 eine Art von Correlat zu seinem Dichten, und während er an einem<lb/>

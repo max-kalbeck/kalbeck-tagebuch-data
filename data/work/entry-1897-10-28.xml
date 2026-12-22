@@ -64,7 +64,10 @@
       <body>
          <head>28 Oktober</head>
          <div hand="#hand__kalbeck">
-            <p><seg rendition="#left">Donnerstag.</seg><lb/>Endlich wieder einmal Geld auf die Bank
+            <dateline>
+               <date type="weekday" rendition="#left">Donnerstag</date>
+            </dateline>
+            <p>Endlich wieder einmal Geld auf die Bank
                getragen, aber, o Hohe!<lb/> geliehenes. Von den 10000 fl. unserer Hypothek, mit der
                wir unser<lb/> Haus belasten mußten, bleiben uns nach Abzalung der letzten
                beiden<lb/> Bauraten etwa 3000 übrig, von denen wol auch noch ein erheblicher<lb/>

@@ -59,7 +59,10 @@
       <body>
          <head>22 Mai</head>
             <div hand="#hand__kalbeck">
-            <p><seg rendition="#right">Samstag.</seg><lb/>Der Schlafkamerad entpuppt sich als rumänischer Militärbevollmächtigter,<lb/>
+            <dateline>
+               <date type="weekday" rendition="#right">Samstag</date>
+            </dateline>
+            <p>Der Schlafkamerad entpuppt sich als rumänischer Militärbevollmächtigter,<lb/>
 der nach England reist, um den Bau von Kriegsschiffen zu überwachen. Bei<lb/>
 der Ankunft in Frankfurt werde ich von <rs type="person" ref="#pmb193689">Stockhausen</rs> auf dem Bahnhof<lb/>
 empfangen!! Wie alt ist er geworden in den 17 Jahren! Sein Haus in der<lb/>

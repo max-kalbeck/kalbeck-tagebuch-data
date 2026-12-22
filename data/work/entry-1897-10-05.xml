@@ -64,7 +64,10 @@
       <body>
          <head>5 Oktober</head>
          <div hand="#hand__kalbeck">
-            <p><seg rendition="#right">Dinstag.</seg><lb/>Feuilleton über „Dalibor“ geschrieben.
+            <dateline>
+               <date type="weekday" rendition="#right">Dinstag</date>
+            </dateline>
+            <p>Feuilleton über „Dalibor“ geschrieben.
                Besuche von <rs type="person" ref="#pmb12457">Puccini</rs> und<lb/>
                <rs type="person" ref="#pmb11851">Kainz</rs>, die wie gewöhnlich von Anna im Entrée
                abgefertigt werden.<lb/> Bei einer Hundekälte – das Thermometer ist bis auf 4°

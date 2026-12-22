@@ -64,7 +64,10 @@
       <body>
          <head>28 April</head>
          <div hand="#hand__kalbeck">
-            <p><seg rendition="#right">Mittwoch.</seg><lb/>[3. Fortsetzung vom 24. April]<lb/>
+            <dateline>
+               <date type="weekday" rendition="#right">Mittwoch</date>
+            </dateline>
+            <p>[3. Fortsetzung vom 24. April]<lb/>
                Schrank, in welchem <rs type="person" ref="#pmb18873">J.</rs> seine Manuscripte u.
                Andenken verwahrt, enthält<lb/> die größten Kostbarkeiten, z. B. sechs eigenhändig
                geschriebene Cantaten von<lb/> Seb. Bach (aus Spitta’s Nachlaß) das C-Dur-Quintett v.
