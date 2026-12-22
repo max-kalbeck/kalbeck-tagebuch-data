@@ -78,7 +78,10 @@
       <body>
          <head>1 Juli</head>
             <div hand="#hand__kalbeck">
-            <p><seg rendition="#right">Donnerstag.</seg><lb/>C. F. Peters schreibt mir, <rs type="person" ref="#pmb7535">Grieg</rs> sei mit der Textirung des<lb/>
+            <dateline>
+               <date type="weekday" rendition="#right">Donnerstag</date>
+            </dateline>
+            <p>C. F. Peters schreibt mir, <rs type="person" ref="#pmb7535">Grieg</rs> sei mit der Textirung des<lb/>
 norwegischen Liedes nicht zufrieden, und bittet um einen anderen<lb/>
 Text. Ich nehme das in <rs type="place" ref="#pmb842">Karlsbad</rs> begonnene humoristische<lb/>
 Feuilleton wieder vor und bringe es bei 29° R. im Schatten<lb/>

@@ -77,7 +77,10 @@
       <body>
          <head>10 Oktober</head>
             <div hand="#hand__kalbeck">
-            <p><seg rendition="#left">Sonntag</seg><lb/>An <rs type="person" ref="#pmb43755">Jos. Kürschner</rs> Nachrichten für den neuen Jahrgang seines<lb/>
+            <dateline>
+               <date type="weekday" rendition="#left">Sonntag</date>
+            </dateline>
+            <p>An <rs type="person" ref="#pmb43755">Jos. Kürschner</rs> Nachrichten für den neuen Jahrgang seines<lb/>
 Literaturkalenders. Vertröstungsschreiben an Dr. Körner i.<lb/>
 Graz. Anzeige vom Tode des Balladencomponisten <rs type="person" ref="#pmb194477">Martin Plüdde-<lb break="no"/>
 mann</rs>. <rs type="person" ref="#pmb11851">Kainz</rs> in <rs type="person" ref="#pmb12899">Sudermann</rs>’s „Morituri“. Wie jetzt auch<lb/>

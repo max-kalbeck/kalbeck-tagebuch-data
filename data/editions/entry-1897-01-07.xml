@@ -81,9 +81,13 @@
       <body>
          <head>7 Januar</head>
          <div hand="#hand__kalbeck">
-            <p><add hand="#hand__kalbeck_bs_lk" place="top-right">+<note type="editorische-anmerkung">Mit derartigen Bleistiftmarkierungen („+“, „x“
+            <add hand="#hand__kalbeck_bs_lk" place="top-right">+<note type="editorische-anmerkung">Mit derartigen Bleistiftmarkierungen („+“, „x“
                      etc.) kennzeichnete Max Kalbeck Tagebucheinträge, die er für seine biografische
-                     Arbeit zu Johannes Brahms als relevant erachtete.</note></add><lb/><seg rendition="#left">Donnerstag.</seg><lb/>Meiner Büste ist der Sockel zersprungen.
+                     Arbeit zu Johannes Brahms als relevant erachtete.</note></add>
+            <dateline>
+               <date type="weekday" rendition="#left">Donnerstag</date>
+            </dateline>
+            <p>Meiner Büste ist der Sockel zersprungen.
                Ich muß sie herunter<lb/> nehmen und, in Kissen gehüllt, auf den Divan legen. So
                sehe<lb/> ich mich selbst als Leiche auf dem Paradebette, u. wäre ich aber-<lb break="no"/> gläubisch, so würde ich aus d. Malheur, das wahrscheinl.<lb/> an
                meinem Geburtstage<note type="editorische-anmerkung">Max Kalbecks 47. Geburtstag war

@@ -77,7 +77,10 @@
       <body>
          <head>9 August</head>
             <div hand="#hand__kalbeck">
-            <p><seg rendition="#left">Montag.</seg><lb/><rs type="person" ref="#pmb25470">Stern</rs> ermuntert mich, im Feuilleton gegen den Papst loszu-<lb break="no"/>
+            <dateline>
+               <date type="weekday" rendition="#left">Montag</date>
+            </dateline>
+            <p><rs type="person" ref="#pmb25470">Stern</rs> ermuntert mich, im Feuilleton gegen den Papst loszu-<lb break="no"/>
 ziehen, weil er die Kirchenmusik reformiren und nach einer (offen-<lb break="no"/>
 bar unverständig u. einseitig abgefaßten) Zeitungsnotiz <rs type="person" ref="#pmb12303">Mozart</rs><lb/>
 u. Haydn sowie „die Violine“ vom kath. Gottesdienste aus-<lb break="no"/>

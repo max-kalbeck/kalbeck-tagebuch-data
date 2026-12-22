@@ -77,7 +77,10 @@
       <body>
          <head>21 November</head>
             <div hand="#hand__kalbeck">
-            <p><seg rendition="#left">Sonntag.</seg><lb/>Feierlicher Absagebrief an den Generalintendanten. Ausrede,<lb/>
+            <dateline>
+               <date type="weekday" rendition="#left">Sonntag</date>
+            </dateline>
+            <p>Feierlicher Absagebrief an den Generalintendanten. Ausrede,<lb/>
 daß ich auf Jahr und Tag hinaus mit Arbeiten gebunden sei, und<lb/>
 deshalb nicht daran denken könne, das k. k. Festspiel zur höheren<lb/>
 Ehre des Hauses Habsburg zu dichten. Mit der Absendung des<lb/>

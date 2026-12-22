@@ -81,7 +81,10 @@
       <body>
          <head>10 Februar</head>
          <div hand="#hand__kalbeck">
-            <p><seg rendition="#right">Mittwoch.</seg><lb/>Mit <rs type="person" ref="#pmb10989">Brahms</rs>, <rs type="person" ref="#pmb17172">Goldmark</rs>, <rs type="person" ref="#pmb2202">Singer</rs>, <rs type="person" ref="#pmb6484 #pmb14642">Brüll’s</rs>, <rs type="person" ref="#pmb96758">Hegenbarth</rs>’s u.<lb/> Fürst
+            <dateline>
+               <date type="weekday" rendition="#right">Mittwoch</date>
+            </dateline>
+            <p>Mit <rs type="person" ref="#pmb10989">Brahms</rs>, <rs type="person" ref="#pmb17172">Goldmark</rs>, <rs type="person" ref="#pmb2202">Singer</rs>, <rs type="person" ref="#pmb6484 #pmb14642">Brüll’s</rs>, <rs type="person" ref="#pmb96758">Hegenbarth</rs>’s u.<lb/> Fürst
                bei <rs type="person" ref="#pmb24622 #pmb24613">Schwarz</rs> zu Mittag. Alles in
                guter Laune. Der<lb/> neueste Scandal: die bevorstehende Ehescheidung der Marquise<lb/>
                <rs type="person" ref="#pmb25601">Bairos</rs>, Tochter v. Johann Strauss, wird

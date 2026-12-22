@@ -70,7 +70,6 @@
         <rendition xml:id="right" scheme="css">text-align: right;</rendition>
       <rendition xml:id="vertical" scheme="css">writing-mode: vertical-rl;</rendition>
       <rendition xml:id="right-margin" scheme="css">absolute; right: 0;</rendition>
-      <rendition xml:id="gemination-n">content: "n̄";</rendition>
       </tagsDecl>
     </encodingDesc>
   <revisionDesc status="wip">
@@ -84,9 +83,11 @@
       <body>
          <head>8 April</head>
             <div hand="#hand__kalbeck">
+            <dateline>
+               <date type="weekday" rendition="#left">(Dinstag)</date>
+               <date type="weekday" rendition="#right">Donnerstag</date>
+            </dateline>
             <p>
-               <seg rendition="#left">(Dinstag)</seg><lb/>
-               <seg rendition="#right">Do<c rendition="#gemination-n">nn</c>erstag.</seg><lb/>
                [Fortsetzung vom 6. April]<lb/> Abschiedsgruß u. berichteten in den Zeitungen von
                Mendelssohn’s „Es ist bestimmt in<lb/> Gottes Rath“. [Merkwürdig, daß ich bei meinem
                letzten religiösen Gespräch mit<lb/>

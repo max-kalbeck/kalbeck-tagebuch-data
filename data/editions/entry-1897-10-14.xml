@@ -77,7 +77,10 @@
       <body>
          <head>14 Oktober</head>
             <div hand="#hand__kalbeck">
-            <p><seg rendition="#left">Donnerstag.</seg><lb/>Den zweiten Act von „Jorio’s Tochter“ in den Clavierauszug ein-<lb break="no"/>
+            <dateline>
+               <date type="weekday" rendition="#left">Donnerstag</date>
+            </dateline>
+            <p>Den zweiten Act von „Jorio’s Tochter“ in den Clavierauszug ein-<lb break="no"/>
 getragen. Ich brauche das Honorar dringend und werde nichts davon<lb/>
 übrig behalten, da ich eine Menge von Schulden habe. Am<lb/>
 Nachmittag besucht uns Frau <rs type="person" ref="#pmb14642">Brüll</rs>, <rs type="person" ref="#pmb6484">Ignaz</rs> kommt später<lb/>

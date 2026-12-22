@@ -77,7 +77,10 @@
       <body>
          <head>25 Mai</head>
             <div hand="#hand__kalbeck">
-            <p><seg rendition="#left">Dinstag.</seg><lb/>Der Spaß mit Frl. <rs type="person" ref="#pmb405923">Kirchdorffer</rs>, der ich mich als unmusikalischen<lb/>
+            <dateline>
+               <date type="weekday" rendition="#left">Dinstag</date>
+            </dateline>
+            <p>Der Spaß mit Frl. <rs type="person" ref="#pmb405923">Kirchdorffer</rs>, der ich mich als unmusikalischen<lb/>
 grobmateriellen Banausen u. Kunstverächter zeige, wird weiter fort-<lb break="no"/>
 getrieben. Sie haßt mich. Das Wetter erlaubt auf der Veranda zu<lb/>
 frühstücken. Brief an <rs type="person" ref="#pmb36699">Julie</rs>. Probe bei Ebbinghaus. <rs type="person" ref="#pmb194384">Mühlfeld</rs> u.<lb/>
