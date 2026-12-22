@@ -62,7 +62,10 @@
       <body>
          <head>23 März</head>
             <div hand="#hand__kalbeck">
-            <p><seg rendition="#right">Dinstag.</seg><lb/>Eine Satire auf <rs type="person" ref="#pmb12358">Nietzsche</rs> u. <rs type="person" ref="#pmb12870">R. Strauss</rs>
+            <dateline>
+               <date type="weekday" rendition="#right">Dinstag</date>
+            </dateline>
+            <p>Eine Satire auf <rs type="person" ref="#pmb12358">Nietzsche</rs> u. <rs type="person" ref="#pmb12870">R. Strauss</rs>
                „Zarathustra u. Struthio-<lb break="no"/> camelus“<note>Erschienen im <ref target="https://anno.onb.ac.at/cgi-content/anno?aid=nwg&amp;datum=18970324&amp;seite=1&amp;zoom=33&amp;query=%22barathulira%2Bund%2BStrnthiorameinri.%22&amp;ref=anno-search">„Neuen Wiener Tagblatt“ vom 24. März 1897</ref>.</note> geschrieben. Erneuerte
                Wahrnehmung, wie sich mir oft<lb/> während der Arbeit Nahes und Fernes höchst
                glücklich mit Ideen verbindet,<lb/> die der Stoff mit sich bringt, so daß sich Alles

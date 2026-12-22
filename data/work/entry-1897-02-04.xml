@@ -64,7 +64,10 @@
       <body>
          <head>4 Februar</head>
          <div hand="#hand__kalbeck">
-            <p><seg rendition="#right">Donnerstag.</seg><lb/><rs type="person" ref="#pmb4992">August
+            <dateline>
+               <date type="weekday" rendition="#right">Donnerstag</date>
+            </dateline>
+            <p><rs type="person" ref="#pmb4992">August
                   Enna</rs>, der Componist der „<rs type="work" ref="#pmb630777">Hexe</rs>“, besucht
                mich. Er<lb/> möchte mich gern als Mitarbeiter u. vorläufig als Textverbesserer<lb/>
                seiner Oper „<rs type="work" ref="#pmb630781">Aucassin u. Nicolette</rs>“ haben, die

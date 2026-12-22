@@ -59,7 +59,10 @@
       <body>
          <head>19 Oktober</head>
             <div hand="#hand__kalbeck">
-            <p><seg rendition="#right">Dinstag</seg><lb/>[Fortsetzung vom 18. Oktober]<lb/>
+            <dateline>
+               <date type="weekday" rendition="#right">Dinstag</date>
+            </dateline>
+            <p>[Fortsetzung vom 18. Oktober]<lb/>
 daß dieser Ästhetiker, der alle Wochen seine Ansichten wechselt und<lb/>
 gar kein eigenes Urteil hat, im Grunde nur ein geistreicher<lb/>
 Schwafler ist, [Ausstreichung: und] die „<rs type="institution" ref="#pmb29351">Neue Presse</rs>“ kann ihn [eingefügt: eben] so wenig [eingefügt: mehr] brauchen<lb/>

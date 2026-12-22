@@ -59,7 +59,10 @@
       <body>
          <head>29 Juni</head>
             <div hand="#hand__kalbeck">
-            <p><seg rendition="#right">Dinstag.</seg><lb/>Abschiedsvisiten bei den verschiedenen Parteien des Berghofes.<lb/>
+            <dateline>
+               <date type="weekday" rendition="#right">Dinstag</date>
+            </dateline>
+            <p>Abschiedsvisiten bei den verschiedenen Parteien des Berghofes.<lb/>
 Auf einem schönen Morgenspaziergange durch den Wald u.<lb/>
 über den Hausberg lege ich Frau Marie noch einmal die<lb/>
 Sorge für die neue Oper <rs type="person" ref="#pmb6484">Brüll</rs>’s dringend ans Herz. Meine<lb/>

@@ -64,7 +64,10 @@
       <body>
          <head>25 Januar</head>
          <div hand="#hand__kalbeck">
-            <p><seg rendition="#right">Montag.</seg><lb/>Den Tag über an einem
+            <dateline>
+               <date type="weekday" rendition="#right">Montag</date>
+            </dateline>
+            <p>Den Tag über an einem
                   Concert-Feuilleton<note>Erschienen im <ref
                      target="https://anno.onb.ac.at/cgi-content/anno?aid=nwg&amp;datum=18970126&amp;seite=1&amp;zoom=33&amp;query=%22Materie%22&amp;ref=anno-search"
                      >„Neuen Wiener Tagblatt“ am 26. Jänner 1897</ref>.</note> gearbeitet u.

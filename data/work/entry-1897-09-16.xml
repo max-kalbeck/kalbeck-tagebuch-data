@@ -59,10 +59,12 @@
       <body>
          <head>16 September</head>
             <div hand="#hand__kalbeck">
+            <dateline>
+               <date type="weekday" rendition="#left">(Dinstag</date>
+               <date type="weekday" rendition="#left">Mittwoch)</date>
+               <date type="weekday" rendition="#left">Donnerstag</date>
+            </dateline>
             <p>
-               <seg rendition="#left">(Dinstag.</seg><lb/>
-               <seg rendition="#left">Mittwoch)</seg><lb/>
-               <seg rendition="#left">Donnerstag.</seg><lb/>
                [14. September]<lb/>
 Dinstag. Wir holen den gestern verunglückten Spaziergang nach St. Valentin<lb/>
 u. Trautmannsdorff nach. Hr. u. Frau Prof. Hantsch a. Würzburg,<lb/>

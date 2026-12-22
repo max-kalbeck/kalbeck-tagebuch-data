@@ -64,7 +64,10 @@
       <body>
          <head>19 April</head>
          <div hand="#hand__kalbeck">
-            <p><seg rendition="#left">Montag.</seg><lb/><rs type="person" ref="#pmb36699">Julie</rs>
+            <dateline>
+               <date type="weekday" rendition="#left">Montag</date>
+            </dateline>
+            <p><rs type="person" ref="#pmb36699">Julie</rs>
                reist früh nach <rs type="place" ref="#pmb168">Berlin</rs> voraus, ich nach <rs type="person" ref="#pmb864">Leipzig</rs>.
                Zimmer in Schwarck’s<lb/> Hôtel Union (Schützenstr.). Des Feiertages wegen ist die
                Post geschlossen, u.<lb/> ich bin also ohne Nachricht von <rs type="person"

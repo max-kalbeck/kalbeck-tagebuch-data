@@ -59,7 +59,10 @@
       <body>
          <head>10 Juli</head>
             <div hand="#hand__kalbeck">
-            <p><seg rendition="#left">Samstag</seg><lb/>Für das Geld, das ich Ihnen schickte u. schicke, sind Sie mir<lb/>
+            <dateline>
+               <date type="weekday" rendition="#left">Samstag</date>
+            </dateline>
+            <p>Für das Geld, das ich Ihnen schickte u. schicke, sind Sie mir<lb/>
 keinen Dank schuldig. Nur 20 fl. stammen direct aus meinem<lb/>
 Beutel, alles Uebrige habe ich für Sie gesammelt. Es ist ein schlechter<lb/>
 Trost, daß die Mehrzal Ihrer Spender das Geld auch nur für<lb/>

@@ -64,7 +64,10 @@
       <body>
          <head>24 Januar</head>
          <div hand="#hand__kalbeck">
-            <p><seg rendition="#left">Sonntag.</seg><lb/><rs type="person" ref="#pmb12729"
+            <dateline>
+               <date type="weekday" rendition="#left">Sonntag</date>
+            </dateline>
+            <p><rs type="person" ref="#pmb12729"
                   >Schubert</rs>’s <rs type="work" ref="#pmb77659">C-Dur-Symphonie</rs> im <rs
                   type="event" ref="#pmb623584">Philh. Concert</rs>. Selige<lb/> Erschütterung, die
                bis zu völliger Entrücktheit geht, im Trio des<lb/> Scherzos. Mit Frau <rs

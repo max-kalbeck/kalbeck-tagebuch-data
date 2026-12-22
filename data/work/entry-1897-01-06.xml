@@ -64,7 +64,10 @@
       <body>
          <head>6 Januar</head>
          <div hand="#hand__kalbeck">
-            <p><seg rendition="#left">Mittwoch.</seg><lb/>Französisch ausgesprochene <add
+            <dateline>
+               <date type="weekday" rendition="#left">Mittwoch</date>
+            </dateline>
+            <p>Französisch ausgesprochene <add
                   place="above">Weisheit</add> von <rs type="person" ref="#pmb11578">Hanslick</rs>,
                   <rs type="person" ref="#pmb100107">Molden</rs> u. mir an<lb/> Frau <rs
                   type="person" ref="#pmb364356">Blanche de Pott</rs> nach <rs type="place"

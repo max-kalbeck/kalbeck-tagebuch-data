@@ -59,9 +59,11 @@
       <body>
          <head>7 April</head>
             <div hand="#hand__kalbeck">
+            <dateline>
+               <date type="weekday" rendition="#right">(Dinstag)</date>
+               <date type="weekday" rendition="#left">Mittwoch</date>
+            </dateline>
             <p>
-               <seg rendition="#right">(Dinstag)</seg><lb/>
-               <seg rendition="#left">Mittwoch.</seg><lb/>
                [6. April]<lb/>
 Am Dinstag d. 6. Nachmittag um ½ 2 Uhr mit <rs type="person" ref="#pmb6484 #pmb14642">Brüll’s</rs> zum Leichenbegängnis<lb/>
 gefahren. Wir hatten uns zus. einen 4sitzigen Fiaker genommen. Als wir in der<lb/>

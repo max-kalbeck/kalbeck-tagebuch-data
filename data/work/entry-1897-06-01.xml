@@ -59,7 +59,10 @@
       <body>
          <head>1 Juni</head>
             <div hand="#hand__kalbeck">
-            <p><seg rendition="#right">Dinstag.</seg><lb/>Nach der Brunnenpromenade in den Posthof zum Frühstück. Die<lb/>
+            <dateline>
+               <date type="weekday" rendition="#right">Dinstag</date>
+            </dateline>
+            <p>Nach der Brunnenpromenade in den Posthof zum Frühstück. Die<lb/>
 lustigen Morgenstunden von 1889 werden nicht wiederkommen. Wie<lb/>
 langweilig und öde ist das Treiben, wenn man nicht mitten drin<lb/>
 steckt! Der Tisch mit den drei Breslauerinnen: Camilla<lb/>
