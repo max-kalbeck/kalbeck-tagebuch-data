@@ -77,7 +77,10 @@
       <body>
          <head>17 Mai</head>
             <div hand="#hand__kalbeck">
-            <p><seg rendition="#left">Montag.</seg><lb/>Der Secretär des Grafen <rs type="person" ref="#pmb5435">Lanscoronski</rs> kommt im Auftrage seines<lb/>
+            <dateline>
+               <date type="weekday" rendition="#left">Montag</date>
+            </dateline>
+            <p>Der Secretär des Grafen <rs type="person" ref="#pmb5435">Lanscoronski</rs> kommt im Auftrage seines<lb/>
 Herrn zu mir um zu fragen, wann ich für Se. Excellenz zu sprechen<lb/>
 sei. Er erzält mir so viel Schönes von dem Grafen, seinem Palais<lb/>
 u. seinen Kunstsammlungen, daß ich ihm sage, ich wolle lieber den<lb/>

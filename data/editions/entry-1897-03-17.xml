@@ -78,7 +78,10 @@
       <body>
          <head>17 März</head>
             <div hand="#hand__kalbeck">
-            <p><seg rendition="#right">Mittwoch.</seg><lb/>Der Obergärtner Rothschild’s: Maxwald übernimmt auf Anstiften<lb/>
+            <dateline>
+               <date type="weekday" rendition="#right">Mittwoch</date>
+            </dateline>
+            <p>Der Obergärtner Rothschild’s: Maxwald übernimmt auf Anstiften<lb/>
 der Frau <rs type="person" ref="#pmb160741">Kantor</rs> die Einrichtung unseres Gartens. Er hat einen sehr<lb/>
 hübschen u. praktischen Plan gezeichnet u. führt ihn um 500 fl. aus.<lb/>
 Das ist gewiß nicht teuer. Im Concert <rs type="person" ref="#pmb62582">Sembrich</rs> treffen wir mit<lb/>

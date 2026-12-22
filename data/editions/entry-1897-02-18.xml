@@ -81,9 +81,13 @@
       <body>
          <head>18 Februar</head>
          <div hand="#hand__kalbeck">
-            <p><add hand="#hand__kalbeck_bs_lk" place="top-right">+<note type="editorische-anmerkung">Mit derartigen Bleistiftmarkierungen („+“, „x“
+            <add hand="#hand__kalbeck_bs_lk" place="top-right">+<note type="editorische-anmerkung">Mit derartigen Bleistiftmarkierungen („+“, „x“
                      etc.) kennzeichnete Max Kalbeck Tagebucheinträge, die er für seine biografische
-                     Arbeit zu Johannes Brahms als relevant erachtete.</note></add><lb/><seg rendition="#right">Donnerstag.</seg><lb/>[nachträglich ganz oben auf der Seite
+                     Arbeit zu Johannes Brahms als relevant erachtete.</note></add>
+            <dateline>
+               <date type="weekday" rendition="#right">Donnerstag</date>
+            </dateline>
+            <p>[nachträglich ganz oben auf der Seite
                geschrieben]<lb/> Zu <rs type="person" ref="#pmb6539">Busoni</rs>, dem <rs type="person" ref="#pmb11578">Hanslick</rs> vorgeschwatzt hatte, <rs type="person" ref="#pmb10989">Br.</rs> spiele ihm öfters Bach<lb/> vor, sagte dieser: „Ich –
                Hanslick Bach vorspielen? Ist mir in Leben nicht<lb/> eingefallen.“<lb/> Herrlicher
                Frühlingstag. 17° Wärme. Zu <rs type="person" ref="#pmb10989">Brahms</rs>. Frau <rs type="person" ref="#pmb25085">Soldat-<lb break="no"/> Röger</rs> bei ihm. Erzält

@@ -78,7 +78,10 @@
       <body>
          <head>24 August</head>
             <div hand="#hand__kalbeck">
-            <p><seg rendition="#right">Dinstag.</seg><lb/>An <rs type="person" ref="#pmb299510">Fielitz</rs>: …. „Vor Allem setzt mich die formelle Ge-<lb break="no"/>
+            <dateline>
+               <date type="weekday" rendition="#right">Dinstag</date>
+            </dateline>
+            <p>An <rs type="person" ref="#pmb299510">Fielitz</rs>: …. „Vor Allem setzt mich die formelle Ge-<lb break="no"/>
 schicklichkeit in Erstaunen, mit der Sie Ihre Aufgabe meistern.<lb/>
 Ihre Anordnung des Textes entspricht genau dem Bilde, das mir<lb/>
 vorschwebte. Die Musik fließt ohne Unterbrechung fort u. sorgt<lb/>

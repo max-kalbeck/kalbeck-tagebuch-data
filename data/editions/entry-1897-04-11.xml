@@ -77,7 +77,10 @@
       <body>
          <head>11 April</head>
             <div hand="#hand__kalbeck">
-            <p><seg rendition="#left">Sonntag.</seg><lb/>Todtenfeier für <rs type="person" ref="#pmb10989">Brahms</rs> in der „Gesellschaft d. Musikfreunde“.<lb/>
+            <dateline>
+               <date type="weekday" rendition="#left">Sonntag</date>
+            </dateline>
+            <p>Todtenfeier für <rs type="person" ref="#pmb10989">Brahms</rs> in der „Gesellschaft d. Musikfreunde“.<lb/>
 Sein <rs type="work" ref="#pmb78198">Deutsches Requiem</rs>. Im Saale giebt es große Lücken, u. das<lb/>
 Stehparterre, das bei irgend einer <rs type="person" ref="#pmb11024">Bruckner</rs>- oder Straussiade<lb/>
 überfüllt zu sein pflegt, ist beinahe leer. Auch bei dem Begängnisse<lb/>

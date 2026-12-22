@@ -78,7 +78,10 @@
       <body>
          <head>23 Juli</head>
             <div hand="#hand__kalbeck">
-            <p><seg rendition="#right">Freitag.</seg><lb/><rs type="person" ref="#pmb11885">Karpath</rs> schreibt mir über <rs type="person" ref="#pmb257834">Busse</rs> allerlei Unerfreuliches. Er<lb/>
+            <dateline>
+               <date type="weekday" rendition="#right">Freitag</date>
+            </dateline>
+            <p><rs type="person" ref="#pmb11885">Karpath</rs> schreibt mir über <rs type="person" ref="#pmb257834">Busse</rs> allerlei Unerfreuliches. Er<lb/>
 hat ihm das Billet nach Marseille nicht besorgen können, weil es<lb/>
 nicht zu haben ist, u. ihm dafür nur eines nach Genua gekauft, die<lb/>
 30 übrigen Gulden aber auf die Reise mitgegeben. Seiner Ueberzeugung<lb/>

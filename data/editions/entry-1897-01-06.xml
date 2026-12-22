@@ -80,7 +80,10 @@
       <body>
          <head>6 Januar</head>
          <div hand="#hand__kalbeck">
-            <p><seg rendition="#left">Mittwoch.</seg><lb/>Französisch ausgesprochene <add place="above">Weisheit</add> von <rs type="person" ref="#pmb11578">Hanslick</rs>,
+            <dateline>
+               <date type="weekday" rendition="#left">Mittwoch</date>
+            </dateline>
+            <p>Französisch ausgesprochene <add place="above">Weisheit</add> von <rs type="person" ref="#pmb11578">Hanslick</rs>,
                   <rs type="person" ref="#pmb100107">Molden</rs> u. mir an<lb/> Frau <rs type="person" ref="#pmb364356">Blanche de Pott</rs> nach <rs type="place" ref="#pmb445">Rom</rs> expedirt. (kommt voraussichtlich<lb/> zu spät) Ich schrieb:
                   <foreign xml:lang="fr">Travailler c’est vivre! Mais travailler<lb/> pour vivre –
                   quelle détestable invention!</foreign><note type="translation" resp="#hrost" xml:lang="de">Arbeiten heißt leben! Aber arbeiten, um zu leben – welch

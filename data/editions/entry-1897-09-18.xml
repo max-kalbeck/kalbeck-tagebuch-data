@@ -77,7 +77,10 @@
       <body>
          <head>18 September</head>
             <div hand="#hand__kalbeck">
-            <p><seg rendition="#left">Samstag.</seg><lb/>Wolffenstein, <rs type="person" ref="#pmb337384">Doller</rs>’s Schwager, fragt telegraphisch aus<lb/>
+            <dateline>
+               <date type="weekday" rendition="#left">Samstag</date>
+            </dateline>
+            <p>Wolffenstein, <rs type="person" ref="#pmb337384">Doller</rs>’s Schwager, fragt telegraphisch aus<lb/>
 München an, was mit der armen Emma geschehen sei. Da<lb/>
 <rs type="person" ref="#pmb337384">Leo</rs>, anstatt hierher, nach <rs type="place" ref="#pmb168">Berlin</rs> zur Beerdigung gefahren ist,<lb/>
 gebe ich die traurige Auskunft. Nun fragt es sich, ob W.’s nach<lb/>

@@ -81,9 +81,13 @@
       <body>
          <head>21 März</head>
          <div hand="#hand__kalbeck">
-            <p><add hand="#hand__kalbeck_bs_lk" place="top-right">+<note type="editorische-anmerkung">Mit derartigen Bleistiftmarkierungen („+“, „x“
+            <add hand="#hand__kalbeck_bs_lk" place="top-right">+<note type="editorische-anmerkung">Mit derartigen Bleistiftmarkierungen („+“, „x“
                      etc.) kennzeichnete Max Kalbeck Tagebucheinträge, die er für seine biografische
-                     Arbeit zu Johannes Brahms als relevant erachtete.</note></add><lb/><seg rendition="#right">Sonntag.</seg><lb/>Letztes Philharm. Concert.<note>Kalbeck
+                     Arbeit zu Johannes Brahms als relevant erachtete.</note></add>
+            <dateline>
+               <date type="weekday" rendition="#right">Sonntag</date>
+            </dateline>
+            <p>Letztes Philharm. Concert.<note>Kalbeck
                   verfasste zu dieser Konzert ein Feuilleton im <ref target="https://anno.onb.ac.at/cgi-content/anno?aid=nwg&amp;datum=18970324&amp;seite=1&amp;zoom=33&amp;query=%22barathulira%2Bund%2BStrnthiorameinri.%22&amp;ref=anno-search">„Neuen Wiener Tagblatt“ vom 24. März 1897</ref>.</note> <rs type="person" ref="#pmb12870">R. Strauss</rs>’ symph.
                Dichtung: „<rs type="work" ref="#pmb202088">Also sprach Zara-<lb break="no"/> thustra</rs>“, ein opus delirissimum.
                Inmitten des riesigsten Orchester-<lb break="no"/> lärmens überfällt mich ein

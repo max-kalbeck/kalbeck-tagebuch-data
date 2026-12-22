@@ -78,7 +78,10 @@
       <body>
          <head>21 Juli</head>
             <div hand="#hand__kalbeck">
-            <p><seg rendition="#right">Mittwoch.</seg><lb/><rs type="person" ref="#pmb2202">Singer</rs> segelt in aller Morgenstille ab. Ich hätte ihn gern nach<lb/>
+            <dateline>
+               <date type="weekday" rendition="#right">Mittwoch</date>
+            </dateline>
+            <p><rs type="person" ref="#pmb2202">Singer</rs> segelt in aller Morgenstille ab. Ich hätte ihn gern nach<lb/>
 Spital begleitet, er aber drängte mich mit Gewalt zurück. Mit<lb/>
 einer Depesche von <rs type="person" ref="#pmb11885">Karpath</rs> läuft ein Kartenbrief von <rs type="person" ref="#pmb257834">Busse</rs><lb/>
 ein. Auf dem Bureau wollten sie schon eine Strafanzeige gegen ihn<lb/>

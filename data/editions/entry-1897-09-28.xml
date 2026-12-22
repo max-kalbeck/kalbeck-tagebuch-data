@@ -77,9 +77,11 @@
       <body>
          <head>28 September</head>
             <div hand="#hand__kalbeck">
+            <dateline>
+               <date type="weekday" rendition="#left">(Montag)</date>
+               <date type="weekday" rendition="#left">Dinstag</date>
+            </dateline>
             <p>
-               <seg rendition="#left">(Montag)</seg><lb/>
-               <seg rendition="#left">Dinstag.</seg><lb/>
                [2. Forsetzung vom 26. September]<lb/>
 <rs type="person" ref="#pmb11691">Heyse</rs> befolgt meinen Rat, mit dem Abdruck der „Mylitta“<lb/>
 in „Cosmopolis“ bis nach der Entscheidung <rs type="person" ref="#pmb11036">Burckhard</rs>’s zu warten.<lb/>

@@ -77,7 +77,10 @@
       <body>
          <head>13 Mai</head>
             <div hand="#hand__kalbeck">
-            <p><seg rendition="#left">Donnerstag.</seg><lb/>Wieder einmal Geld auf der Bank erhoben, in Hinblick auf die<lb/>
+            <dateline>
+               <date type="weekday" rendition="#left">Donnerstag</date>
+            </dateline>
+            <p>Wieder einmal Geld auf der Bank erhoben, in Hinblick auf die<lb/>
 bevorstehenden Reisen. Ich fühle mich wieder wohler und frei von<lb/>
 unliebsamen Anwandlungen. <rs type="person" ref="#pmb11036">Burckhard</rs>, <rs type="person" ref="#pmb2202">Singer</rs> u. <rs type="person" ref="#pmb337384">Doller</rs> bei<lb/>
 uns zu Tische. Ich interpellire <rs type="person" ref="#pmb11036">B.</rs> wegen seiner Absichten, die Direction<lb/>

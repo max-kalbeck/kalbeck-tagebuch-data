@@ -77,9 +77,11 @@
       <body>
          <head>24 September</head>
             <div hand="#hand__kalbeck">
+            <dateline>
+               <date type="weekday" rendition="#left">(Donnerstag)</date>
+               <date type="weekday" rendition="#left">Freitag</date>
+            </dateline>
             <p>
-               <seg rendition="#left">(Donnerstag)</seg><lb/>
-               <seg rendition="#left">Freitag.</seg><lb/>
                [Forsetzung vom 23. September]<lb/>
 Nach Tische treten Wolffenstein’s en famille zum Kaffee an. Es ist<lb/>
 nichts Rechtes mit ihnen in Gang zu bringen. Gute, aber langweilige<lb/>

@@ -78,9 +78,11 @@
       <body>
          <head>13 September</head>
             <div hand="#hand__kalbeck">
+            <dateline>
+               <date type="weekday" rendition="#right">(Sonntag)</date>
+               <date type="weekday" rendition="#right">Montag</date>
+            </dateline>
             <p>
-               <seg rendition="#right">(Sonntag)</seg><lb/>
-               <seg rendition="#right">Montag</seg><lb/>
                [2. Forsetzung vom 11. September]<lb/>
 daß dieser „Stern“ ein Unstern und gar kein dramat. Stoff, wenn über-<lb break="no"/>
 haupt einer, ist. Ich bringe meine kritischen Einwände [eingefügt: schriftlich] auf eine [Ausstreichung]<lb/>
