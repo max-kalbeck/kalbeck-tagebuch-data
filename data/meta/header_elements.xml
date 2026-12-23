@@ -42,6 +42,8 @@
         <rendition xml:id="center" scheme="css">text-align:center</rendition>
         <rendition xml:id="right" scheme="css">text-align: right;</rendition>
         <rendition xml:id="vertical" scheme="css">writing-mode: vertical-rl;</rendition>
+        <rendition xml:id="vertical-td" scheme="css">writing-mode: vertical-rl;</rendition>
+        <rendition xml:id="vertical-bu" scheme="css">writing-mode: sideways-rl;</rendition>
         <rendition xml:id="right-margin" scheme="css">absolute; right: 0;</rendition>
         <rendition xml:id="left-margin" scheme="css">absolute; left: 0;</rendition>
         <rendition xml:id="top-margin" scheme="css">absolute; top: 0;</rendition>
