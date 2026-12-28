@@ -72,6 +72,17 @@
          <change who="#hrost" when="2026-12-28">Dokument angelegt</change>
       </revisionDesc>
    </teiHeader>
+   <facsimile>
+      <graphic url="kalbeck_1__0001" xml:id="facs-01"/>
+      <graphic url="kalbeck_1__0002_a" xml:id="facs-02"/>
+      <graphic url="kalbeck_1__0002_b" xml:id="facs-03"/>
+      <graphic url="kalbeck_1__0003_a" xml:id="facs-04"/>
+      <graphic url="kalbeck_1__0003_b" xml:id="facs-05"/>
+      <graphic url="kalbeck_1__0004_a" xml:id="facs-06"/>
+      <graphic url="kalbeck_1__0004_b" xml:id="facs-07"/>
+      <graphic url="kalbeck_1__0005_a" xml:id="facs-08"/>
+      <graphic url="kalbeck_1__0005_b" xml:id="facs-09"/>
+   </facsimile>
    <text>
       <body>
          <head>1 Januar</head>
