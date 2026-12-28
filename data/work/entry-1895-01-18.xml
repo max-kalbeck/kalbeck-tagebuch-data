@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title level="s">Digitale Edition des Tagebuchs von Max Kalbeck (1895/1897)</title>
+            <title type="iso-date" when-iso="1895-01-18" n="01"/>
+            <title level="a">Freitag, 18. Jänner 1895</title>
+            <author ref="#pmb11857">Kalbeck, Max</author>
+            <editor ref="https://orcid.org/0009-0002-3219-2839" xml:id="hrost">Rost, Henrike</editor>
+            <funder ref="https://d-nb.info/gnd/2054142-9">
+               <name>Fonds zur Förderung der Wissenschaftlichen Forschung (FWF)</name>
+            </funder>
+         </titleStmt>
+         <publicationStmt>
+            <publisher ref="https://d-nb.info/gnd/5299670-0">Universität für Musik und Darstellende Kunst Wien</publisher>
+            <pubPlace>Wien</pubPlace>
+            <date when="2026">2026</date>
+            <availability>
+               <licence target="https://creativecommons.org/licenses/by/4.0/deed.de">CC-BY</licence>
+            </availability>
+         </publicationStmt>
+         <sourceDesc>
+            <listWit>
+               <witness n="1">
+                  <msDesc>
+                     <msIdentifier>
+                        <country ref="https://sws.geonames.org/2782113">Österreich</country>
+                        <settlement ref="https://sws.geonames.org/2761369">Wien</settlement>
+                        <repository>Privatbesitz</repository>
+                     </msIdentifier>
+                     <physDesc>
+                        <objectDesc>
+                           <ab>Beschreibung der Quelle</ab>
+                        </objectDesc>
+                        <handDesc>
+                           <handNote xml:id="hand__kalbeck" medium="schwarze Tinte" style="lateinische-kurrent">Kalbecks Handschrift</handNote>
+                        </handDesc>
+                     </physDesc>
+                  </msDesc>
+               </witness>
+            </listWit>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <handNotes>
+            <handNote xml:id="hand__kalbeck_bs_lk" medium="Bleistift" style="lateinische-kurrent">
+               Kalbecks Handschrift, Bleistift, lateinische Kurrentschrift</handNote>
+         </handNotes>
+      </profileDesc>
+      <revisionDesc status="wip">
+         <change who="#hrost" when="2026-12-28">Dokument angelegt</change>
+      </revisionDesc>
+   </teiHeader>
+   <text>
+      <body>
+         <div hand="#hand__kalbeck">
+            <head>18. Januar (+)</head>
+            <p>+ 5°. Das Musikfeuilleton noch einmal verschoben. + Auf d. Bureau<lb/>
+bei Pötzl u. Singer mit einem Bfe. von Gottschall, der mich um d.<lb/>
+Vermittelung eines Romans angegangen. Die neuen Bureaux:<lb/>
+„das Oberhaus mit d. Diplomatenstiege“ . Große Freude über die<lb/>
+Sensationsnachricht vom Sturze d. Präsidenten Perier. Das N. W.<lb/>
+am 16. früh<lb/>
+Tagbl war das einzige europäische Blatt, welches die Depesche hatte.<lb/>
+Wut d. N. fr. Presse. Singer hat sich als Chef und Leitartikler<lb/>
+ausgezeichnet. Unsere Glückwunschdepesche vom Mittwoch Abend:<lb/>
+„Vivent la republique, le président et le chef jusqu’à 100<lb/>
+ans! Le Mercredi-Club: Koscher.“ u. ihre unbeschreibl. Wirkung.<lb/>
+Singer erwartete gerade wichtige franz. Depeschen u. erhielt dafür<lb/>
+die unsrige. – In der N. fr. Presse Nachricht aus Hamburg,<lb/>
+daß „Jabuka“ als Oper mit der von mir dramatisirten Balleteinlage<lb/>
+aus „Pazman“ großen Erfolg gehabt hat. Mit Singer im Sturm<lb/>
+bis z. Schottenring. Zu Hause ein Riesentelegramm von Janner<lb/>
+a. Hamburg; Großer enthusiastischer Erfolg. Zum Schluß 20 Hervorrufe.<lb/>
+eigentlich<lb/>
+Janner’s Ansprache mit der Pointe: „Strauß hätte sein Werk,<lb/>
+z. 1. Male erst hier gehört!“ Nachmittag Rosel bei uns.<lb/>
+Abds. bei Ig. Brüll in Gesellschaft mit Goldmark, Gericke u. Frau<lb/>
+Gustav Walter, Dr. Chmelarz, Dr. Eiselsberg u. Frauen, Tarok mit<lb/>
+Goldmark, Walter u. Frau Gericke. – Mit Frau Wallach zu Tische.<lb/>
+Einen langen Brief an Frau v. Bülow geschickt, der mir herzlich sauer<lb/>
+wurde. Darin ihr reinen Wein über Brahms u. die Denkmalange-<lb break="no"/>
+legenheit eingeschänkt. An Mama einen Dank- u. Trostbrief<lb/>
+über Vater’s Uhr. – Ein Hr. Grünberg erklärt mir auf der<lb/>
+Tramway seine u. seiner Frau Liebe; sie halten mich für den<lb/>
+„größten Dichter d. Zeit“! Köstlich.</p>
+         </div>
+      </body>
+   </text>
+</TEI>

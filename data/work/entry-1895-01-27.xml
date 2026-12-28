@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title level="s">Digitale Edition des Tagebuchs von Max Kalbeck (1895/1897)</title>
+            <title type="iso-date" when-iso="1895-01-27" n="01"/>
+            <title level="a">Sonntag, 27. Jänner 1895</title>
+            <author ref="#pmb11857">Kalbeck, Max</author>
+            <editor ref="https://orcid.org/0009-0002-3219-2839" xml:id="hrost">Rost, Henrike</editor>
+            <funder ref="https://d-nb.info/gnd/2054142-9">
+               <name>Fonds zur Förderung der Wissenschaftlichen Forschung (FWF)</name>
+            </funder>
+         </titleStmt>
+         <publicationStmt>
+            <publisher ref="https://d-nb.info/gnd/5299670-0">Universität für Musik und Darstellende Kunst Wien</publisher>
+            <pubPlace>Wien</pubPlace>
+            <date when="2026">2026</date>
+            <availability>
+               <licence target="https://creativecommons.org/licenses/by/4.0/deed.de">CC-BY</licence>
+            </availability>
+         </publicationStmt>
+         <sourceDesc>
+            <listWit>
+               <witness n="1">
+                  <msDesc>
+                     <msIdentifier>
+                        <country ref="https://sws.geonames.org/2782113">Österreich</country>
+                        <settlement ref="https://sws.geonames.org/2761369">Wien</settlement>
+                        <repository>Privatbesitz</repository>
+                     </msIdentifier>
+                     <physDesc>
+                        <objectDesc>
+                           <ab>Beschreibung der Quelle</ab>
+                        </objectDesc>
+                        <handDesc>
+                           <handNote xml:id="hand__kalbeck" medium="schwarze Tinte" style="lateinische-kurrent">Kalbecks Handschrift</handNote>
+                        </handDesc>
+                     </physDesc>
+                  </msDesc>
+               </witness>
+            </listWit>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <handNotes>
+            <handNote xml:id="hand__kalbeck_bs_lk" medium="Bleistift" style="lateinische-kurrent">
+               Kalbecks Handschrift, Bleistift, lateinische Kurrentschrift</handNote>
+         </handNotes>
+      </profileDesc>
+      <revisionDesc status="wip">
+         <change who="#hrost" when="2026-12-28">Dokument angelegt</change>
+      </revisionDesc>
+   </teiHeader>
+   <text>
+      <body>
+         <div hand="#hand__kalbeck">
+            <head>27. Januar</head>
+            <p>– 1°. Schöner Tag. Der Hofbuchbinder Pannagl bei mir: halb Künstler,<lb/>
+halb Handwerker. Höre Neues über Büchereinbände. Die feinen Unter-<lb break="no"/>
+schiede. Sein Stolz auf die Handarbeit z. Unterschied d. Stampiglien-<lb break="no"/>
+druckes. Antiquarische Kenntnisse. Uebernimmt es Zeit-Bände her-<lb break="no"/>
+zustellen. Hat einen guten Blick für solide Arbeit u. Original-<lb break="no"/>
+bände. Mich fast 2 Stunden mit ihm unterhalten. Dann mit Julie<lb/>
+u. Paul nach Döbling hinaus. In der Gatterburggasse, (früher<lb/>
+Theresing) ein Haus besehen, das uns conveniren würde. Soll 34000<lb/>
+fl. kosten. Bei Molden’s mit Edlinger gespeist. Soldatenspiel<lb/>
+der Jungen im Hofe. Kann Paul, dessen Schönheit jedem auffällt,<lb/>
+niemals ohne Wehmut betrachten, obwol er oft ein rechter Schlingel<lb/>
+ist. Seine Komödie von gestern, um über ein Schulexercitium weg-<lb break="no"/>
+zukommen. Seine aufrichtige Trauer, weil ich erzürnt war. Es ist schreck-<lb break="no"/>
+lich, was für Dämonen in so einer jungen Menschenseele hausen.<lb/>
+Daß so ein Götterjunge ein schlechter Kerl oder ein Biedermann<lb/>
+werden soll! Viel pro domo et contra domum überlegt u.<lb/>
+hin u. her gesprochen. Bei der Rückkehr v. Döbling werden wir von<lb/>
+Schneegans daheim erwartet. Die Mädel bei Muxl, die noch immer<lb/>
+zu Bett liegt. Schn. bringt mir Ibsens „Klein Eyolf“ wieder u.<lb/>
+schimpft über d. Unnatur des Stückes. Theilweise seiner Ansicht,<lb/>
+trotzdem ich das Stück höher halte. Beschluß, das Haus zu kaufen,<lb/>
+wenn es d. Besitzer um 32000 fl. abläßt. Erfreuen uns des seit<lb/>
+gestern in unserem Zimmern eingerichteten Auer’schen Lichtes.</p>
+         </div>
+      </body>
+   </text>
+</TEI>

@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title level="s">Digitale Edition des Tagebuchs von Max Kalbeck (1895/1897)</title>
+            <title type="iso-date" when-iso="1895-01-05" n="01"/>
+            <title level="a">Samstag, 5. Jänner 1895</title>
+            <author ref="#pmb11857">Kalbeck, Max</author>
+            <editor ref="https://orcid.org/0009-0002-3219-2839" xml:id="hrost">Rost, Henrike</editor>
+            <funder ref="https://d-nb.info/gnd/2054142-9">
+               <name>Fonds zur Förderung der Wissenschaftlichen Forschung (FWF)</name>
+            </funder>
+         </titleStmt>
+         <publicationStmt>
+            <publisher ref="https://d-nb.info/gnd/5299670-0">Universität für Musik und Darstellende Kunst Wien</publisher>
+            <pubPlace>Wien</pubPlace>
+            <date when="2026">2026</date>
+            <availability>
+               <licence target="https://creativecommons.org/licenses/by/4.0/deed.de">CC-BY</licence>
+            </availability>
+         </publicationStmt>
+         <sourceDesc>
+            <listWit>
+               <witness n="1">
+                  <msDesc>
+                     <msIdentifier>
+                        <country ref="https://sws.geonames.org/2782113">Österreich</country>
+                        <settlement ref="https://sws.geonames.org/2761369">Wien</settlement>
+                        <repository>Privatbesitz</repository>
+                     </msIdentifier>
+                     <physDesc>
+                        <objectDesc>
+                           <ab>Beschreibung der Quelle</ab>
+                        </objectDesc>
+                        <handDesc>
+                           <handNote xml:id="hand__kalbeck" medium="schwarze Tinte" style="lateinische-kurrent">Kalbecks Handschrift</handNote>
+                        </handDesc>
+                     </physDesc>
+                  </msDesc>
+               </witness>
+            </listWit>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <handNotes>
+            <handNote xml:id="hand__kalbeck_bs_lk" medium="Bleistift" style="lateinische-kurrent">
+               Kalbecks Handschrift, Bleistift, lateinische Kurrentschrift</handNote>
+         </handNotes>
+      </profileDesc>
+      <revisionDesc status="wip">
+         <change who="#hrost" when="2026-12-28">Dokument angelegt</change>
+      </revisionDesc>
+   </teiHeader>
+   <text>
+      <body>
+         <div hand="#hand__kalbeck">
+            <head>5. Januar +</head>
+            <p>– 2°. Schneewetter. Früh bei Brahms, fast zwei Stunden. Wir<lb/>
+schwelgten wieder in Klinger u. Böcklin. Seine Mappen die Freude<lb/>
+einsamer Winterabende. Bertuch’s Don Quixote-Uebersetzung mit<lb/>
+d. Kupfern v. Chodowiecki – ein Weihnachtsgeschenk von Miller’s –<lb/>
+machte ihm lebhaftes Vergnügen. Erstaunlich, was Alles u. wie er es<lb/>
+sieht. Meine Bemerkung, daß das Genie die ausschweifendste Phanta-<lb break="no"/>
+stik wie etwas ganz Natürliches, Selbstverständliches erscheinen lasse,<lb/>
+gefiel ihm. Der tolle Wirbel aller möglichen Zeit- u. Bildungs-<lb break="no"/>
+stürmt<lb/>
+elemente, der bei Klinger durcheinander sieht ganz harmonisch<lb/>
+aus. Verwandtschaft beider Maler mit d. Musiker. Brahms: Und<lb/>
+auch nur das Genie kann Prosa u. Poesie so unvermittelt<lb/>
+einander gegenüberstellen. (Böcklin’s 2 Satyre, die eine schlafende Nym-<lb break="no"/>
+phe belauschen) Dürer’s Wohnhaus – als Cigarrenbehälter u. Feuerzeug<lb/>
+zu gebrauchen – wird erst von mir in seiner Practikabilität entdeckt.<lb/>
+Dorf<lb/>
+Br. war erstaunt wie ein Kind als ich das Haus abnahm. „Sieh mal<lb/>
+„Die Bilderbücher a. s. Kinderzeit: Robinson u. Paul u. Virginia<lb/>
+an, das ist nett!“ Am Montag spielt er mit Mühlfeld die neuen<lb/>
+Clarinettsonaten im Tonkünstlerverein. Sein schadenfrohes Bedauern, mit d.<lb/>
+Concerte d. Lillian Henschel zu concurriren. Aber um 8 muß angefangen<lb/>
+werden; das bin ich dem Clarinettisten schuldig, der die Nacht durch gereist ist.<lb/>
+Sein F.-Moll-Capriccio gebraucht er als vorbereitende Fingerübung.<lb/>
+Die aufgesprungenen Hände. – Leider kam Dr. Schiff, der sich nach den<lb/>
+Compositionen eines Copenhagener Freundes erkundigte. „Sagen Sie ihm<lb/>
+nur, es wäre Alles wunderschön.“ (Sch. verstand nicht, u. ich sagte, d. h.<lb/>
+das Zeug ist keiner Rede weiter wert! „Habe ich das gesagt? O Gott, o Gott!<lb/>
+So schlecht sind die Menschen.“) Dankvisite bei Vesque’s. Bf. v. Frau v.<lb/>
+Holstein, der eigentl. Autograph.spenderin, u. deren Schwester.<lb/>
+Bf. an Door. Gegen Abend Dankvisite bei Kantor’s. D. übermütige</p>
+         </div>
+      </body>
+   </text>
+</TEI>

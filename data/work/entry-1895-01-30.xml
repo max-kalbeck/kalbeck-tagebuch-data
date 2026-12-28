@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title level="s">Digitale Edition des Tagebuchs von Max Kalbeck (1895/1897)</title>
+            <title type="iso-date" when-iso="1895-01-30" n="01"/>
+            <title level="a">Mittwoch, 30. Jänner 1895</title>
+            <author ref="#pmb11857">Kalbeck, Max</author>
+            <editor ref="https://orcid.org/0009-0002-3219-2839" xml:id="hrost">Rost, Henrike</editor>
+            <funder ref="https://d-nb.info/gnd/2054142-9">
+               <name>Fonds zur Förderung der Wissenschaftlichen Forschung (FWF)</name>
+            </funder>
+         </titleStmt>
+         <publicationStmt>
+            <publisher ref="https://d-nb.info/gnd/5299670-0">Universität für Musik und Darstellende Kunst Wien</publisher>
+            <pubPlace>Wien</pubPlace>
+            <date when="2026">2026</date>
+            <availability>
+               <licence target="https://creativecommons.org/licenses/by/4.0/deed.de">CC-BY</licence>
+            </availability>
+         </publicationStmt>
+         <sourceDesc>
+            <listWit>
+               <witness n="1">
+                  <msDesc>
+                     <msIdentifier>
+                        <country ref="https://sws.geonames.org/2782113">Österreich</country>
+                        <settlement ref="https://sws.geonames.org/2761369">Wien</settlement>
+                        <repository>Privatbesitz</repository>
+                     </msIdentifier>
+                     <physDesc>
+                        <objectDesc>
+                           <ab>Beschreibung der Quelle</ab>
+                        </objectDesc>
+                        <handDesc>
+                           <handNote xml:id="hand__kalbeck" medium="schwarze Tinte" style="lateinische-kurrent">Kalbecks Handschrift</handNote>
+                        </handDesc>
+                     </physDesc>
+                  </msDesc>
+               </witness>
+            </listWit>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <handNotes>
+            <handNote xml:id="hand__kalbeck_bs_lk" medium="Bleistift" style="lateinische-kurrent">
+               Kalbecks Handschrift, Bleistift, lateinische Kurrentschrift</handNote>
+         </handNotes>
+      </profileDesc>
+      <revisionDesc status="wip">
+         <change who="#hrost" when="2026-12-28">Dokument angelegt</change>
+      </revisionDesc>
+   </teiHeader>
+   <text>
+      <body>
+         <div hand="#hand__kalbeck">
+            <head>30. Januar (+)</head>
+            <p>– 3°. Schneetreiben. Feuilleton’s abgeschickt an Heyse, Frieda<lb/>
+Port u. Cläre. An Fior d’Alpe gearbeitet. Einladung von<lb/>
+Hrn. Czepanski, Syndikus d. auswärtigen Presse, am Samstag<lb/>
+d. Geiger Habermann bei ihm zu hören. Abgesagt. Dgl.<lb/>
+Einladung, mit einer, von Juch gezeichneten Scherzkarte, zu<lb/>
+der Freitaggesellschaft, in welcher ehemals Anzengruber prä-<lb break="no"/>
+sidirte. Nachmittag Emma Götzl bei uns; mit ihr musicirt.<lb/>
+Sie hat die Sängerin Osten in ihre Schule genommen, die gestern<lb/>
+bei mir war, um mir eine Probe ihrer Stimme zu geben.<lb/>
+Sehr schöne Stimme; unansehnliche Person. Armes Frauen-<lb break="no"/>
+zimmer. Will mich in der Oper für sie verwenden. Concert<lb/>
+Consolo. Nach zwei Piècen weg zu Kantor’s. Dort<lb/>
+außer den Stammgästen Frl. Anny Hiller, Singer u. Tilgner,<lb/>
+Singer erzält sehr interessant über seine französischen<lb/>
+Irrfahrten, die er nach dem Tode von Mathilde Heine,<lb/>
+der Heine’schen Memoiren wegen, durch Paris, Rouen und<lb/>
+die Cevennen unternommen. Freyrinet’s Empfehung u. M. Julia.<lb/>
+Wie Engel das Mscr. gekauft. Die „Mouche“ u. ihre Flucherei.<lb/>
+Gemeinschaftliche Erinnerungen an die alte Gause-Gesellschaft:<lb/>
+Brahms, Speidel, Spitzer, Nottebohm, Eder, Turneretscher,<lb/>
+Rob. Byr, Alfr. Meiszner, Jos. Bayer, Wittmann, Ziegler.<lb/>
+Thausing, Schelle, Kalbeck 1877. 1890. Mosé’s Leid.<lb/>
+Späße mit d. jungen Damen.</p>
+         </div>
+      </body>
+   </text>
+</TEI>

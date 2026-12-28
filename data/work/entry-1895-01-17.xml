@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title level="s">Digitale Edition des Tagebuchs von Max Kalbeck (1895/1897)</title>
+            <title type="iso-date" when-iso="1895-01-17" n="01"/>
+            <title level="a">Donnerstag, 17. Jänner 1895</title>
+            <author ref="#pmb11857">Kalbeck, Max</author>
+            <editor ref="https://orcid.org/0009-0002-3219-2839" xml:id="hrost">Rost, Henrike</editor>
+            <funder ref="https://d-nb.info/gnd/2054142-9">
+               <name>Fonds zur Förderung der Wissenschaftlichen Forschung (FWF)</name>
+            </funder>
+         </titleStmt>
+         <publicationStmt>
+            <publisher ref="https://d-nb.info/gnd/5299670-0">Universität für Musik und Darstellende Kunst Wien</publisher>
+            <pubPlace>Wien</pubPlace>
+            <date when="2026">2026</date>
+            <availability>
+               <licence target="https://creativecommons.org/licenses/by/4.0/deed.de">CC-BY</licence>
+            </availability>
+         </publicationStmt>
+         <sourceDesc>
+            <listWit>
+               <witness n="1">
+                  <msDesc>
+                     <msIdentifier>
+                        <country ref="https://sws.geonames.org/2782113">Österreich</country>
+                        <settlement ref="https://sws.geonames.org/2761369">Wien</settlement>
+                        <repository>Privatbesitz</repository>
+                     </msIdentifier>
+                     <physDesc>
+                        <objectDesc>
+                           <ab>Beschreibung der Quelle</ab>
+                        </objectDesc>
+                        <handDesc>
+                           <handNote xml:id="hand__kalbeck" medium="schwarze Tinte" style="lateinische-kurrent">Kalbecks Handschrift</handNote>
+                        </handDesc>
+                     </physDesc>
+                  </msDesc>
+               </witness>
+            </listWit>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <handNotes>
+            <handNote xml:id="hand__kalbeck_bs_lk" medium="Bleistift" style="lateinische-kurrent">
+               Kalbecks Handschrift, Bleistift, lateinische Kurrentschrift</handNote>
+         </handNotes>
+      </profileDesc>
+      <revisionDesc status="wip">
+         <change who="#hrost" when="2026-12-28">Dokument angelegt</change>
+      </revisionDesc>
+   </teiHeader>
+   <text>
+      <body>
+         <div hand="#hand__kalbeck">
+            <head>17. Januar</head>
+            <p>Wiener<lb/>
+Klage, daß Haydn u. Mozart in d. Quartettabenden so vernachlässigt<lb/>
+werden. Unmöglichkeit, drei Riesenwerke zu recipiren. Barth interpellirt Br.<lb/>
+über die Wiederholung d. ersten Teile in Sonatensätzen. Er spricht sich dafür aus.<lb/>
+„Meine Sätze wünsche ich wiederholt; man soll sich überh. nach d. Vorschriften d. Com-<lb break="no"/>
+ponisten richten. Sehen Sie: Schubert. Seine „Längen“ sind meistens am Anfang,<lb/>
+auf d. ersten Seite, nicht zuletzt. An seinen Sonaten kann man sich gar nicht satt<lb/>
+spielen. Freilich muß man sie nehmen, wie ich sie genommen habe: in der Dunkel-<lb break="no"/>
+stunde, im Zwielicht od. Mondschein mit ein paar Freunden als Zuhörern, die,<lb/>
+dann meinetwegen darüber einschlafen.“ Er lacht darüber, daß man Brahms-<lb break="no"/>
+Abende veranstaltet, u. sucht sie nach Möglichkeit zu verhindern. „Jetzt bin ich<lb/>
+in d. Mode; sie würden das scheußlichste Zeug spielen, wenn ich es ihnen gäbe.“<lb/>
+d’Albert’s Berliner u. Leipziger Programme. Br. zeigt uns die ersten Lieder-<lb break="no"/>
+bände der Schubert-Ausgabe: „Drei Bände, u. wir sind noch immer nicht bei op. 1!“<lb/>
+Was er im J. 1815 alles geschrieben hat, es ist rein zum verrückt werden!“<lb/>
+Die Hotsreichsnächte Speidel’s. „Auf diesen Unsinn hätte ich womöglich reagiren<lb/>
+sollen.“ Gehen zus. fort, treffen den Meiningen’schen Generalmusikdirector<lb/>
+– Brahms nennt ihr immer Balletdirector Steinbach. In Rußland werden<lb/>
+die Musiker zu Generälen ernannt u. kriegen weiße Mützen: Rubinstein’s.<lb/>
+..... Excellenzen. Unterwegs erzält Br. von Ad. Menzel, der trotz seiner<lb/>
+79 Jahre der hartnäckigste Wirtshausgast ist. Steinbach schwärmt von<lb/>
+seiner Stellung, reist am Abend ab. – Auf d. Wege zu Br. hatte mich<lb/>
+Prinz Reuß begleitet, den ich seit d. Tode seines Vaters nicht gesehen; will<lb/>
+mich nächstens besuchen. Helene Vesque schickt mir einen sehr interessanten<lb/>
+Bf. ihres Vaters. Abds. bei Kantor. Loewe beichtet, daß er Speidel über<lb/>
+meine Mistimmung gegen ihn unterrichtet. Er führt meinem Nathan-Aufsatz<lb/>
+mit sich u. liest ihn unbarmherzig vor.<lb/>
++5° Bettelheim besieht meine Sammlungen. Wir trinken bis 3 Uhr<lb/>
+n. M. alten Rheinwein. Concert Sauer. Mit Door’s für Sonntag verabredet.</p>
+         </div>
+      </body>
+   </text>
+</TEI>

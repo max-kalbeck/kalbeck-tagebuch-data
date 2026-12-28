@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title level="s">Digitale Edition des Tagebuchs von Max Kalbeck (1895/1897)</title>
+            <title type="iso-date" when-iso="1895-01-28" n="01"/>
+            <title level="a">Montag, 28. Jänner 1895</title>
+            <author ref="#pmb11857">Kalbeck, Max</author>
+            <editor ref="https://orcid.org/0009-0002-3219-2839" xml:id="hrost">Rost, Henrike</editor>
+            <funder ref="https://d-nb.info/gnd/2054142-9">
+               <name>Fonds zur Förderung der Wissenschaftlichen Forschung (FWF)</name>
+            </funder>
+         </titleStmt>
+         <publicationStmt>
+            <publisher ref="https://d-nb.info/gnd/5299670-0">Universität für Musik und Darstellende Kunst Wien</publisher>
+            <pubPlace>Wien</pubPlace>
+            <date when="2026">2026</date>
+            <availability>
+               <licence target="https://creativecommons.org/licenses/by/4.0/deed.de">CC-BY</licence>
+            </availability>
+         </publicationStmt>
+         <sourceDesc>
+            <listWit>
+               <witness n="1">
+                  <msDesc>
+                     <msIdentifier>
+                        <country ref="https://sws.geonames.org/2782113">Österreich</country>
+                        <settlement ref="https://sws.geonames.org/2761369">Wien</settlement>
+                        <repository>Privatbesitz</repository>
+                     </msIdentifier>
+                     <physDesc>
+                        <objectDesc>
+                           <ab>Beschreibung der Quelle</ab>
+                        </objectDesc>
+                        <handDesc>
+                           <handNote xml:id="hand__kalbeck" medium="schwarze Tinte" style="lateinische-kurrent">Kalbecks Handschrift</handNote>
+                        </handDesc>
+                     </physDesc>
+                  </msDesc>
+               </witness>
+            </listWit>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <handNotes>
+            <handNote xml:id="hand__kalbeck_bs_lk" medium="Bleistift" style="lateinische-kurrent">
+               Kalbecks Handschrift, Bleistift, lateinische Kurrentschrift</handNote>
+         </handNotes>
+      </profileDesc>
+      <revisionDesc status="wip">
+         <change who="#hrost" when="2026-12-28">Dokument angelegt</change>
+      </revisionDesc>
+   </teiHeader>
+   <text>
+      <body>
+         <div hand="#hand__kalbeck">
+            <head>28. Januar</head>
+            <p>– 1°. Mittag Edlinger u. Doller bei uns zu Tische. Vorher<lb/>
+bringt mir Lewinsky das neue Stück: „Die erste Lüge“,<lb/>
+das ich noch am Nachmittag studire. Castelnuovo (Pseudonym<lb/>
+für einen Grafen Pullé) ist auch der Verfasser d. Textes zu<lb/>
+„Fior d’Alpe“, die ich für Sonzogno übersetzen soll. Beides<lb/>
+erbärmlich. Abds. Première im Burgtheater. Das Stück<lb/>
+fällt durch unter Hohngelächter und Zischen.<lb/>
+Muxl ist endlich wieder aufgestanden.<lb/>
+x) Unsere Bekanntschaft datirt von dem Görlitzer<lb/>
+Musikfeste, wo er mein Tischnachbar gewesen sein will.<lb/>
+Ueber Hochberg u. meine verschiedenen Begegnungen<lb/>
+u. Erfahrungen mit ihm. Deppe’s wegen haben sich die<lb/>
+Berliner Musiknotabilitäten mit ihm entzweit<lb/>
+gehabt. Wäre Vieles nachzutragen über meinen<lb/>
+Berliner Aufenthalt vom Neujahr 93. Hochberg’s Benehmen:<lb/>
+Besucht mich im Hotel (Bristol) läßt mich das Repertoire d.<lb/>
+Oper machen: Fl. Holländer, Figaro, Bastien u. Bajazzi,<lb/>
+bittet mich durch Pierson in s. Loge. Pierson bringt mich zur<lb/>
+Bahn. Damals Verhandlungen mit Köbner u. Frenzel wegen<lb/>
+meiner Uebersiedlung zur „Nationalztg“, die sich an dem Honorar<lb/>
+zerschlugen.</p>
+         </div>
+      </body>
+   </text>
+</TEI>

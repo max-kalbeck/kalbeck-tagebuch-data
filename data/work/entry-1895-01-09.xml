@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title level="s">Digitale Edition des Tagebuchs von Max Kalbeck (1895/1897)</title>
+            <title type="iso-date" when-iso="1895-01-09" n="01"/>
+            <title level="a">Mittwoch, 9. Jänner 1895</title>
+            <author ref="#pmb11857">Kalbeck, Max</author>
+            <editor ref="https://orcid.org/0009-0002-3219-2839" xml:id="hrost">Rost, Henrike</editor>
+            <funder ref="https://d-nb.info/gnd/2054142-9">
+               <name>Fonds zur Förderung der Wissenschaftlichen Forschung (FWF)</name>
+            </funder>
+         </titleStmt>
+         <publicationStmt>
+            <publisher ref="https://d-nb.info/gnd/5299670-0">Universität für Musik und Darstellende Kunst Wien</publisher>
+            <pubPlace>Wien</pubPlace>
+            <date when="2026">2026</date>
+            <availability>
+               <licence target="https://creativecommons.org/licenses/by/4.0/deed.de">CC-BY</licence>
+            </availability>
+         </publicationStmt>
+         <sourceDesc>
+            <listWit>
+               <witness n="1">
+                  <msDesc>
+                     <msIdentifier>
+                        <country ref="https://sws.geonames.org/2782113">Österreich</country>
+                        <settlement ref="https://sws.geonames.org/2761369">Wien</settlement>
+                        <repository>Privatbesitz</repository>
+                     </msIdentifier>
+                     <physDesc>
+                        <objectDesc>
+                           <ab>Beschreibung der Quelle</ab>
+                        </objectDesc>
+                        <handDesc>
+                           <handNote xml:id="hand__kalbeck" medium="schwarze Tinte" style="lateinische-kurrent">Kalbecks Handschrift</handNote>
+                        </handDesc>
+                     </physDesc>
+                  </msDesc>
+               </witness>
+            </listWit>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <handNotes>
+            <handNote xml:id="hand__kalbeck_bs_lk" medium="Bleistift" style="lateinische-kurrent">
+               Kalbecks Handschrift, Bleistift, lateinische Kurrentschrift</handNote>
+         </handNotes>
+      </profileDesc>
+      <revisionDesc status="wip">
+         <change who="#hrost" when="2026-12-28">Dokument angelegt</change>
+      </revisionDesc>
+   </teiHeader>
+   <text>
+      <body>
+         <div hand="#hand__kalbeck">
+            <head>9. Januar +</head>
+            <p>– 4°. Früh bei Brahms, der über d. gestr. Abend sich sehr befriedigt<lb/>
+ausspricht u. sich liebevoll über Strauss verbreitet. Ich hätte gern die<lb/>
+Sonaten ausgeliehen; sie werden aber, nur als Manuscr. vorhanden, gebraucht,<lb/>
+da Br. u. Mühlfeld die wandernden Musikanten machen u. sie da u.<lb/>
+dort spielen. Br. bestellt uns auf morgen (Donnerstag) Nachmittag zu<lb/>
+Fellinger, wo der Spaß wieder losgeht. Ich tadle die Anordnung des<lb/>
+Programms, u. Brahms gerät in Wut, nicht meines Tadels wegen,<lb/>
+sondern weil ich Recht habe. „Sie haben gut reden. Eine Stunde lang<lb/>
+ist darüber mit Rosé debattirt worden. Natürlich sagt man mir,<lb/>
+meine Sonate sei ja doch die pièce de résistance, also wolle man sie<lb/>
+zuletzt spielen. Aus Höflichkeit geg. d. Quartett u. auch geg. Mühlfeld u.<lb/>
+das Mozart’sche Quintett gebe ich nach. Wäre ich nur<lb/>
+falsch bescheiden, so sagt’ ich, mein Quintett könnte sich neben d. Mozart’schen<lb/>
+überh. nicht sehen lassen, aber es interessirt die Leute viel mehr. Am<lb/>
+Freitag wird’s noch bedenklicher werden, da kommt mein Clarinett-<lb break="no"/>
+Quintett zuerst, dann Beethoven u. zuletzt die sprödere Sonate.“ Ich,<lb/>
+nach versch. Zwischenreden: „Neben Schubert’s C-Dur ist Ihr G-Dur-<lb break="no"/>
+Quintett das wienerischste Stück, das wir von dieser Art haben. Das<lb/>
+Ganze wie ein schöner Brahms’scher Frühlingssonntag in Wien, der<lb/>
+selbstverständl. im Prater abschließt.“ „Jawohl“ , erwiderte er schmunzelnd<lb/>
+„nicht wahr, u. die vielen hübschen Mädchen, die darin vorkommen!“ –<lb/>
+Am Nachmittag beginnt ein fürchterl. Schneetreiben. Frl. Louise holt mich<lb/>
+im Wagen ab (Gespräch über Rosel u. ihre Eltern) dann holen wir Rosel u.<lb/>
+meine Frau u. fahren ins Gesellschaftsconcert (Jahreszeiten m. Frau<lb/>
+Henschel, Walter u. Sistermans) u. bel Srund. Anstatt im „Igel“<lb/>
+waren wir bei Kantor’s zum Jour u. trafen dort Tilgner, Mosé, Zellner’s<lb/>
+u. die jungen Leute: Zellner hat neue Schätze (Autographen) entdeckt u.</p>
+         </div>
+      </body>
+   </text>
+</TEI>
