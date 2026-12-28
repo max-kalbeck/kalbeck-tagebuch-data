@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
 from pathlib import Path
-import re
 from xml.parsers import expat
-from xml.sax.saxutils import escape, quoteattr
+from xml.sax.saxutils import quoteattr
 
 DIRECTORY = Path("work")
 WEEKDAYS = {
@@ -91,11 +90,12 @@ def _is_weekday(node):
     return text.strip("(). ").casefold() in WEEKDAYS
 
 
-def _date_markup(node):
-    text = re.sub(r"\.\s*$", "", "".join(node["text"]).strip())
+def _date_markup(node, raw):
+    closing_start = raw.rfind(b"</", node["open_end"], node["end"])
+    content = raw[node["open_end"]:closing_start]
     rendition = node["attrs"].get("rendition")
     attribute = f" rendition={quoteattr(rendition)}" if rendition else ""
-    return f'<date type="weekday"{attribute}>{escape(text)}</date>'
+    return f'<date type="weekday"{attribute}>'.encode("utf-8") + content + b"</date>"
 
 
 def _format_metadata(raw):
@@ -203,7 +203,7 @@ def _transform_xml(raw):
                 parts.append(("add", raw[child["start"]:child["end"]]))
             elif tag == "seg" and _is_weekday(child):
                 removed_nodes.append(child)
-                date_parts.append(_date_markup(child))
+                date_parts.append(_date_markup(child, raw))
                 if not dateline_inserted:
                     parts.append(("dateline", None))
                     dateline_inserted = True
@@ -214,7 +214,7 @@ def _transform_xml(raw):
 
         if date_parts or any(kind == "add" for kind, _ in parts):
             dateline = (
-                ("<dateline>" + "".join(date_parts) + "</dateline>").encode("utf-8")
+                b"<dateline>" + b"".join(date_parts) + b"</dateline>"
                 if date_parts
                 else b""
             )
