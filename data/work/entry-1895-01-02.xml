@@ -55,6 +55,9 @@
          <change who="#hrost" when="2026-12-28">Dokument angelegt</change>
       </revisionDesc>
    </teiHeader>
+   <facsimile>
+      <graphic url="kalbeck_1__0006_a"></graphic>
+   </facsimile>
    <text>
       <body>
          <head>2 Januar</head>
