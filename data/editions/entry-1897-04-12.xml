@@ -79,8 +79,8 @@
          <head>12 April</head>
             <div hand="#hand__kalbeck">
             <dateline>
-               <date type="weekday" rendition="#right">Montag</date>
-               <date type="weekday" rendition="#right">Dinstag</date>
+               <date type="weekday" rendition="#right">Montag.</date>
+               <date type="weekday" rendition="#right"><del>Dinstag.</del></date>
             </dateline>
             <p>
                Auf dem Bureau beklagen sich Konried u. <rs type="person" ref="#pmb16958">Gelber</rs> über <rs type="person" ref="#pmb11885">Karpath</rs>.<lb/>

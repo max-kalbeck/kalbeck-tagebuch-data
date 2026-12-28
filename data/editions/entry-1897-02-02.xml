@@ -80,7 +80,7 @@
             <div hand="#hand__kalbeck">
             <add hand="#hand__kalbeck_bs_lk" place="top-right">+<note type="editorische-anmerkung">Mit derartigen Bleistiftmarkierungen („+“, „x“ etc.) kennzeichnete Max Kalbeck Tagebucheinträge, die er für seine biografische Arbeit zu Johannes Brahms als relevant erachtete.</note></add>
             <dateline>
-               <date type="weekday" rendition="#right">Dinstag</date>
+               <date type="weekday" rendition="#right">Dinstag.</date>
             </dateline>
             <p>Vor dem II <rs type="person" ref="#pmb12729">Schubert</rs>-Concert, das mittags im Gr. Musikvereins.<lb/>
 stattfand, war ich bei <rs type="person" ref="#pmb342788 #pmb342792 #pmb342793">Vesque’s</rs>, um <rs type="person" ref="#pmb342788">Helene</rs> für ihren Brief zu danken.<lb/>

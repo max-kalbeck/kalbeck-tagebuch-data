@@ -79,7 +79,7 @@
          <head>3 Juni</head>
             <div hand="#hand__kalbeck">
             <dateline>
-               <date type="weekday" rendition="#right">Donnerstag</date>
+               <date type="weekday" rendition="#right">Donnerstag.</date>
             </dateline>
             <p>
                <seg rendition="#right">(am Nachmittag)</seg>
