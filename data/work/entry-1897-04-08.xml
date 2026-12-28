@@ -64,7 +64,7 @@
             <div hand="#hand__kalbeck">
             <dateline>
                <date type="weekday" rendition="#left">(Dinstag)</date>
-               <date type="weekday" rendition="#right">Donnerstag</date>
+               <date type="weekday" rendition="#right">Do<c rendition="#gemination-n">nn</c>erstag.</date>
             </dateline>
             <p>
                [Fortsetzung vom 6. April]<lb/> Abschiedsgruß u. berichteten in den Zeitungen von

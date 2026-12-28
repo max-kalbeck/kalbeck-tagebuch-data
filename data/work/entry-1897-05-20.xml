@@ -65,7 +65,7 @@
          <head>20 Mai</head>
          <div hand="#hand__kalbeck">
             <dateline>
-               <date type="weekday" rendition="#right">Donnerstag</date>
+               <date type="weekday" rendition="#right">Donnerstag.</date>
             </dateline>
             <p>Ein Feuilleton über <rs type="person"
                   ref="#pmb10989">Brahms</rs> u. die Ungarischen Tänze auf Grund<lb/> des

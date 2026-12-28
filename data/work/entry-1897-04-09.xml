@@ -60,7 +60,7 @@
          <head>9 April</head>
             <div hand="#hand__kalbeck">
             <dateline>
-               <date type="weekday" rendition="#left">Freitag</date>
+               <date type="weekday" rendition="#left">Freitag.</date>
             </dateline>
             <p>
                <seg rendition="#left">(Mittw. u. Donnerstag)</seg><lb/>

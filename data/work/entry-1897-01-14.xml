@@ -63,7 +63,7 @@
          <head>14 Januar</head>
             <div hand="#hand__kalbeck">
             <dateline>
-               <date type="weekday" rendition="#left">Donnerstag</date>
+               <date type="weekday" rendition="#left">Donnerstag.</date>
             </dateline>
             <p>
                <floatingText type="previous-entry" corresp="entry-1897-01-13.xml">

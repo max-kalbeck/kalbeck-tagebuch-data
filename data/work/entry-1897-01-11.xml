@@ -67,7 +67,7 @@
          <div hand="#hand__kalbeck">
             <pb corresp="#facs-01"/>
             <dateline>
-               <date type="weekday" rendition="#right">Montag</date>
+               <date type="weekday" rendition="#right">Montag.</date>
             </dateline>
             <p><rs type="person" ref="#pmb15745">Ilona
                   Eibenschütz</rs> sendet uns von <rs type="place" ref="#pmb224">London</rs> ihre

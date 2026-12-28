@@ -65,7 +65,7 @@
          <head>24 Januar</head>
          <div hand="#hand__kalbeck">
             <dateline>
-               <date type="weekday" rendition="#left">Sonntag</date>
+               <date type="weekday" rendition="#left">Sonntag.</date>
             </dateline>
             <p><rs type="person" ref="#pmb12729"
                   >Schubert</rs>’s <rs type="work" ref="#pmb77659">C-Dur-Symphonie</rs> im <rs

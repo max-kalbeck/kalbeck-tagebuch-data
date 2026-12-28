@@ -65,7 +65,7 @@
          <head>9 Mai</head>
          <div hand="#hand__kalbeck">
             <dateline>
-               <date type="weekday" rendition="#left">Sonntag</date>
+               <date type="weekday" rendition="#left">Sonntag.</date>
             </dateline>
             <p>En famille in <rs type="place"
                   ref="#pmb169">Pötzleinsdorf</rs> bei <rs type="person" ref="#pmb3744 #pmb12205"
