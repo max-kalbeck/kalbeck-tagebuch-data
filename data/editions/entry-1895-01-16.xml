@@ -1,0 +1,108 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title level="s">Digitale Edition des Tagebuchs von Max Kalbeck (1895/1897)</title>
+            <title type="iso-date" when-iso="1895-01-16" n="01"/>
+            <title level="a">Mittwoch, 16. Jänner 1895</title>
+            <author ref="#pmb11857">Kalbeck, Max</author>
+            <editor ref="https://orcid.org/0009-0002-3219-2839" xml:id="hrost">Rost, Henrike</editor>
+            <funder ref="https://d-nb.info/gnd/2054142-9">
+               <name>Fonds zur Förderung der Wissenschaftlichen Forschung (FWF)</name>
+            </funder>
+         </titleStmt>
+         <publicationStmt>
+            <publisher ref="https://d-nb.info/gnd/5299670-0">Universität für Musik und Darstellende Kunst Wien</publisher>
+            <pubPlace>Wien</pubPlace>
+            <date when="2026">2026</date>
+            <availability>
+               <licence target="https://creativecommons.org/licenses/by/4.0/deed.de">CC-BY</licence>
+            </availability>
+         </publicationStmt>
+         <sourceDesc>
+            <listWit>
+               <witness n="1">
+                  <msDesc>
+                     <msIdentifier>
+                        <country ref="https://sws.geonames.org/2782113">Österreich</country>
+                        <settlement ref="https://sws.geonames.org/2761369">Wien</settlement>
+                        <repository>Privatbesitz</repository>
+                     </msIdentifier>
+                     <physDesc>
+                        <objectDesc>
+                           <ab>Beschreibung der Quelle</ab>
+                        </objectDesc>
+                        <handDesc>
+                           <handNote xml:id="hand__kalbeck" medium="schwarze Tinte" style="lateinische-kurrent">Kalbecks Handschrift</handNote>
+                        </handDesc>
+                     </physDesc>
+                  </msDesc>
+               </witness>
+            </listWit>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <handNotes>
+            <handNote xml:id="hand__kalbeck_bs_lk" medium="Bleistift" style="lateinische-kurrent">
+               Kalbecks Handschrift, Bleistift, lateinische Kurrentschrift</handNote>
+         </handNotes>
+      </profileDesc>
+      <encodingDesc>
+      <appInfo>
+        <application ident="transkribus" version="1.26.0">
+          <label>Transkribus</label>
+          <desc xml:lang="de">Sammlung 2020963</desc>
+          <desc xml:lang="en">collection 2020963</desc>
+        </application>
+        <application ident="custom" version="0.0">
+          <label>Kalbeck-Tagebuch-Data scripts</label>
+          <ptr target="https://github.com/max-kalbeck/kalbeck-tagebuch-data"/>
+        </application>
+      </appInfo>
+      <styleDefDecl scheme="css" default="false"/>
+      <tagsDecl>
+        </tagsDecl>
+    </encodingDesc>
+  <revisionDesc status="wip">
+         <change who="#hrost" when="2026-12-28">Dokument angelegt</change>
+      </revisionDesc>
+   </teiHeader>
+   <text>
+      <body>
+         <div hand="#hand__kalbeck">
+            <head>16. Januar +</head>
+            <p>+ 6° Stürmisches Frühlingswetter. Früh bei Brahms, spielt gerade<lb/>
+die Fuge aus der C-Dur-Violinsonate v. Bach. Von bezaubernder<lb/>
+Liebenswürdigkeit u. Mitteilsamkeit. Ich sondire ihn wegen des Bülow-<lb break="no"/>
+Denkmals u. seiner event. Unterstützung. „Den Aufruf habe ich unterschrieben,<lb/>
+weil ich meine Ansichten nicht briefl. auseinandersetzen wollte, bin aber gar<lb/>
+nicht damit einverstanden. Hamburg sollte Ph. Em. Bach, Mendelssohn,<lb/>
+der dort geboren, oder Klopstock Denkmäler setzen. Aber Bülow?<lb/>
+Was hat er denn für die Stadt gethan? Ein paar Jahre hat er dort<lb/>
+Concerte dirigirt u. das Publicum aufgemischt.“ Ich: „Sie haben Recht.<lb/>
+Aber man sollte nicht allzu rigoros sein. Wir setzen uns schließlich<lb/>
+die Denkmäler selber; der Verewigte hat nichts davon, u. wir freuen uns,<lb/>
+einen verehrten Mann gleichsam noch sichtbar unter uns zu haben. In 5000<lb/>
+Jahren wird man ohnehin weder von Bülow noch von Bach u. Mendelssohn<lb/>
+etwas wissen.“ Wir besehen uns das jüngst erschienene Stuck-Album,<lb/>
+das Brahms geschenkt bekommen. „Ein unangenehmes Buch, das ich nicht<lb/>
+behalte. Es ärgert, mich, wenn ich’s aufmache; gar nicht zu vergleichen<lb/>
+mit Klinger od. Böcklin. Schon der überschwängliche, zudringliche<lb/>
+Text, u. die meisten Bilder Abfälle, die ein Anderer wegschmeißt.“<lb/>
+Ich finde mein ungünstiges Urteil, das ich mir über Stuck gebildet,<lb/>
+im Zusammenhange bestätigt: Lauter auf Sensation berechnete Nachahmungen<lb/>
+u. Compilationen anderer Meister, Schwind, Feuerbach, Böcklin,<lb/>
+Klinger, Israels, älterer Niederländer u. Italiener, ja sogar<lb/>
+L. Richter. Vergleich mit dem Allerweltskerl + Piglheim. Das<lb/>
+Beste im Buche ist Lenbach’s Portrait d. Malers. – Heinrich Barth<lb/>
+kommt dazu. Interessantes Gespräch über d. moderne Musikwesen, die Ueber-<lb break="no"/>
+ladung d. Programme etc. Was soll in Concerten gespielt werden? – Ich:<lb/>
+Eigentlich nichts Ernstes, nichts Musikal. Brahms: Da stimme ich bei.</p>
+         </div>
+      </body>
+   </text>
+</TEI>

@@ -1,0 +1,109 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title level="s">Digitale Edition des Tagebuchs von Max Kalbeck (1895/1897)</title>
+            <title type="iso-date" when-iso="1895-01-07" n="01"/>
+            <title level="a">Montag, 7. Jänner 1895</title>
+            <author ref="#pmb11857">Kalbeck, Max</author>
+            <editor ref="https://orcid.org/0009-0002-3219-2839" xml:id="hrost">Rost, Henrike</editor>
+            <funder ref="https://d-nb.info/gnd/2054142-9">
+               <name>Fonds zur Förderung der Wissenschaftlichen Forschung (FWF)</name>
+            </funder>
+         </titleStmt>
+         <publicationStmt>
+            <publisher ref="https://d-nb.info/gnd/5299670-0">Universität für Musik und Darstellende Kunst Wien</publisher>
+            <pubPlace>Wien</pubPlace>
+            <date when="2026">2026</date>
+            <availability>
+               <licence target="https://creativecommons.org/licenses/by/4.0/deed.de">CC-BY</licence>
+            </availability>
+         </publicationStmt>
+         <sourceDesc>
+            <listWit>
+               <witness n="1">
+                  <msDesc>
+                     <msIdentifier>
+                        <country ref="https://sws.geonames.org/2782113">Österreich</country>
+                        <settlement ref="https://sws.geonames.org/2761369">Wien</settlement>
+                        <repository>Privatbesitz</repository>
+                     </msIdentifier>
+                     <physDesc>
+                        <objectDesc>
+                           <ab>Beschreibung der Quelle</ab>
+                        </objectDesc>
+                        <handDesc>
+                           <handNote xml:id="hand__kalbeck" medium="schwarze Tinte" style="lateinische-kurrent">Kalbecks Handschrift</handNote>
+                        </handDesc>
+                     </physDesc>
+                  </msDesc>
+               </witness>
+            </listWit>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <handNotes>
+            <handNote xml:id="hand__kalbeck_bs_lk" medium="Bleistift" style="lateinische-kurrent">
+               Kalbecks Handschrift, Bleistift, lateinische Kurrentschrift</handNote>
+         </handNotes>
+      </profileDesc>
+      <encodingDesc>
+      <appInfo>
+        <application ident="transkribus" version="1.26.0">
+          <label>Transkribus</label>
+          <desc xml:lang="de">Sammlung 2020963</desc>
+          <desc xml:lang="en">collection 2020963</desc>
+        </application>
+        <application ident="custom" version="0.0">
+          <label>Kalbeck-Tagebuch-Data scripts</label>
+          <ptr target="https://github.com/max-kalbeck/kalbeck-tagebuch-data"/>
+        </application>
+      </appInfo>
+      <styleDefDecl scheme="css" default="false"/>
+      <tagsDecl>
+        </tagsDecl>
+    </encodingDesc>
+  <revisionDesc status="wip">
+         <change who="#hrost" when="2026-12-28">Dokument angelegt</change>
+      </revisionDesc>
+   </teiHeader>
+   <text>
+      <body>
+         <div hand="#hand__kalbeck">
+            <head>7. Januar +</head>
+            <p>– 9°. Fortgesetztes Schneewetter. In der Operndirection mit Wondra u.<lb/>
+Stoll verhandelt. Die Rollen zu Smetana’s „Geheimnis“ sollen ausgeschrie-<lb break="no"/>
+ben u. verteilt werden. Als „halber“ Textdichter werde ich den Proben beiwohnen.<lb/>
+Besetzungsfragen. Auf dem Bureau d. „Tagblattes“ großer Umbau u.<lb/>
+Unordnung. Bf. v. Heyse. Nachmittag Helene Vesque bei uns;<lb/>
+sie will alle Montage kommen, um mit frisch im akademischen Hörsaale<lb/>
+gesammelter Weisheit die Lücken meines Wissens in d. griechischen<lb/>
+Kunstgeschichte auszubessern. Um 8 Uhr in den Tonkünstlerverein,<lb/>
+den ich seit Jahren z. 1. Male wieder, u. zwar als Gast besuche, mit<lb/>
+Frau eingeführt vom Ehrenpräsidenten J. Brahms! Dasselbe garstige,<lb/>
+gesundheitswidrige Local, dieselben guten u. schlechten Leute u. Musi-<lb break="no"/>
+kanten. Brahms spielt wunderschön mit Mühlfeld a. Meiningen<lb/>
+seine beiden Clarinettsonaten in F-Moll u. Es-Dur (die zweite die<lb/>
+gefälligere, ein- u. umgänglichere; jede von großen schwärmerischen<lb/>
+Zwei Schwestern.<lb/>
+Gedanken) Die Melodien manchmal gestückelt, als ginge dem<lb/>
+Sänger d. Athem aus – vielleicht ein Zeichen d. hereinbrechenden Greisen-<lb break="no"/>
+alters!? Voll Wehmut achtete ich auf dies u. Anderes. Wie oft<lb/>
+werden wir den Einzigen noch hören u. so unter uns sehen? Keiner<lb/>
+hat ein so großes Spiel wie er. Als er nach d. 1. Sonate zu uns kam,<lb/>
+sagte ich: Schade, daß man die zwei ersten Sätze nicht gleich auch einmal<lb/>
+hören kann. „Ja, freilich u. Sie meinen: man g’wöhnt’s! – Mit<lb/>
+Joh. Strauss, Brahms u. Simrock’s zusammen gesessen u. uns für<lb/>
+d. Concertabend verabredet. Alice Strauss unterweist mich in allerlei<lb/>
+Personalien – sehr drollig. Strauss hat sich entschieden, nicht nach<lb/>
+Hamburg zu reisen. Frau Door u. Conrat – gefallen mir beide<lb/>
+nicht mehr.<lb/>
++</p>
+         </div>
+      </body>
+   </text>
+</TEI>
